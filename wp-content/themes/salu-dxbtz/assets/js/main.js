@@ -1,0 +1,59 @@
+/**
+ * SALU DXBTZ – small progressive enhancements (no dependencies).
+ */
+( function () {
+	'use strict';
+
+	// Mobile navigation toggle.
+	var toggle = document.querySelector( '.nav-toggle' );
+	var nav = document.getElementById( 'primary-nav' );
+
+	if ( toggle && nav ) {
+		toggle.addEventListener( 'click', function () {
+			var isOpen = nav.classList.toggle( 'is-open' );
+			toggle.setAttribute( 'aria-expanded', isOpen ? 'true' : 'false' );
+		} );
+	}
+
+	// Header shadow once the page scrolls.
+	var header = document.getElementById( 'site-header' );
+
+	if ( header ) {
+		var onScroll = function () {
+			header.classList.toggle( 'is-scrolled', window.scrollY > 8 );
+		};
+		window.addEventListener( 'scroll', onScroll, { passive: true } );
+		onScroll();
+	}
+
+	// Reject oversized images before upload.
+	var fileInput = document.querySelector( 'input[type="file"][data-max-bytes]' );
+
+	if ( fileInput ) {
+		fileInput.addEventListener( 'change', function () {
+			var file = this.files && this.files[ 0 ];
+			var max = parseInt( this.getAttribute( 'data-max-bytes' ), 10 );
+
+			if ( file && file.size > max ) {
+				this.value = '';
+				this.setCustomValidity( 'File is larger than the allowed size.' );
+				this.reportValidity();
+			} else {
+				this.setCustomValidity( '' );
+			}
+		} );
+	}
+
+	// Prevent double submission of the quotation form.
+	var form = document.querySelector( '.quote-form' );
+
+	if ( form ) {
+		form.addEventListener( 'submit', function () {
+			var button = form.querySelector( 'button[type="submit"]' );
+			if ( button ) {
+				button.disabled = true;
+				button.textContent = 'Sending…';
+			}
+		} );
+	}
+}() );

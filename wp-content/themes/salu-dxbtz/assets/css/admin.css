@@ -1,0 +1,890 @@
+/*
+ * SALU DXBTZ – admin (wp-admin) and login styling.
+ * Keeps WordPress's layout and behaviour, and restyles it to the SALU brand.
+ */
+
+:root {
+	--ink: #0b1424;
+	--navy: #0f2748;
+	--navy-2: #173a6b;
+	--text: #1e293b;
+	--muted: #64748b;
+	--line: #e3e8ef;
+	--soft: #f6f8fb;
+	--gold: #e9a420;
+	--gold-2: #c98a0c;
+	--gold-soft: #fff6e0;
+	--ok: #15803d;
+	--ok-soft: #ecfdf3;
+	--fail: #b42318;
+	--fail-soft: #fef3f2;
+	--radius: 14px;
+	--shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06);
+	--shadow: 0 10px 28px -14px rgba(15, 23, 42, 0.22);
+}
+
+/* ---------- Base ---------- */
+
+body.wp-admin {
+	background: #f3f5f9;
+	color: var(--text);
+	-webkit-font-smoothing: antialiased;
+}
+
+body.wp-admin #wpcontent,
+body.wp-admin #wpfooter {
+	color: var(--text);
+}
+
+body.wp-admin .wrap h1,
+body.wp-admin h1.wp-heading-inline {
+	color: var(--ink);
+	font-weight: 750;
+	letter-spacing: -0.02em;
+	font-size: 26px;
+}
+
+body.wp-admin .wrap h2,
+body.wp-admin .wrap h3 {
+	color: var(--ink);
+	letter-spacing: -0.01em;
+}
+
+body.wp-admin #wpfooter {
+	color: var(--muted);
+	font-size: 13px;
+}
+
+body.wp-admin #wpfooter a,
+body.wp-admin a {
+	color: var(--navy-2);
+}
+
+body.wp-admin a:focus,
+body.wp-admin input:focus,
+body.wp-admin select:focus,
+body.wp-admin textarea:focus {
+	box-shadow: 0 0 0 3px rgba(233, 164, 32, 0.25) !important;
+}
+
+/* ---------- Top bar ---------- */
+
+#wpadminbar {
+	background: linear-gradient(90deg, var(--ink) 0%, var(--navy) 100%);
+	box-shadow: 0 1px 0 rgba(233, 164, 32, 0.35);
+}
+
+#wpadminbar .ab-item,
+#wpadminbar a.ab-item,
+#wpadminbar > #wp-toolbar span.ab-label,
+#wpadminbar > #wp-toolbar > ul > li > a {
+	color: rgba(255, 255, 255, 0.82);
+}
+
+#wpadminbar .ab-top-menu > li:hover > .ab-item,
+#wpadminbar .ab-top-menu > li.hover > .ab-item,
+#wpadminbar .ab-top-menu > li > .ab-item:focus {
+	background: rgba(255, 255, 255, 0.08);
+	color: #fff;
+}
+
+#wpadminbar .quicklinks .menupop .ab-sub-wrapper,
+#wpadminbar .menupop .ab-sub-wrapper {
+	background: var(--navy);
+	box-shadow: var(--shadow);
+	border: 1px solid rgba(255, 255, 255, 0.08);
+	border-radius: 10px;
+	overflow: hidden;
+}
+
+/* ---------- Sidebar ---------- */
+
+#adminmenuback,
+#adminmenuwrap {
+	background: transparent;
+}
+
+#adminmenu,
+#adminmenu .wp-submenu,
+#adminmenuback {
+	background: linear-gradient(180deg, var(--ink) 0%, var(--navy) 100%) !important;
+}
+
+#adminmenu {
+	margin-top: 12px;
+}
+
+#adminmenu li.menu-top {
+	margin: 2px 10px;
+	border-radius: 10px;
+}
+
+#adminmenu a.menu-top {
+	color: rgba(255, 255, 255, 0.78);
+	font-weight: 550;
+	font-size: 14px;
+	padding: 9px 10px;
+	border-radius: 10px;
+}
+
+#adminmenu div.wp-menu-image::before {
+	color: rgba(255, 255, 255, 0.55);
+}
+
+#adminmenu li.menu-top:hover,
+#adminmenu li.opensub > a.menu-top,
+#adminmenu li > a.menu-top:focus {
+	background: rgba(255, 255, 255, 0.07);
+	color: #fff;
+}
+
+#adminmenu li.menu-top:hover div.wp-menu-image::before,
+#adminmenu li.current div.wp-menu-image::before,
+#adminmenu li.wp-has-current-submenu div.wp-menu-image::before {
+	color: var(--gold);
+}
+
+#adminmenu li.wp-has-current-submenu,
+#adminmenu li.current {
+	background: rgba(233, 164, 32, 0.14) !important;
+	box-shadow: inset 3px 0 0 var(--gold);
+	border-radius: 10px;
+}
+
+/* Replace WordPress's default bright-blue active item. */
+#adminmenu li.menu-top.wp-has-current-submenu > a.menu-top,
+#adminmenu li.menu-top.current > a.menu-top,
+#adminmenu li.wp-has-current-submenu > a.wp-has-current-submenu,
+#adminmenu .wp-has-current-submenu .wp-submenu,
+#adminmenu .wp-has-current-submenu.opensub .wp-submenu,
+#adminmenu .wp-menu-open .wp-submenu {
+	background: transparent !important;
+}
+
+#adminmenu .wp-has-current-submenu .wp-submenu {
+	background: rgba(255, 255, 255, 0.03) !important;
+}
+
+#adminmenu li.wp-has-current-submenu .wp-submenu-head,
+#adminmenu li.wp-has-current-submenu .wp-submenu-head a {
+	display: none;
+}
+
+#adminmenu li.current a.menu-top,
+#adminmenu li.wp-has-current-submenu a.wp-has-current-submenu {
+	color: #fff;
+	font-weight: 650;
+}
+
+#adminmenu .wp-submenu {
+	border-radius: 0 0 12px 12px;
+	margin-top: 0;
+	padding: 6px 0;
+}
+
+#adminmenu .wp-submenu a {
+	color: rgba(255, 255, 255, 0.68);
+	font-size: 13.5px;
+	padding: 6px 14px;
+}
+
+#adminmenu .wp-submenu a:hover,
+#adminmenu .wp-submenu a:focus {
+	color: #fff;
+}
+
+#adminmenu .wp-submenu li.current a,
+#adminmenu .wp-submenu li.current a:hover {
+	color: var(--gold);
+	font-weight: 650;
+}
+
+#adminmenu .awaiting-mod,
+#adminmenu .update-plugins {
+	background: var(--gold);
+	color: var(--ink);
+	font-weight: 700;
+}
+
+#collapse-menu {
+	color: rgba(255, 255, 255, 0.6);
+}
+
+#collapse-menu:hover {
+	color: #fff;
+}
+
+/* ---------- Cards / meta boxes ---------- */
+
+.postbox,
+.stuffbox,
+.card {
+	background: #fff;
+	border: 1px solid var(--line);
+	border-radius: var(--radius);
+	box-shadow: var(--shadow-sm);
+	overflow: hidden;
+}
+
+.postbox .postbox-header {
+	border-bottom: 1px solid var(--line);
+	background: #fff;
+}
+
+.postbox .hndle,
+.postbox h2.hndle {
+	font-size: 14px;
+	font-weight: 700;
+	color: var(--ink);
+	padding: 14px 18px;
+}
+
+.postbox .inside {
+	padding: 16px 18px 18px;
+	margin: 0;
+	color: var(--text);
+}
+
+.postbox .handle-actions button {
+	color: var(--muted);
+}
+
+/* Dashboard widget header */
+#dashboard-widgets .postbox .hndle {
+	padding-left: 18px;
+}
+
+/* ---------- Buttons ---------- */
+
+.wp-core-ui .button,
+.wp-core-ui .button-secondary {
+	border-radius: 999px;
+	border-color: #cfd8e3;
+	background: #fff;
+	color: var(--ink);
+	font-weight: 600;
+	padding: 0 16px;
+	min-height: 36px;
+	line-height: 34px;
+	box-shadow: none;
+	text-shadow: none;
+	transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.wp-core-ui .button:hover,
+.wp-core-ui .button-secondary:hover {
+	background: var(--soft);
+	border-color: #b8c4d3;
+	color: var(--ink);
+}
+
+.wp-core-ui .button-primary {
+	background: linear-gradient(135deg, var(--gold) 0%, var(--gold-2) 100%);
+	border: 0;
+	color: #1a1204;
+	text-shadow: none;
+	box-shadow: 0 6px 16px -8px rgba(201, 138, 12, 0.8);
+}
+
+.wp-core-ui .button-primary:hover,
+.wp-core-ui .button-primary:focus {
+	background: linear-gradient(135deg, #f0b13a 0%, var(--gold-2) 100%);
+	color: #1a1204;
+	box-shadow: 0 10px 22px -10px rgba(201, 138, 12, 0.9);
+}
+
+.wp-core-ui .button-primary:focus {
+	box-shadow: 0 0 0 3px rgba(233, 164, 32, 0.35);
+}
+
+.wp-core-ui .button.button-link-delete,
+.wp-core-ui .button-link-delete {
+	color: var(--fail);
+}
+
+.wp-core-ui .button-hero {
+	min-height: 44px;
+	line-height: 42px;
+	padding: 0 22px;
+	font-size: 15px;
+}
+
+/* ---------- Forms ---------- */
+
+body.wp-admin input[type="text"],
+body.wp-admin input[type="email"],
+body.wp-admin input[type="url"],
+body.wp-admin input[type="password"],
+body.wp-admin input[type="search"],
+body.wp-admin input[type="number"],
+body.wp-admin input[type="tel"],
+body.wp-admin select,
+body.wp-admin textarea {
+	border-color: #cfd8e3;
+	border-radius: 10px;
+	color: var(--text);
+	box-shadow: none;
+}
+
+body.wp-admin input:focus,
+body.wp-admin select:focus,
+body.wp-admin textarea:focus {
+	border-color: var(--gold);
+}
+
+/* ---------- Lists (Requests, Pages, Posts, Media) ---------- */
+
+.wp-list-table {
+	border: 1px solid var(--line);
+	border-radius: var(--radius);
+	box-shadow: var(--shadow-sm);
+	overflow: hidden;
+	background: #fff;
+}
+
+.wp-list-table thead th,
+.wp-list-table tfoot th {
+	background: var(--soft);
+	color: var(--muted);
+	font-size: 12px;
+	font-weight: 700;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	border-bottom: 1px solid var(--line);
+}
+
+.wp-list-table td,
+.wp-list-table th {
+	padding: 14px 12px;
+	vertical-align: middle;
+}
+
+.wp-list-table tbody tr {
+	transition: background-color 0.15s ease;
+}
+
+.wp-list-table tbody tr:hover,
+.wp-list-table tbody tr.alternate:hover {
+	background: #fbfcfe;
+}
+
+.wp-list-table tbody tr:not(:last-child) td {
+	border-bottom: 1px solid #eef2f6;
+}
+
+.wp-list-table .column-title .row-title,
+.wp-list-table .row-title {
+	color: var(--ink);
+	font-weight: 650;
+	font-size: 14px;
+}
+
+.wp-list-table .row-actions {
+	color: var(--muted);
+}
+
+.wp-list-table .row-actions a {
+	color: var(--navy-2);
+}
+
+.wp-list-table .row-actions .trash a,
+.wp-list-table .row-actions .delete a {
+	color: var(--fail);
+}
+
+.subsubsub a {
+	color: var(--muted);
+	font-weight: 550;
+}
+
+.subsubsub a.current,
+.subsubsub a.current .count {
+	color: var(--ink);
+	font-weight: 700;
+}
+
+.subsubsub .count {
+	color: var(--muted);
+}
+
+.tablenav .tablenav-pages .current-page,
+.tablenav .pagination-links a {
+	border-radius: 8px;
+}
+
+/* ---------- Notices ---------- */
+
+.notice,
+div.error,
+div.updated {
+	border-radius: 12px;
+	border-left-width: 4px;
+	box-shadow: var(--shadow-sm);
+}
+
+/* ---------- Pills, tags and labels (quote requests) ---------- */
+
+.salu-pill {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	padding: 3px 10px;
+	border-radius: 999px;
+	font-size: 12px;
+	font-weight: 650;
+	line-height: 1.5;
+	white-space: nowrap;
+}
+
+.salu-pill::before {
+	content: "";
+	width: 6px;
+	height: 6px;
+	border-radius: 50%;
+	background: currentColor;
+	opacity: 0.8;
+}
+
+.salu-pill--ok { background: var(--ok-soft); color: var(--ok); }
+.salu-pill--fail { background: var(--fail-soft); color: var(--fail); }
+.salu-pill--none { background: #f1f5f9; color: var(--muted); }
+
+.salu-tag {
+	display: inline-block;
+	padding: 3px 10px;
+	border-radius: 8px;
+	background: var(--gold-soft);
+	color: #8a5a00;
+	font-size: 12.5px;
+	font-weight: 600;
+}
+
+.salu-name {
+	color: var(--ink);
+	font-weight: 650;
+}
+
+.salu-subtle {
+	color: var(--muted);
+	font-size: 13px;
+}
+
+.salu-label {
+	display: inline-block;
+	min-width: 96px;
+	color: var(--muted);
+	font-size: 12.5px;
+	font-weight: 600;
+}
+
+.salu-thumb {
+	width: 56px;
+	height: 56px;
+	object-fit: cover;
+	border-radius: 10px;
+	border: 1px solid var(--line);
+}
+
+.salu-mail-col {
+	margin-bottom: 4px;
+	white-space: nowrap;
+}
+
+/* ---------- Request details meta box ---------- */
+
+.salu-details__actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	margin-bottom: 18px;
+}
+
+.salu-details__grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+	gap: 14px 22px;
+	margin: 0 0 22px;
+}
+
+.salu-details__grid dt {
+	font-size: 12px;
+	font-weight: 700;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	color: var(--muted);
+	margin-bottom: 4px;
+}
+
+.salu-details__grid dd {
+	margin: 0;
+	font-size: 15px;
+	font-weight: 550;
+	color: var(--ink);
+	overflow-wrap: anywhere;
+}
+
+.salu-details__block {
+	padding-top: 18px;
+	margin-top: 18px;
+	border-top: 1px solid var(--line);
+}
+
+.salu-details__block h4 {
+	margin: 0 0 10px;
+	font-size: 13px;
+	font-weight: 700;
+	color: var(--ink);
+	text-transform: uppercase;
+	letter-spacing: 0.06em;
+}
+
+.salu-details__text {
+	margin: 0;
+	padding: 16px 18px;
+	background: var(--soft);
+	border-radius: 12px;
+	border: 1px solid var(--line);
+	font-size: 15px;
+	line-height: 1.65;
+	white-space: normal;
+}
+
+.salu-details__image {
+	display: inline-block;
+	padding: 6px;
+	background: #fff;
+	border: 1px solid var(--line);
+	border-radius: 14px;
+	box-shadow: var(--shadow-sm);
+}
+
+.salu-details__image img {
+	display: block;
+	max-width: 320px;
+	height: auto;
+	border-radius: 10px;
+}
+
+/* ---------- Dashboard overview ---------- */
+
+.salu-overview {
+	display: grid;
+	gap: 16px;
+}
+
+.salu-stats {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 14px;
+}
+
+.salu-stat {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	padding: 18px 20px;
+	border-radius: 14px;
+	background: linear-gradient(145deg, var(--navy) 0%, var(--navy-2) 100%);
+	color: #fff;
+	text-decoration: none;
+	box-shadow: 0 12px 24px -14px rgba(15, 39, 72, 0.7);
+	transition: transform 0.2s ease;
+}
+
+.salu-stat:hover,
+.salu-stat:focus {
+	transform: translateY(-2px);
+	color: #fff;
+}
+
+.salu-stat__label {
+	font-size: 12.5px;
+	font-weight: 600;
+	color: rgba(255, 255, 255, 0.72);
+	letter-spacing: 0.02em;
+}
+
+.salu-stat__value {
+	font-size: 32px;
+	font-weight: 800;
+	letter-spacing: -0.02em;
+	color: var(--gold);
+	line-height: 1.1;
+}
+
+.salu-stat--warn {
+	background: linear-gradient(145deg, #7a1f17 0%, var(--fail) 100%);
+}
+
+.salu-stat--warn .salu-stat__value { color: #fff; }
+
+.salu-callout {
+	margin: 0;
+	padding: 12px 16px;
+	border-radius: 12px;
+	background: var(--fail-soft);
+	color: var(--fail);
+	border: 1px solid #fecdca;
+	font-weight: 600;
+}
+
+.salu-quick {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+}
+
+/* ---------- Dashboard greeting ---------- */
+
+body.index-php .wrap h1,
+body.index-php #welcome-panel h2 {
+	color: var(--ink);
+}
+
+#welcome-panel {
+	border: 0;
+	border-radius: var(--radius);
+	background:
+		radial-gradient(500px 200px at 100% 0%, rgba(233, 164, 32, 0.25), transparent 60%),
+		linear-gradient(135deg, var(--ink) 0%, var(--navy) 100%);
+	color: rgba(255, 255, 255, 0.85);
+	box-shadow: var(--shadow);
+}
+
+#welcome-panel .welcome-panel-content h2,
+#welcome-panel .welcome-panel-content h3 {
+	color: #fff;
+}
+
+#welcome-panel .welcome-panel-column a {
+	color: #ffd27a;
+}
+
+#welcome-panel .welcome-panel-close {
+	color: rgba(255, 255, 255, 0.7);
+}
+
+/* ---------- Login screen ---------- */
+
+body.login {
+	min-height: 100vh;
+	background:
+		radial-gradient(900px 500px at 90% -10%, rgba(233, 164, 32, 0.22), transparent 60%),
+		radial-gradient(700px 500px at -10% 110%, rgba(56, 120, 200, 0.25), transparent 60%),
+		linear-gradient(160deg, var(--ink) 0%, var(--navy) 55%, #123363 100%);
+	font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+body.login #login {
+	width: min(400px, 92vw);
+	padding: 40px 0 0;
+}
+
+body.login h1 {
+	margin-bottom: 18px;
+}
+
+body.login h1 a {
+	display: block;
+	width: auto;
+	height: auto;
+	background: none;
+	text-indent: 0;
+	text-align: center;
+	font-size: 22px;
+	font-weight: 800;
+	letter-spacing: 0.14em;
+	text-transform: uppercase;
+	color: #fff;
+	margin: 0;
+	padding: 0;
+	text-decoration: none;
+}
+
+body.login h1 a::after {
+	content: "";
+}
+
+body.login form {
+	margin-top: 18px;
+	padding: 30px 28px 26px;
+	border: 1px solid rgba(255, 255, 255, 0.12);
+	border-radius: 20px;
+	background: #fff;
+	box-shadow: var(--shadow-lg, 0 30px 60px -20px rgba(0, 0, 0, 0.45));
+}
+
+body.login label {
+	color: var(--ink);
+	font-weight: 650;
+	font-size: 13.5px;
+}
+
+body.login form .input,
+body.login input[type="text"],
+body.login input[type="password"],
+body.login input[type="email"] {
+	border-radius: 12px;
+	border: 1px solid #d3dbe6;
+	padding: 10px 14px;
+	font-size: 15px;
+	background: #fbfcfe;
+}
+
+body.login form .input:focus,
+body.login input[type="text"]:focus,
+body.login input[type="password"]:focus {
+	border-color: var(--gold);
+	background: #fff;
+	box-shadow: 0 0 0 4px rgba(233, 164, 32, 0.18);
+}
+
+body.login .button-primary {
+	width: 100%;
+	min-height: 46px;
+	line-height: 44px;
+	border-radius: 999px;
+	font-size: 15px;
+	font-weight: 700;
+}
+
+body.login #nav,
+body.login #backtoblog {
+	text-align: center;
+}
+
+body.login #nav a,
+body.login #backtoblog a {
+	color: rgba(255, 255, 255, 0.85);
+}
+
+body.login .message,
+body.login .notice {
+	border-radius: 12px;
+	margin-left: 0;
+	margin-right: 0;
+}
+
+body.login #login_error {
+	border-left-color: var(--fail);
+}
+
+/* ---------- Themes screen ---------- */
+
+.theme-browser .themes .theme {
+	border: 1px solid var(--line);
+	border-radius: var(--radius);
+	box-shadow: var(--shadow-sm);
+	overflow: hidden;
+	background: #fff;
+	transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.theme-browser .themes .theme:hover {
+	transform: translateY(-3px);
+	box-shadow: var(--shadow);
+}
+
+.theme-browser .theme.active {
+	border: 2px solid var(--gold);
+}
+
+.theme-browser .theme.active .theme-id-container {
+	background: linear-gradient(90deg, var(--ink) 0%, var(--navy) 100%);
+}
+
+.theme-browser .theme.active .theme-name,
+.theme-browser .theme.active .theme-name * {
+	color: #fff;
+}
+
+.theme-browser .theme.active .theme-name strong {
+	color: var(--gold);
+}
+
+.theme-browser .theme.active .theme-actions .button {
+	background: var(--gold);
+	border-color: var(--gold-2);
+	color: var(--ink);
+}
+
+.theme-browser .theme .theme-name {
+	font-weight: 650;
+	color: var(--ink);
+}
+
+/* ---------- Customizer ---------- */
+
+body.wp-customizer #customize-controls {
+	background: #fff;
+}
+
+body.wp-customizer .customize-pane-parent {
+	border-color: var(--line);
+}
+
+body.wp-customizer .control-section .accordion-section-title {
+	font-weight: 650;
+	color: var(--ink);
+	padding: 16px 20px;
+	border-bottom: 1px solid #eef2f6;
+}
+
+body.wp-customizer .control-section .accordion-section-title:hover,
+body.wp-customizer .control-section .accordion-section-title:focus {
+	background: var(--soft);
+}
+
+body.wp-customizer .customize-section-title h3,
+body.wp-customizer .customize-section-title .customize-section-description {
+	color: var(--ink);
+}
+
+body.wp-customizer .customize-section-description {
+	color: var(--muted);
+}
+
+body.wp-customizer .customize-control label {
+	font-weight: 600;
+	color: var(--ink);
+}
+
+body.wp-customizer #customize-header-actions .button-primary {
+	border-radius: 999px;
+	min-width: 92px;
+}
+
+body.wp-customizer #customize-header-actions .button-primary:disabled {
+	background: #e7ebf1;
+	color: var(--muted);
+	box-shadow: none;
+}
+
+/* ---------- Responsive admin ---------- */
+
+@media (max-width: 782px) {
+	.wp-list-table td,
+	.wp-list-table th {
+		padding: 12px 10px;
+	}
+
+	.salu-stat__value {
+		font-size: 26px;
+	}
+
+	.salu-stats {
+		grid-template-columns: 1fr;
+	}
+}
+
+/* Hide the "Drag boxes here" placeholder once the dashboard has no side boxes. */
+#dashboard-widgets .empty-container {
+	display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.salu-stat,
+	.wp-list-table tbody tr {
+		transition: none !important;
+	}
+}
