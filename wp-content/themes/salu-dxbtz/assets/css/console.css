@@ -75,13 +75,17 @@ body.salu-console-on #wpfooter {
 	color: #FFFFFF;
 	background: #0B1729;
 	border-right: 1px solid #26374D;
+	scrollbar-width: thin;
+	scrollbar-color: #26374D transparent;
 }
 
 .sc-brand {
 	display: flex;
 	align-items: center;
 	gap: 12px;
-	padding: 6px 10px 24px;
+	padding: 6px 10px 20px;
+	margin-bottom: 14px;
+	border-bottom: 1px solid #26374D;
 	color: #FFFFFF;
 	text-decoration: none;
 }
@@ -148,6 +152,13 @@ body.salu-console-on #wpfooter {
 	outline: none;
 }
 
+.sc-link:focus-visible {
+	box-shadow: inset 0 0 0 2px #55A6FF;
+}
+
+.sc-link:hover .sc-icon { color: #FFFFFF; }
+.sc-link.is-current .sc-icon { color: #55A6FF; }
+
 .sc-link.is-current {
 	background: #183B63;
 	color: #FFFFFF;
@@ -181,8 +192,11 @@ body.salu-console-on #wpfooter {
 	display: flex;
 	align-items: center;
 	gap: 12px;
-	padding: 14px 10px 4px;
-	border-top: 1px solid #26374D;
+	margin-top: 18px;
+	padding: 12px;
+	border: 1px solid #26374D;
+	border-radius: 12px;
+	background: #111F35;
 	color: #FFFFFF;
 }
 
