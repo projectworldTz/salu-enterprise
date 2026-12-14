@@ -131,18 +131,18 @@ function salu_console_icon( $name ) {
  */
 function salu_console_nav() {
 	return array(
-		array( 'label' => __( 'Dashboard', 'salu-dxbtz' ), 'page' => 'salu-console', 'cap' => 'edit_pages', 'icon' => 'dashboard' ),
-		array( 'label' => __( 'Manage Pages', 'salu-dxbtz' ), 'page' => 'salu-pages', 'cap' => 'edit_pages', 'icon' => 'pages' ),
-		array( 'label' => __( 'Page Images & Products', 'salu-dxbtz' ), 'page' => 'salu-page-images', 'cap' => 'edit_theme_options', 'icon' => 'images' ),
-		array( 'label' => __( 'Quotation Requests', 'salu-dxbtz' ), 'page' => 'salu-requests', 'cap' => 'edit_pages', 'icon' => 'inbox' ),
-		array( 'label' => __( 'Media Library', 'salu-dxbtz' ), 'url' => admin_url( 'upload.php' ), 'cap' => 'upload_files', 'icon' => 'media' ),
-		array( 'label' => __( 'Website Settings', 'salu-dxbtz' ), 'page' => 'salu-website', 'cap' => 'manage_options', 'icon' => 'sliders' ),
-		array( 'label' => __( 'Contact Information', 'salu-dxbtz' ), 'page' => 'salu-contact', 'cap' => 'manage_options', 'icon' => 'phone' ),
-		array( 'label' => __( 'WhatsApp Settings', 'salu-dxbtz' ), 'page' => 'salu-whatsapp', 'cap' => 'manage_options', 'icon' => 'chat' ),
-		array( 'label' => __( 'SEO Settings', 'salu-dxbtz' ), 'page' => 'salu-seo', 'cap' => 'manage_options', 'icon' => 'search' ),
-		array( 'label' => __( 'Users & Permissions', 'salu-dxbtz' ), 'page' => 'salu-users', 'cap' => 'list_users', 'icon' => 'users' ),
-		array( 'label' => __( 'View Website', 'salu-dxbtz' ), 'url' => home_url( '/' ), 'cap' => 'read', 'icon' => 'external', 'external' => true ),
-		array( 'label' => __( 'Logout', 'salu-dxbtz' ), 'url' => wp_logout_url( admin_url() ), 'cap' => 'read', 'icon' => 'logout', 'logout' => true ),
+		array( 'label' => __( 'Dashboard', 'salu-dxbtz' ), 'page' => 'salu-console', 'cap' => 'edit_pages', 'group' => __( 'Overview', 'salu-dxbtz' ), 'icon' => 'dashboard' ),
+		array( 'label' => __( 'Manage Pages', 'salu-dxbtz' ), 'page' => 'salu-pages', 'cap' => 'edit_pages', 'group' => __( 'Content', 'salu-dxbtz' ), 'icon' => 'pages' ),
+		array( 'label' => __( 'Page Images & Products', 'salu-dxbtz' ), 'page' => 'salu-page-images', 'cap' => 'edit_theme_options', 'group' => __( 'Content', 'salu-dxbtz' ), 'icon' => 'images' ),
+		array( 'label' => __( 'Media Library', 'salu-dxbtz' ), 'url' => admin_url( 'upload.php' ), 'cap' => 'upload_files', 'group' => __( 'Content', 'salu-dxbtz' ), 'icon' => 'media' ),
+		array( 'label' => __( 'Quotation Requests', 'salu-dxbtz' ), 'page' => 'salu-requests', 'cap' => 'edit_pages', 'group' => __( 'Enquiries', 'salu-dxbtz' ), 'icon' => 'inbox' ),
+		array( 'label' => __( 'Website Settings', 'salu-dxbtz' ), 'page' => 'salu-website', 'cap' => 'manage_options', 'group' => __( 'Settings', 'salu-dxbtz' ), 'icon' => 'sliders' ),
+		array( 'label' => __( 'Contact Information', 'salu-dxbtz' ), 'page' => 'salu-contact', 'cap' => 'manage_options', 'group' => __( 'Settings', 'salu-dxbtz' ), 'icon' => 'phone' ),
+		array( 'label' => __( 'WhatsApp Settings', 'salu-dxbtz' ), 'page' => 'salu-whatsapp', 'cap' => 'manage_options', 'group' => __( 'Settings', 'salu-dxbtz' ), 'icon' => 'chat' ),
+		array( 'label' => __( 'SEO Settings', 'salu-dxbtz' ), 'page' => 'salu-seo', 'cap' => 'manage_options', 'group' => __( 'Settings', 'salu-dxbtz' ), 'icon' => 'search' ),
+		array( 'label' => __( 'Users & Permissions', 'salu-dxbtz' ), 'page' => 'salu-users', 'cap' => 'list_users', 'group' => __( 'Settings', 'salu-dxbtz' ), 'icon' => 'users' ),
+		array( 'label' => __( 'View Website', 'salu-dxbtz' ), 'url' => home_url( '/' ), 'cap' => 'read', 'group' => '', 'icon' => 'external', 'external' => true ),
+		array( 'label' => __( 'Logout', 'salu-dxbtz' ), 'url' => wp_logout_url( admin_url() ), 'cap' => 'read', 'group' => '', 'icon' => 'logout', 'logout' => true ),
 	);
 }
 
@@ -290,24 +290,38 @@ function salu_console_sidebar() {
 
 		<nav class="sc-nav">
 			<ul>
-				<?php foreach ( salu_console_nav() as $item ) : ?>
 					<?php
-					if ( ! current_user_can( $item['cap'] ) ) {
-						continue;
-					}
-					$href    = isset( $item['page'] ) ? salu_console_url( $item['page'] ) : $item['url'];
-					$active  = isset( $item['page'] ) && $item['page'] === $current;
-					$classes = 'sc-link' . ( $active ? ' is-current' : '' ) . ( ! empty( $item['logout'] ) ? ' sc-link--logout' : '' );
-					$target  = ! empty( $item['external'] ) ? ' target="_blank" rel="noopener"' : '';
-					?>
-					<li>
-						<a class="<?php echo esc_attr( $classes ); ?>" href="<?php echo esc_url( $href ); ?>"<?php echo $target; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- fixed attribute string. ?>>
-							<?php echo salu_console_icon( $item['icon'] ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- trusted SVG. ?>
-							<span><?php echo esc_html( $item['label'] ); ?></span>
-						</a>
-					</li>
-				<?php endforeach; ?>
-			</ul>
+					$pending    = current_user_can( 'edit_pages' ) ? (int) salu_console_request_stats()['pending'] : 0;
+					$last_group = null;
+					foreach ( salu_console_nav() as $item ) :
+						if ( ! current_user_can( $item['cap'] ) ) {
+							continue;
+						}
+						$group = isset( $item['group'] ) ? $item['group'] : '';
+						if ( $group !== $last_group ) {
+							if ( '' === $group ) {
+								echo '<li class="sc-sep" aria-hidden="true"></li>';
+							} else {
+								echo '<li class="sc-group">' . esc_html( $group ) . '</li>';
+							}
+							$last_group = $group;
+						}
+						$href    = isset( $item['page'] ) ? salu_console_url( $item['page'] ) : $item['url'];
+						$active  = isset( $item['page'] ) && $item['page'] === $current;
+						$classes = 'sc-link' . ( $active ? ' is-current' : '' ) . ( ! empty( $item['logout'] ) ? ' sc-link--logout' : '' );
+						$target  = ! empty( $item['external'] ) ? ' target="_blank" rel="noopener"' : '';
+						?>
+						<li>
+							<a class="<?php echo esc_attr( $classes ); ?>" href="<?php echo esc_url( $href ); ?>"<?php echo $target; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- fixed attribute string. ?>>
+								<?php echo salu_console_icon( $item['icon'] ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- trusted SVG. ?>
+								<span><?php echo esc_html( $item['label'] ); ?></span>
+								<?php if ( isset( $item['page'] ) && 'salu-requests' === $item['page'] && $pending > 0 ) : ?>
+									<span class="sc-badge" aria-label="<?php echo esc_attr( sprintf( _n( '%d new request', '%d new requests', $pending, 'salu-dxbtz' ), $pending ) ); ?>"><?php echo esc_html( (string) $pending ); ?></span>
+								<?php endif; ?>
+							</a>
+						</li>
+					<?php endforeach; ?>
+				</ul>
 		</nav>
 
 		<div class="sc-user">

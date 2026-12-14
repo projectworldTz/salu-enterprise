@@ -85,8 +85,8 @@ body.salu-console-on #wpfooter {
 	display: flex;
 	align-items: center;
 	gap: 12px;
-	padding: 6px 10px 20px;
-	margin-bottom: 14px;
+	padding: 4px 10px 12px;
+	margin-bottom: 6px;
 	border-bottom: 1px solid #26374D;
 	color: #FFFFFF;
 	text-decoration: none;
@@ -138,7 +138,7 @@ body.salu-console-on #wpfooter {
 	display: flex;
 	align-items: center;
 	gap: 12px;
-	padding: 10px 12px;
+	padding: 7px 12px;
 	border-radius: 10px;
 	color: #FFFFFF;
 	font-size: 0.92rem;
@@ -194,8 +194,8 @@ body.salu-console-on #wpfooter {
 	display: flex;
 	align-items: center;
 	gap: 12px;
-	margin-top: 18px;
-	padding: 12px;
+	margin-top: 10px;
+	padding: 8px 10px;
 	border: 1px solid #26374D;
 	border-radius: 12px;
 	background: #111F35;
@@ -209,13 +209,46 @@ body.salu-console-on #wpfooter {
 .sc-avatar {
 	display: grid;
 	place-items: center;
-	width: 38px;
-	height: 38px;
+	width: 34px;
+	height: 34px;
 	border-radius: 50%;
 	background: #183B63;
 	color: #FFFFFF;
 	font-weight: 700;
 	flex: none;
+}
+
+/* Sidebar sections, divider and count badge */
+.sc-nav .sc-group {
+	list-style: none;
+	padding: 10px 12px 4px;
+	color: #A9BCD2;
+	font-size: 0.68rem;
+	font-weight: 700;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+}
+
+.sc-nav .sc-sep {
+	list-style: none;
+	height: 1px;
+	margin: 8px 8px;
+	background: #26374D;
+}
+
+.sc-badge {
+	margin-left: auto;
+	display: inline-grid;
+	place-items: center;
+	min-width: 22px;
+	height: 20px;
+	padding: 0 7px;
+	border-radius: 999px;
+	background: #55A6FF;
+	color: #0B1729;
+	font-size: 0.72rem;
+	font-weight: 700;
+	line-height: 1;
 }
 
 /* Sidebar links: white before hover. Higher specificity than the WordPress
@@ -1021,4 +1054,10 @@ a.sc-card:hover,
 	.sc-head { flex-direction: column; align-items: flex-start; }
 	.sc-search { max-width: none; }
 	.sc-toolbar { padding: 14px 16px; }
+}
+
+/* Horizontal menu on small screens: section labels and dividers are not needed. */
+@media (max-width: 960px) {
+	.sc-nav .sc-group,
+	.sc-nav .sc-sep { display: none; }
 }
