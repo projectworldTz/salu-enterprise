@@ -18,7 +18,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 if ( ! defined( 'SALU_SETUP_VERSION' ) ) {
-	define( 'SALU_SETUP_VERSION', 1 );
+	define( 'SALU_SETUP_VERSION', 2 );
 }
 
 /**
@@ -46,16 +46,16 @@ function salu_setup_menu_items() {
 function salu_setup_photo_map() {
 	return array(
 		'home_hero'            => array( array( 'home1', 'Home hero' ) ),
-		'home_cat_industrial'  => array( array( 'h9', 'Home card Industrial & Automotive' ) ),
-		'home_cat_electronics' => array( array( 'h10', 'Home card Electronics & Technology' ) ),
+		'home_cat_industrial'  => array( array( 'h9', 'Home card Industrial and Automotive' ) ),
+		'home_cat_electronics' => array( array( 'h10', 'Home card Electronics and Technology' ) ),
 		'about_banner'         => array( array( 'h4', 'About banner' ) ),
 		'about_main'           => array( array( 'h20', 'About main photo' ) ),
 		'about_gallery'        => array( array( 'h5', 'About gallery 1' ), array( 'h6', 'About gallery 2' ) ),
-		'industrial_banner'    => array( array( 'home2', 'Industrial & Automotive banner' ) ),
-		'industrial'           => array( array( 'h7', 'Industrial & Automotive product' ) ),
-		'electronics_banner'   => array( array( '12', 'Electronics & Technology banner' ) ),
-		'electronics'          => array( array( 'h13', 'Electronics & Technology product' ) ),
-		'wholesale_banner'     => array( array( 'h14', 'Wholesale & Procurement banner' ) ),
+		'industrial_banner'    => array( array( 'home2', 'Industrial and Automotive banner' ) ),
+		'industrial'           => array( array( 'h7', 'Industrial and Automotive product' ) ),
+		'electronics_banner'   => array( array( '12', 'Electronics and Technology banner' ) ),
+		'electronics'          => array( array( 'h13', 'Electronics and Technology product' ) ),
+		'wholesale_banner'     => array( array( 'h14', 'Wholesale and Procurement banner' ) ),
 		'wholesale'            => array(
 			array( 'h16', 'Wholesale & Procurement product 1' ),
 			array( 'home3', 'Wholesale & Procurement product 2' ),
@@ -181,7 +181,13 @@ function salu_setup_import_photo( $base, $title ) {
 		)
 	);
 	if ( $found ) {
-		return (int) $found[0];
+		// Keep titles and alt text of photos this step imported up to date.
+		$existing_id = (int) $found[0];
+		if ( get_the_title( $existing_id ) !== $title ) {
+			wp_update_post( array( 'ID' => $existing_id, 'post_title' => $title ) );
+		}
+		update_post_meta( $existing_id, '_wp_attachment_image_alt', $title );
+		return $existing_id;
 	}
 
 	$source = get_template_directory() . '/assets/photos/' . $base . '.webp';
