@@ -69,10 +69,22 @@ if ( ! empty( $salu_photos ) ) :
 				<header class="section-head">
 					<h2><?php echo esc_html( get_the_title() ); ?></h2>
 				</header>
-				<div class="photo-grid">
+				<div class="product-tools" data-product-search>
+					<label class="product-search">
+						<span class="screen-reader-text"><?php esc_html_e( 'Search products', 'salu-dxbtz' ); ?></span>
+						<input type="search" class="product-search-input" placeholder="<?php esc_attr_e( 'Search by name or description', 'salu-dxbtz' ); ?>" autocomplete="off" aria-controls="product-grid" />
+					</label>
+					<p class="product-count" aria-live="polite"></p>
+					<button type="button" class="btn btn-ghost btn-sm product-clear" hidden><?php esc_html_e( 'Clear search', 'salu-dxbtz' ); ?></button>
+				</div>
+				<div class="photo-grid" id="product-grid">
 					<?php foreach ( $salu_photos as $salu_photo ) : ?>
 						<?php salu_render_product_card( $salu_photo ); ?>
 					<?php endforeach; ?>
+				</div>
+				<div class="product-empty" hidden>
+					<p><?php esc_html_e( 'No products match your search. Try another word, or send us the product you need and we will source it.', 'salu-dxbtz' ); ?></p>
+					<a class="btn btn-primary btn-sm" href="<?php echo esc_url( salu_page_url( 'contact' ) ); ?>"><?php esc_html_e( 'Request a Quotation', 'salu-dxbtz' ); ?></a>
 				</div>
 			</div>
 		</section>

@@ -1,0 +1,459 @@
+/*
+ * SALU DXBTZ – homepage sections, product search and the corporate footer.
+ * Loaded after theme.css and motion.css. Sections only render when they have content.
+ */
+
+:root {
+	--sec-ink: #0f172a;
+	--sec-muted: #5b6678;
+	--sec-line: #e3e8f1;
+	--sec-navy: #0b1729;
+	--sec-blue: #2563eb;
+	--sec-radius: 16px;
+}
+
+.section-tight { padding-block: clamp(36px, 5vw, 56px); }
+
+/* ---------- Partner and brand logos ---------- */
+
+.partners-title {
+	margin: 0 0 18px;
+	color: var(--sec-muted);
+	font-size: 0.78rem;
+	font-weight: 700;
+	letter-spacing: 0.14em;
+	text-align: center;
+	text-transform: uppercase;
+}
+
+.partner-logos {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 14px;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.partner-logo {
+	display: grid;
+	place-items: center;
+	height: 84px;
+	padding: 16px;
+	border: 1px solid var(--sec-line);
+	border-radius: 12px;
+	background: #fff;
+}
+
+.partner-logo img {
+	max-width: 100%;
+	max-height: 100%;
+	width: auto;
+	height: auto;
+	object-fit: contain;
+	filter: grayscale(1) contrast(1.05);
+	opacity: 0.75;
+	transition: filter 0.3s ease, opacity 0.3s ease;
+}
+
+.partner-logo:hover img,
+.partner-logo:focus-within img {
+	filter: none;
+	opacity: 1;
+}
+
+@media (min-width: 720px) {
+	.partner-logos { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+@media (min-width: 1000px) {
+	.partner-logos { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+}
+
+/* ---------- Company figures ---------- */
+
+.stats-band { background: var(--sec-navy); color: #fff; }
+
+.stats {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+	gap: 28px 20px;
+	text-align: center;
+}
+
+.stat-value {
+	margin: 0;
+	color: #fff;
+	font-size: clamp(2.2rem, 4.5vw, 3.2rem);
+	font-weight: 700;
+	line-height: 1.05;
+	font-variant-numeric: tabular-nums;
+}
+
+.stat-label {
+	margin: 8px 0 0;
+	color: rgba(255, 255, 255, 0.72);
+	font-size: 0.95rem;
+}
+
+
+/* ---------- Why choose SALU DXBTZ ---------- */
+
+.why-grid {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: 18px;
+}
+
+.why-item {
+	padding: 26px 24px;
+	border: 1px solid var(--sec-line);
+	border-radius: var(--sec-radius);
+	background: #fff;
+	transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.why-item h3 {
+	margin: 14px 0 8px;
+	color: var(--sec-ink);
+	font-size: 1.05rem;
+}
+
+.why-item p {
+	margin: 0;
+	color: var(--sec-muted);
+	line-height: 1.6;
+}
+
+.why-icon {
+	display: grid;
+	place-items: center;
+	width: 42px;
+	height: 42px;
+	border-radius: 12px;
+	background: #e8f1ff;
+	color: #1d4ed8;
+}
+
+.why-icon .sc-icon,
+.why-icon svg {
+	width: 20px;
+	height: 20px;
+}
+
+@media (hover: hover) {
+	.why-item:hover {
+		transform: translateY(-3px);
+		box-shadow: 0 18px 34px -24px rgba(15, 23, 42, 0.35);
+	}
+}
+
+@media (min-width: 720px) {
+	.why-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (min-width: 1000px) {
+	.why-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+/* ---------- Testimonials ---------- */
+
+.testimonial-grid {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: 18px;
+}
+
+.testimonial {
+	margin: 0;
+	padding: 28px;
+	border: 1px solid var(--sec-line);
+	border-radius: var(--sec-radius);
+	background: #fff;
+}
+
+.testimonial blockquote {
+	margin: 0;
+}
+
+.testimonial blockquote p {
+	margin: 0;
+	color: var(--sec-ink);
+	font-size: 1.02rem;
+	line-height: 1.65;
+}
+
+.testimonial figcaption {
+	display: grid;
+	gap: 2px;
+	margin-top: 18px;
+	color: var(--sec-muted);
+	font-size: 0.9rem;
+}
+
+.testimonial figcaption strong {
+	color: var(--sec-ink);
+}
+
+@media (min-width: 900px) {
+	.testimonial-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+/* ---------- FAQ accordion (native details: keyboard and screen-reader friendly) ---------- */
+
+.faq { max-width: 880px; }
+
+.faq-list {
+	display: grid;
+	gap: 12px;
+}
+
+.faq-item {
+	border: 1px solid var(--sec-line);
+	border-radius: 12px;
+	background: #fff;
+	overflow: hidden;
+	transition: box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.faq-item[open] {
+	border-color: #bcd3f7;
+	box-shadow: 0 12px 26px -20px rgba(37, 99, 235, 0.45);
+}
+
+.faq-item summary {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	padding: 18px 20px;
+	color: var(--sec-ink);
+	font-weight: 600;
+	cursor: pointer;
+	list-style: none;
+}
+
+.faq-item summary::-webkit-details-marker {
+	display: none;
+}
+
+.faq-item summary:focus-visible {
+	outline: 3px solid rgba(37, 99, 235, 0.4);
+	outline-offset: -3px;
+}
+
+.faq-icon {
+	position: relative;
+	flex: none;
+	width: 26px;
+	height: 26px;
+	border-radius: 50%;
+	background: #eef4ff;
+	transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.faq-icon::before,
+.faq-icon::after {
+	content: "";
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	width: 10px;
+	height: 2px;
+	margin: -1px 0 0 -5px;
+	border-radius: 2px;
+	background: #1d4ed8;
+	transition: transform 0.3s ease;
+}
+
+.faq-icon::after {
+	transform: rotate(90deg);
+}
+
+.faq-item[open] .faq-icon {
+	transform: rotate(180deg);
+	background: #1d4ed8;
+}
+
+.faq-item[open] .faq-icon::before,
+.faq-item[open] .faq-icon::after {
+	background: #fff;
+}
+
+.faq-item[open] .faq-icon::after {
+	transform: rotate(0deg);
+}
+
+.faq-answer {
+	padding: 0 20px 20px;
+	animation: salu-faq-in 0.3s ease both;
+}
+
+.faq-answer p {
+	margin: 0;
+	color: var(--sec-muted);
+	line-height: 1.65;
+}
+
+@keyframes salu-faq-in {
+	from { opacity: 0; transform: translateY(-4px); }
+	to { opacity: 1; transform: none; }
+}
+
+/* ---------- Product search (service pages) ---------- */
+
+.product-tools {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 12px 16px;
+	margin: 0 0 22px;
+}
+
+.product-search {
+	flex: 1 1 280px;
+	max-width: 480px;
+}
+
+.product-search-input {
+	width: 100%;
+	min-height: 46px;
+	padding: 0 16px;
+	border: 1px solid #d3dbe7;
+	border-radius: 999px;
+	background: #fff;
+	color: var(--sec-ink);
+	font: inherit;
+	transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-search-input:focus {
+	border-color: var(--sec-blue);
+	box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.14);
+	outline: none;
+}
+
+.product-count {
+	margin: 0;
+	color: var(--sec-muted);
+	font-size: 0.92rem;
+}
+
+.product-clear[hidden],
+.product-empty[hidden],
+.product-card[hidden] {
+	display: none;
+}
+
+.product-empty {
+	padding: 28px;
+	border: 1px dashed #c9d3e2;
+	border-radius: var(--sec-radius);
+	background: #fff;
+	text-align: center;
+}
+
+.product-empty p {
+	margin: 0 0 16px;
+	color: var(--sec-muted);
+}
+
+.btn-sm {
+	min-height: 40px;
+	padding: 8px 16px;
+	font-size: 0.9rem;
+}
+
+/* ---------- Corporate footer ---------- */
+
+.footer-grid {
+	grid-template-columns: minmax(0, 1fr);
+	gap: 36px 28px;
+}
+
+.footer-social {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	margin: 18px 0 0;
+	padding: 0;
+	list-style: none;
+}
+
+.footer-social a {
+	display: inline-flex;
+	align-items: center;
+	min-height: 36px;
+	padding: 0 14px;
+	border: 1px solid rgba(255, 255, 255, 0.18);
+	border-radius: 999px;
+	color: #fff;
+	font-size: 0.85rem;
+	text-decoration: none;
+	transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.footer-social a:hover,
+.footer-social a:focus-visible {
+	background: rgba(255, 255, 255, 0.1);
+	border-color: rgba(255, 210, 122, 0.7);
+}
+
+.footer-bottom {
+	border-top: 1px solid rgba(255, 255, 255, 0.12);
+	padding-top: 22px;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px 24px;
+}
+
+.footer-bottom p {
+	margin: 0;
+	border-top: 0;
+	padding-top: 0;
+}
+
+.footer-legal {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px 20px;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.footer-legal a {
+	color: rgba(255, 255, 255, 0.7);
+	font-size: 0.88rem;
+	text-decoration: none;
+}
+
+.footer-legal a:hover,
+.footer-legal a:focus-visible {
+	color: #ffd27a;
+}
+
+@media (min-width: 720px) {
+	.footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (min-width: 1000px) {
+	.footer-grid { grid-template-columns: 1.4fr 1fr 1fr 1.2fr; }
+}
+
+/* ---------- Reduced motion ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+	.faq-answer,
+	.partner-logo img,
+	.faq-icon,
+	.faq-icon::before,
+	.faq-icon::after,
+	.why-item,
+	.faq-item {
+		animation: none !important;
+		transition: none !important;
+	}
+}

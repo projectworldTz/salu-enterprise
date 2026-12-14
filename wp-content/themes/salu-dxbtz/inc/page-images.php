@@ -47,6 +47,11 @@ function salu_photo_placements() {
 			'label' => __( 'Category card: Wholesale & Procurement', 'salu-dxbtz' ),
 			'max'   => 1,
 		),
+		'home_partners'        => array(
+			'page'  => __( 'Home', 'salu-dxbtz' ),
+			'label' => __( 'Partner and brand logos (the section is hidden while empty)', 'salu-dxbtz' ),
+			'max'   => 12,
+		),
 		'about_main'           => array(
 			'page'  => __( 'About', 'salu-dxbtz' ),
 			'label' => __( 'Main photo beside the company text', 'salu-dxbtz' ),

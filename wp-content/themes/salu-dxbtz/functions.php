@@ -9,7 +9,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'SALU_VERSION', '1.1.0' );
+define( 'SALU_VERSION', '1.3.2' );
 
 require_once get_template_directory() . '/inc/customizer.php';
 require_once get_template_directory() . '/inc/content.php';
@@ -22,6 +22,7 @@ require_once get_template_directory() . '/inc/page-images.php';
 require_once get_template_directory() . '/inc/console.php';
 require_once get_template_directory() . '/inc/layout.php';
 require_once get_template_directory() . '/inc/setup.php';
+require_once get_template_directory() . '/inc/sections.php';
 
 /**
  * Sends baseline security headers on front-end responses.
@@ -93,6 +94,7 @@ add_action( 'after_setup_theme', 'salu_theme_setup' );
 function salu_enqueue_assets() {
 	wp_enqueue_style( 'salu-main', get_theme_file_uri( 'assets/css/theme.css' ), array(), SALU_VERSION );
 	wp_enqueue_style( 'salu-motion', get_theme_file_uri( 'assets/css/motion.css' ), array( 'salu-main' ), SALU_VERSION );
+	wp_enqueue_style( 'salu-sections', get_theme_file_uri( 'assets/css/sections.css' ), array( 'salu-main' ), SALU_VERSION );
 	wp_enqueue_script(
 		'salu-motion',
 		get_theme_file_uri( 'assets/js/motion.js' ),

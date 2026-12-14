@@ -71,12 +71,46 @@ get_header();
 	</section>
 
 	<?php
+	$salu_partners = salu_photo_items( 'home_partners' );
+	if ( ! empty( $salu_partners ) ) :
+		?>
+		<section class="section section-tight partners" aria-labelledby="partners-title">
+			<div class="container">
+				<p class="partners-title" id="partners-title"><?php esc_html_e( 'Partners and brands', 'salu-dxbtz' ); ?></p>
+				<ul class="partner-logos">
+					<?php foreach ( $salu_partners as $salu_partner ) : ?>
+						<li class="partner-logo">
+							<img src="<?php echo esc_url( $salu_partner['url'] ); ?>" alt="<?php echo esc_attr( $salu_partner['alt'] ); ?>" width="<?php echo esc_attr( (string) $salu_partner['width'] ); ?>" height="<?php echo esc_attr( (string) $salu_partner['height'] ); ?>" loading="lazy" decoding="async" />
+						</li>
+					<?php endforeach; ?>
+				</ul>
+			</div>
+		</section>
+	<?php endif; ?>
+
+	<?php
 	$salu_intro = salu_photo_items( 'home_intro' );
 	if ( ! empty( $salu_intro ) ) :
 		?>
 		<section class="section">
 			<div class="container">
 				<?php salu_render_photo_split( $salu_intro[0], true ); ?>
+			</div>
+		</section>
+	<?php endif; ?>
+
+	<?php
+	$salu_stats = salu_home_stats();
+	if ( ! empty( $salu_stats ) ) :
+		?>
+		<section class="section section-tight stats-band" aria-label="<?php esc_attr_e( 'Company figures', 'salu-dxbtz' ); ?>">
+			<div class="container stats">
+				<?php foreach ( $salu_stats as $salu_stat ) : ?>
+					<div class="stat">
+						<p class="stat-value"<?php echo ctype_digit( $salu_stat['value'] ) ? ' data-count-to="' . esc_attr( $salu_stat['value'] ) . '"' : ''; ?>><?php echo esc_html( $salu_stat['value'] ); ?></p>
+						<p class="stat-label"><?php echo esc_html( $salu_stat['label'] ); ?></p>
+					</div>
+				<?php endforeach; ?>
 			</div>
 		</section>
 	<?php endif; ?>
@@ -99,6 +133,83 @@ get_header();
 			</ol>
 		</div>
 	</section>
+
+	<?php
+	$salu_why = salu_home_why_items();
+	if ( ! empty( $salu_why ) ) :
+		?>
+		<section class="section" aria-labelledby="why-title">
+			<div class="container">
+				<header class="section-head">
+					<p class="eyebrow"><?php echo esc_html( salu_text( 'why_eyebrow' ) ); ?></p>
+					<h2 id="why-title"><?php echo esc_html( salu_text( 'why_title' ) ); ?></h2>
+				</header>
+				<div class="why-grid">
+					<?php foreach ( $salu_why as $salu_item ) : ?>
+						<article class="why-item">
+							<span class="why-icon" aria-hidden="true"><?php echo salu_icon( 'check' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- trusted SVG. ?></span>
+							<h3><?php echo esc_html( $salu_item['title'] ); ?></h3>
+							<?php if ( '' !== $salu_item['text'] ) : ?>
+								<p><?php echo esc_html( $salu_item['text'] ); ?></p>
+							<?php endif; ?>
+						</article>
+					<?php endforeach; ?>
+				</div>
+			</div>
+		</section>
+	<?php endif; ?>
+
+	<?php
+	$salu_quotes = salu_home_testimonials();
+	if ( ! empty( $salu_quotes ) ) :
+		?>
+		<section class="section section-alt" aria-labelledby="testimonials-title">
+			<div class="container">
+				<header class="section-head">
+					<h2 id="testimonials-title"><?php echo esc_html( salu_text( 'testimonials_title' ) ); ?></h2>
+				</header>
+				<div class="testimonial-grid">
+					<?php foreach ( $salu_quotes as $salu_quote ) : ?>
+						<figure class="testimonial">
+							<blockquote><p><?php echo esc_html( $salu_quote['quote'] ); ?></p></blockquote>
+							<?php if ( '' !== $salu_quote['name'] || '' !== $salu_quote['company'] ) : ?>
+								<figcaption>
+									<strong><?php echo esc_html( $salu_quote['name'] ); ?></strong>
+									<?php if ( '' !== $salu_quote['company'] ) : ?>
+										<span><?php echo esc_html( $salu_quote['company'] ); ?></span>
+									<?php endif; ?>
+								</figcaption>
+							<?php endif; ?>
+						</figure>
+					<?php endforeach; ?>
+				</div>
+			</div>
+		</section>
+	<?php endif; ?>
+
+	<?php
+	$salu_faq = salu_home_faq_items();
+	if ( ! empty( $salu_faq ) ) :
+		?>
+		<section class="section" aria-labelledby="faq-title">
+			<div class="container faq">
+				<header class="section-head">
+					<h2 id="faq-title"><?php echo esc_html( salu_text( 'faq_title' ) ); ?></h2>
+				</header>
+				<div class="faq-list">
+					<?php foreach ( $salu_faq as $salu_entry ) : ?>
+						<details class="faq-item">
+							<summary>
+								<span><?php echo esc_html( $salu_entry['q'] ); ?></span>
+								<span class="faq-icon" aria-hidden="true"></span>
+							</summary>
+							<div class="faq-answer"><p><?php echo esc_html( $salu_entry['a'] ); ?></p></div>
+						</details>
+					<?php endforeach; ?>
+				</div>
+			</div>
+		</section>
+	<?php endif; ?>
 
 	<section class="cta-band">
 		<div class="container cta-inner">

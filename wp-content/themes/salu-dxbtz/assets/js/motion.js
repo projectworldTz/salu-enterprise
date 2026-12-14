@@ -100,4 +100,91 @@
 			observer.observe( el );
 		} );
 	}
+	// ---------- Company figures: count up once, when they come into view ----------
+	function countUp( el ) {
+		var end = parseInt( el.getAttribute( 'data-count-to' ), 10 );
+		if ( ! end ) {
+			return;
+		}
+		var start = null;
+		var duration = 1400;
+		el.textContent = '0';
+		var step = function ( timestamp ) {
+			if ( start === null ) {
+				start = timestamp;
+			}
+			var progress = Math.min( ( timestamp - start ) / duration, 1 );
+			var eased = 1 - Math.pow( 1 - progress, 3 );
+			el.textContent = String( Math.round( end * eased ) );
+			if ( progress < 1 ) {
+				window.requestAnimationFrame( step );
+			}
+		};
+		window.requestAnimationFrame( step );
+	}
+
+	var counters = document.querySelectorAll( '[data-count-to]' );
+	if ( counters.length && ! reduceMotion && 'IntersectionObserver' in window ) {
+		var countObserver = new IntersectionObserver( function ( entries, obs ) {
+			entries.forEach( function ( entry ) {
+				if ( entry.isIntersecting ) {
+					obs.unobserve( entry.target );
+					countUp( entry.target );
+				}
+			} );
+		}, { threshold: 0.4 } );
+		counters.forEach( function ( el ) {
+			countObserver.observe( el );
+		} );
+	}
+
+	// ---------- Product search on the service pages (no page reload) ----------
+	var searchTools = document.querySelector( '[data-product-search]' );
+	var productGrid = document.getElementById( 'product-grid' );
+
+	if ( searchTools && productGrid ) {
+		var searchInput = searchTools.querySelector( '.product-search-input' );
+		var clearButton = searchTools.querySelector( '.product-clear' );
+		var countLabel = searchTools.querySelector( '.product-count' );
+		var emptyNote = document.querySelector( '.product-empty' );
+		var cards = Array.prototype.slice.call( productGrid.querySelectorAll( '.product-card' ) );
+		var haystacks = cards.map( function ( card ) {
+			return card.textContent.replace( /\s+/g, ' ' ).toLowerCase();
+		} );
+
+		var applySearch = function () {
+			var query = searchInput.value.trim().toLowerCase();
+			var shown = 0;
+			cards.forEach( function ( card, index ) {
+				var match = '' === query || haystacks[ index ].indexOf( query ) !== -1;
+				card.hidden = ! match;
+				if ( match ) {
+					shown++;
+				}
+			} );
+			countLabel.textContent = '' === query
+				? cards.length + ' products'
+				: shown + ' of ' + cards.length + ' products';
+			clearButton.hidden = '' === query;
+			if ( emptyNote ) {
+				emptyNote.hidden = shown !== 0;
+			}
+		};
+
+		searchInput.addEventListener( 'input', applySearch );
+		clearButton.addEventListener( 'click', function () {
+			searchInput.value = '';
+			applySearch();
+			searchInput.focus();
+		} );
+		searchInput.addEventListener( 'keydown', function ( event ) {
+			if ( event.key === 'Escape' && searchInput.value ) {
+				event.preventDefault();
+				searchInput.value = '';
+				applySearch();
+			}
+		} );
+		applySearch();
+	}
+
 }() );
