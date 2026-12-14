@@ -21,6 +21,7 @@ require_once get_template_directory() . '/inc/admin-ui.php';
 require_once get_template_directory() . '/inc/page-images.php';
 require_once get_template_directory() . '/inc/console.php';
 require_once get_template_directory() . '/inc/layout.php';
+require_once get_template_directory() . '/inc/setup.php';
 
 /**
  * Sends baseline security headers on front-end responses.
