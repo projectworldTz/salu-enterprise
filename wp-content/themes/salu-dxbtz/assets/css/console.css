@@ -202,6 +202,15 @@ body.salu-console-on #wpfooter {
 	flex: none;
 }
 
+/* Sidebar links: white before hover. Higher specificity than the WordPress
+ * "body.wp-admin a" link colour in admin.css, which would otherwise win. */
+body.salu-console-on .sc-sidebar a,
+body.salu-console-on .sc-sidebar a:visited,
+body.salu-console-on .sc-sidebar a:focus {
+	color: #FFFFFF;
+	text-decoration: none;
+}
+
 /* ---------- Page shell ---------- */
 
 .sc-page {
