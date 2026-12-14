@@ -3,6 +3,7 @@
  * Home page (used when a static front page is set in Settings > Reading).
  *
  * Text comes from Appearance > Customize > SALU Website Content.
+ * Photos and their descriptions come from SALU > Page Images.
  *
  * @package SALU_DXBTZ
  */
@@ -43,6 +44,8 @@ get_header();
 		</div>
 	</section>
 
+	<?php salu_render_photo_banner( 'home_hero' ); ?>
+
 	<section class="section">
 		<div class="container">
 			<header class="section-head">
@@ -52,16 +55,19 @@ get_header();
 			</header>
 			<div class="cards-grid">
 				<a class="card card-link" href="<?php echo esc_url( salu_page_url( 'industrial-automotive-spare-parts' ) ); ?>">
+					<?php salu_render_card_photo( 'home_cat_industrial' ); ?>
 					<span class="card-icon"><?php echo salu_icon( 'gear' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></span>
 					<h3 class="card-title"><?php echo esc_html( salu_text( 'home_card1_title' ) ); ?></h3>
 					<p><?php echo esc_html( salu_text( 'home_card1_text' ) ); ?></p>
 				</a>
 				<a class="card card-link" href="<?php echo esc_url( salu_page_url( 'electronics-technology' ) ); ?>">
+					<?php salu_render_card_photo( 'home_cat_electronics' ); ?>
 					<span class="card-icon"><?php echo salu_icon( 'chip' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></span>
 					<h3 class="card-title"><?php echo esc_html( salu_text( 'home_card2_title' ) ); ?></h3>
 					<p><?php echo esc_html( salu_text( 'home_card2_text' ) ); ?></p>
 				</a>
 				<a class="card card-link" href="<?php echo esc_url( salu_page_url( 'wholesale-business-procurement' ) ); ?>">
+					<?php salu_render_card_photo( 'home_cat_wholesale' ); ?>
 					<span class="card-icon"><?php echo salu_icon( 'layers' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></span>
 					<h3 class="card-title"><?php echo esc_html( salu_text( 'home_card3_title' ) ); ?></h3>
 					<p><?php echo esc_html( salu_text( 'home_card3_text' ) ); ?></p>
@@ -69,6 +75,17 @@ get_header();
 			</div>
 		</div>
 	</section>
+
+	<?php
+	$salu_intro = salu_photo_items( 'home_intro' );
+	if ( ! empty( $salu_intro ) ) :
+		?>
+		<section class="section">
+			<div class="container">
+				<?php salu_render_photo_split( $salu_intro[0], true ); ?>
+			</div>
+		</section>
+	<?php endif; ?>
 
 	<section class="section section-alt">
 		<div class="container">

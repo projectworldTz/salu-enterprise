@@ -27,6 +27,32 @@ get_header();
 			</div>
 		</section>
 
+		<?php
+		$salu_about_main = salu_photo_items( 'about_main' );
+		if ( ! empty( $salu_about_main ) ) :
+			?>
+			<section class="section">
+				<div class="container">
+					<?php salu_render_photo_split( $salu_about_main[0] ); ?>
+				</div>
+			</section>
+		<?php endif; ?>
+
+		<?php
+		$salu_about_cards = salu_photo_items( 'about_gallery' );
+		if ( ! empty( $salu_about_cards ) ) :
+			?>
+			<section class="section">
+				<div class="container">
+					<div class="photo-grid">
+						<?php foreach ( $salu_about_cards as $salu_card ) : ?>
+							<?php salu_render_photo_card( $salu_card ); ?>
+						<?php endforeach; ?>
+					</div>
+				</div>
+			</section>
+		<?php endif; ?>
+
 		<section class="section section-alt">
 			<div class="container">
 				<header class="section-head">

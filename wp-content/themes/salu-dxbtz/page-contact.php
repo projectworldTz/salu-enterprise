@@ -26,6 +26,8 @@ $salu_wa      = salu_whatsapp_url( __( 'Hello SALU DXBTZ, I would like to reques
 			</div>
 		</section>
 
+		<?php salu_render_photo_banner( 'contact_side' ); ?>
+
 		<section class="section">
 			<div class="container contact-grid">
 				<div class="quote-form-wrap">

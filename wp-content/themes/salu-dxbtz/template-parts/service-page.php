@@ -6,6 +6,7 @@
  *  - eyebrow (string)
  *  - lead    (string)
  *  - groups  (array of array( 'heading' => string, 'items' => string[] ))
+ *  - photos  (array from salu_photo_items(); the first is the featured photo)
  *
  * @package SALU_DXBTZ
  */
@@ -16,6 +17,7 @@ $args = wp_parse_args(
 		'eyebrow' => '',
 		'lead'    => '',
 		'groups'  => array(),
+		'photos'  => array(),
 	)
 );
 
@@ -55,21 +57,28 @@ $salu_group_icons = array( 'gear', 'bolt', 'cart', 'chip', 'shield', 'truck' );
 	</section>
 <?php endif; ?>
 
-<?php if ( ! empty( $args['gallery'] ) ) : ?>
+<?php
+$salu_photos = $args['photos'];
+if ( ! empty( $salu_photos ) ) :
+	$salu_featured = array_shift( $salu_photos );
+	?>
 	<section class="section section-alt">
 		<div class="container">
-			<div class="section-head">
-				<h2><?php esc_html_e( 'Examples of what we source', 'salu-dxbtz' ); ?></h2>
-			</div>
-			<div class="gallery-grid">
-				<?php foreach ( $args['gallery'] as $image ) : ?>
-					<figure class="gallery-item">
-						<img src="<?php echo esc_url( $image['url'] ); ?>" alt="<?php echo esc_attr( $image['alt'] ); ?>" loading="lazy" width="<?php echo (int) $image['width']; ?>" height="<?php echo (int) $image['height']; ?>" />
-					</figure>
-				<?php endforeach; ?>
-			</div>
+			<?php salu_render_photo_split( $salu_featured ); ?>
 		</div>
 	</section>
+
+	<?php if ( ! empty( $salu_photos ) ) : ?>
+		<section class="section">
+			<div class="container">
+				<div class="photo-grid">
+					<?php foreach ( $salu_photos as $salu_photo ) : ?>
+						<?php salu_render_photo_card( $salu_photo ); ?>
+					<?php endforeach; ?>
+				</div>
+			</div>
+		</section>
+	<?php endif; ?>
 <?php endif; ?>
 
 <?php if ( '' !== trim( wp_strip_all_tags( get_the_content() ) ) ) : ?>

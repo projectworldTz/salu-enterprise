@@ -3,7 +3,7 @@
 .salu-pi-grid {
 	display: grid;
 	gap: 20px;
-	grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+	grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
 	margin-top: 16px;
 }
 
@@ -17,7 +17,7 @@
 
 .salu-pi-card-head {
 	display: flex;
-	align-items: baseline;
+	align-items: flex-start;
 	justify-content: space-between;
 	gap: 12px;
 	margin-bottom: 12px;
@@ -25,7 +25,15 @@
 
 .salu-pi-card-head h2 {
 	margin: 0;
-	font-size: 1.1rem;
+	font-size: 1.05rem;
+}
+
+.salu-pi-page {
+	margin: 0 0 2px;
+	color: #646970;
+	font-size: 0.8rem;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
 }
 
 .salu-pi-count {
@@ -40,17 +48,17 @@
 
 .salu-pi-list {
 	display: grid;
-	gap: 10px;
-	grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+	gap: 12px;
 	margin: 0 0 16px;
 	padding: 0;
 	list-style: none;
-	min-height: 0;
 }
 
 .salu-pi-item {
-	margin: 0;
-	padding: 6px;
+	display: grid;
+	grid-template-columns: 150px 1fr;
+	gap: 12px;
+	padding: 10px;
 	background: #f6f7f7;
 	border: 1px solid #dcdcde;
 	border-radius: 6px;
@@ -63,11 +71,28 @@
 	border-radius: 4px;
 }
 
+.salu-pi-fields {
+	display: grid;
+	gap: 8px;
+}
+
+.salu-pi-fields label {
+	display: grid;
+	gap: 2px;
+	font-size: 0.8rem;
+	color: #50575e;
+}
+
+.salu-pi-fields input,
+.salu-pi-fields textarea {
+	width: 100%;
+	max-width: none;
+}
+
 .salu-pi-tools {
+	grid-column: 1 / -1;
 	display: flex;
-	align-items: center;
-	justify-content: space-between;
-	margin-top: 4px;
+	gap: 14px;
 	font-size: 0.85rem;
 }
 
@@ -80,4 +105,8 @@
 	display: flex;
 	flex-wrap: wrap;
 	gap: 8px;
+}
+
+@media (max-width: 782px) {
+	.salu-pi-item { grid-template-columns: 1fr; }
 }

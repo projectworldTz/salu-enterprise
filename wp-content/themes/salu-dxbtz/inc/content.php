@@ -146,59 +146,16 @@ function salu_lines( $key ) {
 }
 
 /**
- * Builds the arguments for the service page section from editable settings.
+ * Builds the arguments for a service page from editable settings and its photos.
  *
  * @param string $slug One of: industrial, electronics, wholesale.
  * @return array
  */
-function salu_gallery_images( $slug ) {
-	// Images chosen on SALU > Page Images take priority.
-	$uploaded = array();
-	foreach ( salu_gallery_saved_ids( $slug ) as $id ) {
-		$src = wp_get_attachment_image_src( $id, 'large' );
-		if ( ! $src ) {
-			continue;
-		}
-		$alt = (string) get_post_meta( $id, '_wp_attachment_image_alt', true );
-		if ( '' === $alt ) {
-			$alt = get_the_title( $id );
-		}
-		$uploaded[] = array(
-			'url'    => $src[0],
-			'alt'    => $alt,
-			'width'  => (int) $src[1],
-			'height' => (int) $src[2],
-		);
-	}
-	if ( ! empty( $uploaded ) ) {
-		return $uploaded;
-	}
-
-	// Otherwise the built-in illustrated tiles from assets/img/gallery/.
-	$dir   = get_template_directory() . '/assets/img/gallery/';
-	$files = glob( $dir . $slug . '-*.svg' );
-	if ( empty( $files ) ) {
-		return array();
-	}
-	sort( $files );
-
-	$images = array();
-	foreach ( $files as $file ) {
-		$images[] = array(
-			'url'    => get_template_directory_uri() . '/assets/img/gallery/' . basename( $file ),
-			'alt'    => ucfirst( str_replace( '-', ' ', preg_replace( '/-\d+\.svg$/', '', basename( $file ) ) ) ),
-			'width'  => 800,
-			'height' => 520,
-		);
-	}
-	return $images;
-}
-
 function salu_service_args( $slug ) {
 	return array(
 		'eyebrow' => salu_text( $slug . '_eyebrow' ),
 		'lead'    => salu_text( $slug . '_lead' ),
-		'gallery' => salu_gallery_images( $slug ),
+		'photos'  => salu_photo_items( $slug ),
 		'groups'  => array(
 			array(
 				'heading' => salu_text( $slug . '_group1_heading' ),
