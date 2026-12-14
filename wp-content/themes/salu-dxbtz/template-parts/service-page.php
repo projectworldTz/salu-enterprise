@@ -64,7 +64,7 @@ if ( ! empty( $salu_photos ) ) :
 	?>
 	<section class="section section-alt">
 		<div class="container">
-			<?php salu_render_photo_split( $salu_featured ); ?>
+			<?php salu_render_product_split( $salu_featured ); ?>
 		</div>
 	</section>
 
@@ -73,7 +73,7 @@ if ( ! empty( $salu_photos ) ) :
 			<div class="container">
 				<div class="photo-grid">
 					<?php foreach ( $salu_photos as $salu_photo ) : ?>
-						<?php salu_render_photo_card( $salu_photo ); ?>
+						<?php salu_render_product_card( $salu_photo ); ?>
 					<?php endforeach; ?>
 				</div>
 			</div>

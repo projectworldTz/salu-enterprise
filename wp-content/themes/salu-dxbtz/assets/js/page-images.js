@@ -1,7 +1,7 @@
 /**
  * SALU DXBTZ – Page Images screen (admin). Uses the WordPress media picker.
  *
- * Each section is a form. Photos are rows; every field is marked with data-field and
+ * Each section is a form. Photos are rows. Every field is marked with data-field and
  * receives its real name (items[n][field]) just before the form is submitted.
  */
 ( function () {
@@ -17,75 +17,123 @@
 		return card.querySelectorAll( '.salu-pi-item' );
 	}
 
+	function maxOf( card ) {
+		return parseInt( card.getAttribute( 'data-max' ), 10 ) || 1;
+	}
+
+	function hasId( card, id, except ) {
+		var rows = rowsOf( card );
+		for ( var i = 0; i < rows.length; i++ ) {
+			if ( rows[ i ] !== except && rows[ i ].getAttribute( 'data-id' ) === id ) {
+				return true;
+			}
+		}
+		return false;
+	}
+
 	function refresh( card ) {
 		var rows = rowsOf( card );
-		var max = parseInt( card.getAttribute( 'data-max' ), 10 ) || 1;
-		var count = card.querySelector( '.salu-pi-count' );
-		var empty = card.querySelector( '.salu-pi-empty' );
-		var upload = card.querySelector( '.salu-pi-upload' );
+		var max = maxOf( card );
 		var i;
 
-		count.textContent = rows.length + ' / ' + max;
-		empty.hidden = rows.length > 0;
+		card.querySelector( '.salu-pi-count' ).textContent = rows.length + ' / ' + max;
+		card.querySelector( '.salu-pi-empty' ).hidden = rows.length > 0;
+
+		var upload = card.querySelector( '.salu-pi-upload' );
 		upload.disabled = rows.length >= max;
 
 		for ( i = 0; i < rows.length; i++ ) {
 			var moves = rows[ i ].querySelectorAll( '.salu-pi-move' );
 			moves[ 0 ].disabled = i === 0;
 			moves[ 1 ].disabled = i === rows.length - 1;
+
+			var feature = rows[ i ].querySelector( '.salu-pi-feature' );
+			if ( feature ) {
+				feature.disabled = i === 0;
+			}
+		}
+	}
+
+	function thumbOf( attachment ) {
+		return ( attachment.sizes && attachment.sizes.thumbnail ) ? attachment.sizes.thumbnail.url : attachment.url;
+	}
+
+	function setRowImage( row, attachment ) {
+		var id = String( attachment.id );
+		row.setAttribute( 'data-id', id );
+		row.querySelector( 'img' ).src = thumbOf( attachment );
+		row.querySelector( '[data-field="id"]' ).value = id;
+
+		// Suggest alt text from the Media Library only when the admin has not written one yet.
+		var alt = row.querySelector( '[data-field="alt"]' );
+		if ( alt && '' === alt.value && attachment.alt ) {
+			alt.value = attachment.alt;
 		}
 	}
 
 	function addPhoto( card, attachment ) {
 		var id = String( attachment.id );
-		var rows = rowsOf( card );
-		var max = parseInt( card.getAttribute( 'data-max' ), 10 ) || 1;
-		var i;
-
-		for ( i = 0; i < rows.length; i++ ) {
-			if ( rows[ i ].getAttribute( 'data-id' ) === id ) {
-				return;
-			}
+		if ( hasId( card, id, null ) ) {
+			return;
 		}
-		if ( rows.length >= max ) {
-			window.alert( 'This section holds up to ' + max + ' photo' + ( max === 1 ? '' : 's' ) + '.' );
+		if ( rowsOf( card ).length >= maxOf( card ) ) {
+			window.alert( 'This section holds up to ' + maxOf( card ) + ' photo' + ( maxOf( card ) === 1 ? '' : 's' ) + '.' );
 			return;
 		}
 
-		var thumb = ( attachment.sizes && attachment.sizes.thumbnail ) ? attachment.sizes.thumbnail.url : attachment.url;
 		var li = document.createElement( 'li' );
 		li.className = 'salu-pi-item';
-		li.setAttribute( 'data-id', id );
 		li.innerHTML =
-			'<img src="' + esc( thumb ) + '" alt="" width="150" height="100" />' +
+			'<img src="" alt="" width="150" height="100" />' +
 			'<div class="salu-pi-fields">' +
-			'<input type="hidden" data-field="id" value="' + esc( id ) + '" />' +
+			'<input type="hidden" data-field="id" value="" />' +
 			'<label>Title<input type="text" data-field="title" maxlength="120" value="" /></label>' +
 			'<label>Description<textarea data-field="text" rows="3" maxlength="400"></textarea></label>' +
+			( card.getAttribute( 'data-featurable' ) === '1' ? '<label>Detailed description (shown when a visitor clicks Details)<textarea data-field="details" rows="6" maxlength="3000"></textarea></label>' : '' ) +
+			'<label>Alt text (describes the photo for screen readers and search engines)<input type="text" data-field="alt" maxlength="150" value="" /></label>' +
 			'<label>Button text (optional)<input type="text" data-field="button" maxlength="40" value="" /></label>' +
 			'<label>Button link (optional, leave empty for the quotation page)<input type="text" data-field="link" maxlength="255" value="" /></label>' +
 			'</div>' +
 			'<div class="salu-pi-tools">' +
+			( card.getAttribute( 'data-featurable' ) === '1' ? '<button type="button" class="button-link salu-pi-feature">Make featured</button>' : '' ) +
+			'<button type="button" class="button-link salu-pi-replace">Replace photo</button>' +
 			'<button type="button" class="button-link salu-pi-move" data-dir="-1">Move up</button>' +
 			'<button type="button" class="button-link salu-pi-move" data-dir="1">Move down</button>' +
-			'<button type="button" class="button-link salu-pi-remove">Remove</button>' +
+			'<button type="button" class="button-link salu-pi-remove">Remove from section</button>' +
 			'</div>';
+
+		setRowImage( li, attachment );
 		card.querySelector( '.salu-pi-list' ).appendChild( li );
 	}
 
-	function openPicker( card ) {
-		var max = parseInt( card.getAttribute( 'data-max' ), 10 ) || 1;
+	function pick( card, row ) {
+		var replacing = !! row;
 		var frame = wp.media( {
-			title: 'Choose photos',
-			button: { text: 'Use these photos' },
+			title: replacing ? 'Replace this photo' : 'Choose photos',
+			button: { text: replacing ? 'Use this photo' : 'Use these photos' },
 			library: { type: 'image' },
-			multiple: max > 1
+			multiple: ! replacing && maxOf( card ) > 1
 		} );
 
 		frame.on( 'select', function () {
-			frame.state().get( 'selection' ).each( function ( attachment ) {
-				addPhoto( card, attachment.toJSON() );
-			} );
+			var selection = frame.state().get( 'selection' );
+
+			if ( replacing ) {
+				var chosen = selection.first();
+				if ( ! chosen ) {
+					return;
+				}
+				var attachment = chosen.toJSON();
+				if ( hasId( card, String( attachment.id ), row ) ) {
+					window.alert( 'That photo is already in this section.' );
+					return;
+				}
+				setRowImage( row, attachment );
+			} else {
+				selection.each( function ( attachment ) {
+					addPhoto( card, attachment.toJSON() );
+				} );
+			}
 			refresh( card );
 		} );
 
@@ -96,29 +144,41 @@
 		refresh( card );
 
 		card.querySelector( '.salu-pi-upload' ).addEventListener( 'click', function () {
-			openPicker( card );
+			pick( card, null );
 		} );
 
 		card.addEventListener( 'click', function ( event ) {
 			var target = event.target;
-			var item = target.closest( '.salu-pi-item' );
-			if ( ! item || ! target.classList.contains( 'button-link' ) ) {
+			var row = target.closest( '.salu-pi-item' );
+			if ( ! row || ! target.classList.contains( 'button-link' ) ) {
+				return;
+			}
+
+			if ( target.classList.contains( 'salu-pi-replace' ) ) {
+				pick( card, row );
+				return;
+			}
+
+			if ( target.classList.contains( 'salu-pi-feature' ) ) {
+				var list = row.parentNode;
+				list.insertBefore( row, list.firstElementChild );
+				refresh( card );
 				return;
 			}
 
 			if ( target.classList.contains( 'salu-pi-remove' ) ) {
-				item.parentNode.removeChild( item );
+				row.parentNode.removeChild( row );
 				refresh( card );
 				return;
 			}
 
 			var dir = parseInt( target.getAttribute( 'data-dir' ), 10 );
-			var sibling = dir < 0 ? item.previousElementSibling : item.nextElementSibling;
+			var sibling = dir < 0 ? row.previousElementSibling : row.nextElementSibling;
 			if ( sibling ) {
 				if ( dir < 0 ) {
-					item.parentNode.insertBefore( item, sibling );
+					row.parentNode.insertBefore( row, sibling );
 				} else {
-					item.parentNode.insertBefore( sibling, item );
+					row.parentNode.insertBefore( sibling, row );
 				}
 				refresh( card );
 			}
