@@ -56,7 +56,10 @@ body.salu-console-on #wpfooter {
 	padding-left: 36px;
 }
 
-/* ---------- Sidebar ---------- */
+/* ---------- Sidebar (Midnight Navy) ----------
+ * Sidebar #0B1729, text #FFFFFF, icons #A9BCD2, active #183B63 with #55A6FF accent,
+ * hover #172B43, dividers #26374D.
+ */
 
 .sc-sidebar {
 	position: fixed;
@@ -69,9 +72,9 @@ body.salu-console-on #wpfooter {
 	flex-direction: column;
 	overflow-y: auto;
 	padding: 22px 14px 16px;
-	color: #475569;
-	background: #ffffff;
-	border-right: 1px solid var(--sc-line);
+	color: #FFFFFF;
+	background: #0B1729;
+	border-right: 1px solid #26374D;
 }
 
 .sc-brand {
@@ -79,7 +82,7 @@ body.salu-console-on #wpfooter {
 	align-items: center;
 	gap: 12px;
 	padding: 6px 10px 24px;
-	color: #0f172a;
+	color: #FFFFFF;
 	text-decoration: none;
 }
 
@@ -89,11 +92,11 @@ body.salu-console-on #wpfooter {
 	width: 40px;
 	height: 40px;
 	border-radius: 12px;
-	background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
-	color: #fff;
+	background: linear-gradient(135deg, #55A6FF 0%, #2F7FE0 100%);
+	color: #FFFFFF;
 	font-weight: 800;
 	letter-spacing: 0.04em;
-	box-shadow: 0 8px 16px -10px rgba(37, 99, 235, 0.8);
+	box-shadow: 0 8px 16px -10px rgba(85, 166, 255, 0.7);
 }
 
 .sc-brand-text strong {
@@ -102,15 +105,15 @@ body.salu-console-on #wpfooter {
 	font-weight: 700;
 	letter-spacing: 0.08em;
 	text-transform: uppercase;
-	color: #0f172a;
+	color: #FFFFFF;
 }
 
-.sc-brand-text strong span { color: var(--sc-blue); }
+.sc-brand-text strong span { color: #55A6FF; }
 
 .sc-brand-text small {
 	display: block;
 	margin-top: 2px;
-	color: #94a3b8;
+	color: #A9BCD2;
 	font-size: 0.72rem;
 	letter-spacing: 0.06em;
 	text-transform: uppercase;
@@ -131,7 +134,7 @@ body.salu-console-on #wpfooter {
 	gap: 12px;
 	padding: 10px 12px;
 	border-radius: 10px;
-	color: #475569;
+	color: #FFFFFF;
 	font-size: 0.92rem;
 	font-weight: 500;
 	text-decoration: none;
@@ -140,14 +143,14 @@ body.salu-console-on #wpfooter {
 
 .sc-link:hover,
 .sc-link:focus-visible {
-	background: #f1f5f9;
-	color: #0f172a;
+	background: #172B43;
+	color: #FFFFFF;
 	outline: none;
 }
 
 .sc-link.is-current {
-	background: var(--sc-blue-soft);
-	color: #1d4ed8;
+	background: #183B63;
+	color: #FFFFFF;
 	font-weight: 600;
 }
 
@@ -159,17 +162,18 @@ body.salu-console-on #wpfooter {
 	bottom: 9px;
 	width: 3px;
 	border-radius: 0 3px 3px 0;
-	background: var(--sc-blue);
+	background: #55A6FF;
 }
 
-.sc-link--logout { margin-top: 8px; color: var(--sc-red); }
-.sc-link--logout:hover { background: var(--sc-red-soft); color: var(--sc-red); }
+.sc-link--logout { margin-top: 8px; color: #FFFFFF; }
+.sc-link--logout:hover { background: #3A1F26; color: #FFFFFF; }
 
 .sc-icon {
 	width: 19px;
 	height: 19px;
 	flex: none;
-	opacity: 0.85;
+	color: #A9BCD2;
+	opacity: 1;
 }
 
 .sc-user {
@@ -178,13 +182,13 @@ body.salu-console-on #wpfooter {
 	align-items: center;
 	gap: 12px;
 	padding: 14px 10px 4px;
-	border-top: 1px solid var(--sc-line);
-	color: #0f172a;
+	border-top: 1px solid #26374D;
+	color: #FFFFFF;
 }
 
 .sc-user strong,
 .sc-user small { display: block; }
-.sc-user small { color: #64748b; font-size: 0.76rem; }
+.sc-user small { color: #A9BCD2; font-size: 0.76rem; }
 
 .sc-avatar {
 	display: grid;
@@ -192,8 +196,8 @@ body.salu-console-on #wpfooter {
 	width: 38px;
 	height: 38px;
 	border-radius: 50%;
-	background: var(--sc-blue-soft);
-	color: #1d4ed8;
+	background: #183B63;
+	color: #FFFFFF;
 	font-weight: 700;
 	flex: none;
 }
