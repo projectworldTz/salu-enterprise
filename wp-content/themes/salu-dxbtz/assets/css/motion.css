@@ -1,0 +1,168 @@
+/*
+ * SALU DXBTZ – public site motion and interaction layer.
+ * Loaded after theme.css. Everything here is progressive: without JavaScript the page
+ * shows all content, and with prefers-reduced-motion nothing moves.
+ */
+
+:root {
+	--ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+	--ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+/* ---------- Scroll reveal (only when JavaScript runs) ---------- */
+
+html.js-reveal [data-reveal] {
+	opacity: 0;
+}
+
+html.js-reveal [data-reveal].is-visible {
+	opacity: 1;
+	/* "backwards" keeps the start state during the delay, then releases the transform so hover effects work. */
+	animation: salu-reveal-up 0.75s var(--ease-out) var(--reveal-delay, 0ms) backwards;
+}
+
+html.js-reveal [data-reveal="left"].is-visible {
+	animation-name: salu-reveal-left;
+}
+
+html.js-reveal [data-reveal="right"].is-visible {
+	animation-name: salu-reveal-right;
+}
+
+@keyframes salu-reveal-up {
+	from { opacity: 0; transform: translateY(18px); }
+	to { opacity: 1; transform: none; }
+}
+
+@keyframes salu-reveal-left {
+	from { opacity: 0; transform: translateX(-28px); }
+	to { opacity: 1; transform: none; }
+}
+
+@keyframes salu-reveal-right {
+	from { opacity: 0; transform: translateX(28px); }
+	to { opacity: 1; transform: none; }
+}
+
+/* ---------- Hero entrance ---------- */
+
+@keyframes salu-fade-settle {
+	from { opacity: 0; transform: scale(1.06); }
+	to { opacity: 1; transform: scale(1); }
+}
+
+.page-banner__content > * {
+	animation: salu-rise 0.8s var(--ease-out) both;
+}
+
+.page-banner__content > :nth-child(2) { animation-delay: 0.1s; }
+.page-banner__content > :nth-child(3) { animation-delay: 0.2s; }
+.page-banner__content > :nth-child(4) { animation-delay: 0.3s; }
+
+.page-banner__media img {
+	animation: salu-fade-settle 1.4s var(--ease-out) both;
+}
+
+/* ---------- Cards: lift and image zoom on hover (pointer devices only) ---------- */
+
+.card,
+.photo-card,
+.product-card,
+.value-card {
+	transition: transform 0.3s var(--ease-out), box-shadow 0.3s var(--ease-out), border-color 0.3s var(--ease-out);
+}
+
+@media (hover: hover) {
+	.card:hover,
+	.photo-card:hover,
+	.product-card:hover,
+	.value-card:hover {
+		transform: translateY(-3px);
+		box-shadow: 0 20px 38px -24px rgba(15, 23, 42, 0.38);
+	}
+
+	.card:hover .photo img,
+	.photo-card:hover .photo img,
+	.product-card:hover .photo img {
+		transform: scale(1.04);
+	}
+}
+
+.photo img {
+	transition: transform 0.6s var(--ease-out);
+}
+
+/* ---------- Buttons: pressed state and focus ---------- */
+
+.btn {
+	transition: transform 0.2s var(--ease-out), background-color 0.2s var(--ease-out), box-shadow 0.2s var(--ease-out), color 0.2s var(--ease-out), border-color 0.2s var(--ease-out);
+}
+
+.btn:active {
+	transform: translateY(1px) scale(0.985);
+}
+
+.btn:focus-visible,
+.whatsapp-float:focus-visible,
+.nav-toggle:focus-visible,
+.nav-list a:focus-visible {
+	outline: 3px solid rgba(37, 99, 235, 0.4);
+	outline-offset: 2px;
+}
+
+.btn.is-loading,
+.btn[aria-busy="true"] {
+	cursor: progress;
+	opacity: 0.85;
+	pointer-events: none;
+}
+
+/* ---------- Mobile navigation drawer ---------- */
+
+@keyframes salu-drop {
+	from { opacity: 0; transform: translateY(-8px); }
+	to { opacity: 1; transform: none; }
+}
+
+@media (max-width: 1199px) {
+	.primary-nav.is-open {
+		animation: salu-drop 0.25s var(--ease-out) both;
+	}
+}
+
+/* ---------- WhatsApp button ---------- */
+
+.whatsapp-float:active {
+	transform: scale(0.96);
+}
+
+/* ---------- Notices appear softly ---------- */
+
+.notice {
+	animation: salu-rise 0.4s var(--ease-out) both;
+}
+
+/* ---------- Reduced motion: no movement, content is shown at once ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+	html.js-reveal [data-reveal],
+	html.js-reveal [data-reveal].is-visible {
+		opacity: 1;
+		animation: none !important;
+	}
+
+	.page-banner__content > *,
+	.page-banner__media img,
+	.primary-nav.is-open,
+	.notice {
+		animation: none !important;
+	}
+
+	.card,
+	.photo-card,
+	.product-card,
+	.value-card,
+	.photo img {
+		transition: none !important;
+	}
+}

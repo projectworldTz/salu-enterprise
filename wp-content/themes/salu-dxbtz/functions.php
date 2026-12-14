@@ -9,7 +9,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'SALU_VERSION', '1.0.11' );
+define( 'SALU_VERSION', '1.1.0' );
 
 require_once get_template_directory() . '/inc/customizer.php';
 require_once get_template_directory() . '/inc/content.php';
@@ -92,6 +92,17 @@ add_action( 'after_setup_theme', 'salu_theme_setup' );
  */
 function salu_enqueue_assets() {
 	wp_enqueue_style( 'salu-main', get_theme_file_uri( 'assets/css/theme.css' ), array(), SALU_VERSION );
+	wp_enqueue_style( 'salu-motion', get_theme_file_uri( 'assets/css/motion.css' ), array( 'salu-main' ), SALU_VERSION );
+	wp_enqueue_script(
+		'salu-motion',
+		get_theme_file_uri( 'assets/js/motion.js' ),
+		array(),
+		SALU_VERSION,
+		array(
+			'in_footer' => true,
+			'strategy'  => 'defer',
+		)
+	);
 	wp_enqueue_script(
 		'salu-main',
 		get_theme_file_uri( 'assets/js/main.js' ),
