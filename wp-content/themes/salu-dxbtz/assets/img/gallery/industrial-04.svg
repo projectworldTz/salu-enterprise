@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-label="Oil filter">
-<defs><linearGradient id="gindustrial4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f2748"/><stop offset="1" stop-color="#1d3c66"/></linearGradient></defs>
-<rect width="800" height="520" fill="url(#gindustrial4)"/>
-<g transform="translate(400 215)"><rect x="-80" y="-120" width="160" height="60" rx="10" fill="#1d3c66" stroke="#e9a420" stroke-width="6"/><rect x="-90" y="-60" width="180" height="180" rx="40" fill="#1d3c66" stroke="#e9a420" stroke-width="6"/><line x1="-70" y1="-20" x2="70" y2="-20" stroke="#e9a420" stroke-width="8"/><line x1="-70" y1="20" x2="70" y2="20" stroke="#e9a420" stroke-width="8"/><line x1="-70" y1="60" x2="70" y2="60" stroke="#e9a420" stroke-width="8"/></g>
-<rect x="0" y="440" width="800" height="80" fill="#0a1d36" opacity="0.85"/>
-<text x="400" y="490" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="#ffffff">Oil filter</text>
-</svg>
