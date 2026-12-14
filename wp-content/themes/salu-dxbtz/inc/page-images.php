@@ -326,7 +326,7 @@ add_action( 'admin_enqueue_scripts', 'salu_page_images_assets' );
  * @param bool  $featurable Whether this section has a featured photo (the first one).
  */
 function salu_admin_photo_row( array $item, $featurable ) {
-	$thumb = wp_get_attachment_image_url( $item['id'], 'thumbnail' );
+	$thumb = wp_get_attachment_image_url( $item['id'], 'medium_large' );
 	?>
 	<li class="salu-pi-item" data-id="<?php echo esc_attr( (string) $item['id'] ); ?>">
 		<img src="<?php echo esc_url( (string) $thumb ); ?>" alt="" width="150" height="100" />
