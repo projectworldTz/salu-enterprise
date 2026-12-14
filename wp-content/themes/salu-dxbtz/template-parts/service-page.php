@@ -55,6 +55,23 @@ $salu_group_icons = array( 'gear', 'bolt', 'cart', 'chip', 'shield', 'truck' );
 	</section>
 <?php endif; ?>
 
+<?php if ( ! empty( $args['gallery'] ) ) : ?>
+	<section class="section section-alt">
+		<div class="container">
+			<div class="section-head">
+				<h2><?php esc_html_e( 'Examples of what we source', 'salu-dxbtz' ); ?></h2>
+			</div>
+			<div class="gallery-grid">
+				<?php foreach ( $args['gallery'] as $image ) : ?>
+					<figure class="gallery-item">
+						<img src="<?php echo esc_url( $image['url'] ); ?>" alt="<?php echo esc_attr( $image['alt'] ); ?>" loading="lazy" width="<?php echo (int) $image['width']; ?>" height="<?php echo (int) $image['height']; ?>" />
+					</figure>
+				<?php endforeach; ?>
+			</div>
+		</div>
+	</section>
+<?php endif; ?>
+
 <?php if ( '' !== trim( wp_strip_all_tags( get_the_content() ) ) ) : ?>
 	<section class="section section-alt">
 		<div class="container narrow prose">
