@@ -18,7 +18,11 @@ if ( ! defined( 'ABSPATH' ) ) {
  * @return string
  */
 function salu_default_description() {
-	return __( 'SALU DXBTZ sources industrial and automotive spare parts, electronics and technology products, and wholesale supplies for business buyers. Request a quotation online.', 'salu-dxbtz' );
+	$custom = trim( (string) get_theme_mod( 'salu_seo_description', '' ) );
+	if ( '' !== $custom ) {
+		return $custom;
+	}
+	return __('SALU DXBTZ sources industrial and automotive spare parts, electronics and technology products, and wholesale supplies for business buyers. Request a quotation online.', 'salu-dxbtz' );
 }
 
 /**

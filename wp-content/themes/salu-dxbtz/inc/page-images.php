@@ -57,6 +57,26 @@ function salu_photo_placements() {
 			'label' => __( 'Photo cards', 'salu-dxbtz' ),
 			'max'   => 6,
 		),
+		'about_banner' => array(
+			'page'  => __( 'About', 'salu-dxbtz' ),
+			'label' => __( 'Banner photo (wide, top of page)', 'salu-dxbtz' ),
+			'max'   => 1,
+		),
+		'industrial_banner' => array(
+			'page'  => __( 'Industrial & Automotive Spare Parts', 'salu-dxbtz' ),
+			'label' => __( 'Banner photo (wide, top of page)', 'salu-dxbtz' ),
+			'max'   => 1,
+		),
+		'electronics_banner' => array(
+			'page'  => __( 'Electronics & Technology', 'salu-dxbtz' ),
+			'label' => __( 'Banner photo (wide, top of page)', 'salu-dxbtz' ),
+			'max'   => 1,
+		),
+		'wholesale_banner' => array(
+			'page'  => __( 'Wholesale & Business Procurement', 'salu-dxbtz' ),
+			'label' => __( 'Banner photo (wide, top of page)', 'salu-dxbtz' ),
+			'max'   => 1,
+		),
 		'industrial'           => array(
 			'page'  => __( 'Industrial & Automotive Spare Parts', 'salu-dxbtz' ),
 			'label' => __( 'Product photos (the first one is featured)', 'salu-dxbtz' ),
@@ -282,28 +302,15 @@ function salu_render_card_photo( $key ) {
 }
 
 /**
- * Adds the "Page Images" entry to the SALU sidebar menu.
- */
-function salu_page_images_menu() {
-	add_menu_page(
-		__( 'Page Images', 'salu-dxbtz' ),
-		__( 'Page Images', 'salu-dxbtz' ),
-		'edit_theme_options',
-		'salu-page-images',
-		'salu_render_page_images',
-		'dashicons-format-gallery',
-		5
-	);
-}
-add_action( 'admin_menu', 'salu_page_images_menu' );
-
-/**
  * Loads the media picker and the screen script, only on this screen.
+ * The screen is registered as a console page in inc/console.php.
  *
  * @param string $hook Current admin page hook.
  */
 function salu_page_images_assets( $hook ) {
-	if ( 'toplevel_page_salu-page-images' !== $hook ) {
+	// Read-only check of the screen slug; no data is taken from it.
+	$screen = isset( $_GET['page'] ) ? sanitize_key( wp_unslash( $_GET['page'] ) ) : ''; // phpcs:ignore WordPress.Security.NonceVerification.Recommended
+	if ( 'salu-page-images' !== $screen ) {
 		return;
 	}
 	wp_enqueue_media();

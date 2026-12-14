@@ -3,7 +3,7 @@
  * Home page (used when a static front page is set in Settings > Reading).
  *
  * Text comes from Appearance > Customize > SALU Website Content.
- * Photos and their descriptions come from SALU > Page Images.
+ * Photos and their descriptions come from SALU > Page Images & Products.
  *
  * @package SALU_DXBTZ
  */
@@ -13,40 +13,31 @@ get_header();
 
 <main id="content" class="site-main">
 
-	<section class="hero">
-		<div class="container hero-grid">
-			<div class="hero-copy">
-				<p class="eyebrow"><?php echo esc_html( salu_text( 'home_hero_eyebrow' ) ); ?></p>
-				<h1><?php echo esc_html( salu_text( 'home_hero_title' ) ); ?></h1>
-				<p class="lead"><?php echo esc_html( salu_text( 'home_hero_lead' ) ); ?></p>
-				<div class="hero-actions">
-					<a class="btn btn-primary" href="<?php echo esc_url( salu_page_url( 'contact' ) ); ?>"><?php esc_html_e( 'Request a Quotation', 'salu-dxbtz' ); ?></a>
-					<a class="btn btn-ghost" href="<?php echo esc_url( salu_page_url( 'about' ) ); ?>"><?php esc_html_e( 'About SALU DXBTZ', 'salu-dxbtz' ); ?></a>
-				</div>
-			</div>
-			<nav class="hero-panel" aria-label="<?php esc_attr_e( 'Our services', 'salu-dxbtz' ); ?>">
-				<a class="hero-card" href="<?php echo esc_url( salu_page_url( 'industrial-automotive-spare-parts' ) ); ?>">
-					<span class="hero-card-icon"><?php echo salu_icon( 'gear' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- trusted SVG from salu_icon(). ?></span>
-					<span class="hero-card-title"><?php esc_html_e( 'Industrial & Automotive Spare Parts', 'salu-dxbtz' ); ?></span>
-					<span class="hero-card-arrow"><?php echo salu_icon( 'arrow' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></span>
-				</a>
-				<a class="hero-card" href="<?php echo esc_url( salu_page_url( 'electronics-technology' ) ); ?>">
-					<span class="hero-card-icon"><?php echo salu_icon( 'chip' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></span>
-					<span class="hero-card-title"><?php esc_html_e( 'Electronics & Technology', 'salu-dxbtz' ); ?></span>
-					<span class="hero-card-arrow"><?php echo salu_icon( 'arrow' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></span>
-				</a>
-				<a class="hero-card" href="<?php echo esc_url( salu_page_url( 'wholesale-business-procurement' ) ); ?>">
-					<span class="hero-card-icon"><?php echo salu_icon( 'cart' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></span>
-					<span class="hero-card-title"><?php esc_html_e( 'Wholesale & Business Procurement', 'salu-dxbtz' ); ?></span>
-					<span class="hero-card-arrow"><?php echo salu_icon( 'arrow' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></span>
-				</a>
-			</nav>
-		</div>
-	</section>
+	<?php
+	salu_render_page_banner(
+		'home_hero',
+		array(
+			'class'   => 'page-banner--home',
+			'eyebrow' => salu_text( 'home_hero_eyebrow' ),
+			'title'   => salu_text( 'home_hero_title' ),
+			'lead'    => salu_text( 'home_hero_lead' ),
+			'actions' => array(
+				array(
+					'label' => __( 'Explore Our Services', 'salu-dxbtz' ),
+					'url'   => '#services',
+					'style' => 'btn-primary',
+				),
+				array(
+					'label' => __( 'Request a Quote', 'salu-dxbtz' ),
+					'url'   => salu_page_url( 'contact' ),
+					'style' => 'btn-ghost',
+				),
+			),
+		)
+	);
+	?>
 
-	<?php salu_render_photo_banner( 'home_hero' ); ?>
-
-	<section class="section">
+	<section class="section" id="services">
 		<div class="container">
 			<header class="section-head">
 				<p class="eyebrow"><?php echo esc_html( salu_text( 'home_services_eyebrow' ) ); ?></p>
@@ -59,18 +50,21 @@ get_header();
 					<span class="card-icon"><?php echo salu_icon( 'gear' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></span>
 					<h3 class="card-title"><?php echo esc_html( salu_text( 'home_card1_title' ) ); ?></h3>
 					<p><?php echo esc_html( salu_text( 'home_card1_text' ) ); ?></p>
+					<span class="card-more"><?php esc_html_e( 'Learn More', 'salu-dxbtz' ); ?> <?php echo salu_icon( 'arrow' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></span>
 				</a>
 				<a class="card card-link" href="<?php echo esc_url( salu_page_url( 'electronics-technology' ) ); ?>">
 					<?php salu_render_card_photo( 'home_cat_electronics' ); ?>
 					<span class="card-icon"><?php echo salu_icon( 'chip' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></span>
 					<h3 class="card-title"><?php echo esc_html( salu_text( 'home_card2_title' ) ); ?></h3>
 					<p><?php echo esc_html( salu_text( 'home_card2_text' ) ); ?></p>
+					<span class="card-more"><?php esc_html_e( 'Learn More', 'salu-dxbtz' ); ?> <?php echo salu_icon( 'arrow' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></span>
 				</a>
 				<a class="card card-link" href="<?php echo esc_url( salu_page_url( 'wholesale-business-procurement' ) ); ?>">
 					<?php salu_render_card_photo( 'home_cat_wholesale' ); ?>
 					<span class="card-icon"><?php echo salu_icon( 'layers' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></span>
 					<h3 class="card-title"><?php echo esc_html( salu_text( 'home_card3_title' ) ); ?></h3>
 					<p><?php echo esc_html( salu_text( 'home_card3_text' ) ); ?></p>
+					<span class="card-more"><?php esc_html_e( 'Learn More', 'salu-dxbtz' ); ?> <?php echo salu_icon( 'arrow' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></span>
 				</a>
 			</div>
 		</div>

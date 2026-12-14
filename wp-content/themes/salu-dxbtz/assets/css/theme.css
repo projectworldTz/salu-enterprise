@@ -414,7 +414,7 @@ p { margin: 0 0 1em; }
 .hero-grid {
 	position: relative;
 	display: grid;
-	grid-template-columns: 1fr;
+	grid-template-columns: minmax(0, 1fr);
 	gap: 48px;
 	align-items: center;
 }
@@ -522,7 +522,7 @@ p { margin: 0 0 1em; }
 .cards-grid {
 	display: grid;
 	gap: 22px;
-	grid-template-columns: 1fr;
+	grid-template-columns: minmax(0, 1fr);
 }
 
 .card {
@@ -598,7 +598,7 @@ p { margin: 0 0 1em; }
 	display: grid;
 	gap: clamp(28px, 5vw, 56px);
 	align-items: center;
-	grid-template-columns: 1fr;
+	grid-template-columns: minmax(0, 1fr);
 }
 
 .split-text {
@@ -611,22 +611,22 @@ p { margin: 0 0 1em; }
 .split-text .lead { margin: 0; }
 
 @media (min-width: 900px) {
-	.split { grid-template-columns: 1fr 1fr; }
+	.split { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
 	.split--reverse .split-media { order: 2; }
 }
 
 .photo-grid {
 	display: grid;
 	gap: 22px;
-	grid-template-columns: 1fr;
+	grid-template-columns: minmax(0, 1fr);
 }
 
 @media (min-width: 640px) {
-	.photo-grid { grid-template-columns: repeat(2, 1fr); }
+	.photo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (min-width: 1000px) {
-	.photo-grid { grid-template-columns: repeat(3, 1fr); }
+	.photo-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
 .photo-card {
@@ -746,9 +746,17 @@ p { margin: 0 0 1em; }
 .card p { color: var(--muted); margin: 0; }
 
 a.card-link {
-	display: block;
+	display: flex;
+	flex-direction: column;
 	color: inherit;
 	text-decoration: none;
+}
+
+/* Titles take the same height, so the text under them starts on the same line. */
+a.card-link .card-title {
+	min-height: 2.5em;
+	display: flex;
+	align-items: flex-start;
 }
 
 a.card-link:hover { color: inherit; }
@@ -786,7 +794,7 @@ a.card-link:hover { color: inherit; }
 	padding: 0;
 	display: grid;
 	gap: 18px;
-	grid-template-columns: 1fr;
+	grid-template-columns: minmax(0, 1fr);
 }
 
 .steps li {
@@ -843,7 +851,7 @@ a.card-link:hover { color: inherit; }
 .contact-grid {
 	display: grid;
 	gap: 28px;
-	grid-template-columns: 1fr;
+	grid-template-columns: minmax(0, 1fr);
 	align-items: start;
 }
 
@@ -888,7 +896,7 @@ a.card-link:hover { color: inherit; }
 .quote-form .form-row {
 	display: grid;
 	gap: 18px;
-	grid-template-columns: 1fr;
+	grid-template-columns: minmax(0, 1fr);
 }
 
 .field { margin-bottom: 18px; min-width: 0; }
@@ -1027,7 +1035,7 @@ a.card-link:hover { color: inherit; }
 .footer-grid {
 	display: grid;
 	gap: 40px;
-	grid-template-columns: 1fr;
+	grid-template-columns: minmax(0, 1fr);
 	padding-bottom: 48px;
 }
 
@@ -1061,12 +1069,16 @@ a.card-link:hover { color: inherit; }
 .footer-links a:hover { color: #ffd27a; }
 
 .footer-bottom {
-	border-top: 1px solid rgba(255, 255, 255, 0.1);
-	padding: 22px clamp(18px, 4vw, 32px) 30px;
+	padding: 0 clamp(18px, 4vw, 32px) 30px;
 	font-size: 0.88rem;
 }
 
-.footer-bottom p { margin: 0; }
+/* The divider sits on the text block, so it lines up with the content edges. */
+.footer-bottom p {
+	margin: 0;
+	padding-top: 22px;
+	border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
 
 .whatsapp-float {
 	position: fixed;
@@ -1121,10 +1133,10 @@ a.card-link:hover { color: inherit; }
 
 @media (min-width: 720px) {
 	.quote-form .form-row,
-	.form-row { grid-template-columns: 1fr 1fr; }
+	.form-row { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
 
 	.cards-grid,
-	.steps { grid-template-columns: repeat(2, 1fr); }
+	.steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 
 	.footer-grid { grid-template-columns: 1.6fr 1fr 1.2fr; }
 
@@ -1196,11 +1208,11 @@ a.card-link:hover { color: inherit; }
 		gap: 64px;
 	}
 
-	.cards-grid { grid-template-columns: repeat(3, 1fr); }
+	.cards-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 	.cards-grid--1 { grid-template-columns: minmax(0, 720px); }
-	.cards-grid--2 { grid-template-columns: repeat(2, 1fr); }
+	.cards-grid--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 
-	.steps { grid-template-columns: repeat(4, 1fr); }
+	.steps { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 
 	.contact-grid { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); }
 
@@ -1218,4 +1230,172 @@ a.card-link:hover { color: inherit; }
 		transition: none !important;
 		animation: none !important;
 	}
+}
+
+/* ==========================================================================
+   Design refresh: photo banners, blue primary buttons, value cards, contact order
+   ========================================================================== */
+
+/* Blue primary buttons (as in the design reference). */
+.btn-primary {
+	background: linear-gradient(180deg, #2563eb 0%, #1d4ed8 100%);
+	border-color: transparent;
+	color: #fff;
+	box-shadow: 0 10px 22px -12px rgba(37, 99, 235, 0.85);
+}
+
+.btn-primary:hover {
+	background: linear-gradient(180deg, #1d4ed8 0%, #1e40af 100%);
+	color: #fff;
+}
+
+/* Page banner: photo behind, navy shade, breadcrumb, title and buttons. */
+.page-banner {
+	position: relative;
+	display: flex;
+	align-items: flex-end;
+	min-height: 340px;
+	overflow: hidden;
+	color: #fff;
+	background:
+		radial-gradient(circle at 85% 15%, rgba(37, 99, 235, 0.22), transparent 45%),
+		linear-gradient(135deg, var(--navy) 0%, #081a33 100%);
+}
+
+.page-banner__media {
+	position: absolute;
+	inset: 0;
+}
+
+.page-banner__media img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	object-position: center;
+}
+
+.page-banner__shade {
+	position: absolute;
+	inset: 0;
+	background: linear-gradient(90deg, rgba(8, 22, 44, 0.94) 0%, rgba(8, 22, 44, 0.78) 45%, rgba(8, 22, 44, 0.35) 100%);
+}
+
+.page-banner__content {
+	position: relative;
+	padding-top: 64px;
+	padding-bottom: 56px;
+}
+
+.page-banner h1 {
+	max-width: 20ch;
+	margin: 0 0 14px;
+	color: #fff;
+	font-size: clamp(2rem, 4.2vw, 3.2rem);
+	line-height: 1.12;
+}
+
+.page-banner .eyebrow {
+	color: #ffd27a;
+}
+
+.page-banner .lead {
+	max-width: 640px;
+	color: rgba(255, 255, 255, 0.88);
+}
+
+.page-banner__actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	margin-top: 26px;
+}
+
+.page-banner .btn-ghost {
+	background: rgba(255, 255, 255, 0.08);
+	border-color: rgba(255, 255, 255, 0.45);
+	color: #fff;
+}
+
+.page-banner .btn-ghost:hover {
+	background: rgba(255, 255, 255, 0.16);
+	color: #fff;
+}
+
+.crumbs ol {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+	margin: 0 0 18px;
+	padding: 0;
+	list-style: none;
+	color: rgba(255, 255, 255, 0.75);
+	font-size: 0.88rem;
+}
+
+.crumbs li + li::before {
+	content: "›";
+	margin-right: 6px;
+	color: rgba(255, 255, 255, 0.5);
+}
+
+.crumbs a {
+	color: #fff;
+	text-decoration: none;
+}
+
+.crumbs a:hover { text-decoration: underline; }
+
+/* Home banner: a little taller, as the lead hero. */
+.page-banner--home { min-height: 460px; }
+
+/* Learn More link at the foot of a category card. */
+.card-more {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	margin-top: 16px;
+	color: #1d4ed8;
+	font-size: 0.92rem;
+	font-weight: 700;
+}
+
+.card-more .card-icon,
+.card-more svg {
+	width: 16px;
+	height: 16px;
+	transition: transform 0.25s ease;
+}
+
+a.card-link:hover .card-more svg { transform: translateX(4px); }
+
+/* Core values: four cards. */
+.values-grid {
+	display: grid;
+	gap: 22px;
+	grid-template-columns: minmax(0, 1fr);
+}
+
+.value-card { text-align: left; }
+
+@media (min-width: 640px) {
+	.values-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (min-width: 1000px) {
+	.values-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+/* Contact page: contact details on the left, the quote form on the right. */
+@media (min-width: 1000px) {
+	.contact-grid { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.4fr); }
+}
+
+/* Phones: keep banners readable and inside the screen. */
+@media (max-width: 640px) {
+	.page-banner { min-height: 0; }
+	.page-banner--home { min-height: 0; }
+	.page-banner__content { padding-top: 40px; padding-bottom: 40px; }
+	.page-banner__shade { background: linear-gradient(180deg, rgba(8, 22, 44, 0.9) 0%, rgba(8, 22, 44, 0.86) 100%); }
+	.page-banner__actions .btn { flex: 1 1 100%; }
 }

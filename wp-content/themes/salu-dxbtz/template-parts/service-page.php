@@ -1,12 +1,13 @@
 <?php
 /**
- * Service landing section. Used by the service page templates.
+ * Service page layout: banner, featured product, product grid, lists, call to action.
  *
  * Expects the current post (inside the loop). Optional $args:
  *  - eyebrow (string)
  *  - lead    (string)
  *  - groups  (array of array( 'heading' => string, 'items' => string[] ))
  *  - photos  (array from salu_photo_items(); the first is the featured photo)
+ *  - banner  (array from salu_photo_items( '<page>_banner' ); the first is the banner photo)
  *
  * @package SALU_DXBTZ
  */
@@ -18,23 +19,65 @@ $args = wp_parse_args(
 		'lead'    => '',
 		'groups'  => array(),
 		'photos'  => array(),
+		'banner'  => array(),
 	)
 );
 
 $salu_group_icons = array( 'gear', 'bolt', 'cart', 'chip', 'shield', 'truck' );
+
+// Banner photo: the first item of the page's banner slot.
+$salu_banner_photo = ! empty( $args['banner'] ) ? $args['banner'][0] : null;
 ?>
 
-<section class="page-hero">
-	<div class="container">
-		<?php if ( '' !== $args['eyebrow'] ) : ?>
-			<p class="eyebrow"><?php echo esc_html( $args['eyebrow'] ); ?></p>
-		<?php endif; ?>
-		<h1><?php the_title(); ?></h1>
-		<?php if ( '' !== $args['lead'] ) : ?>
-			<p class="lead"><?php echo esc_html( $args['lead'] ); ?></p>
-		<?php endif; ?>
-	</div>
-</section>
+<?php
+salu_render_page_banner(
+	'',
+	array(
+		'eyebrow' => $args['eyebrow'],
+		'title'   => get_the_title(),
+		'lead'    => $args['lead'],
+		'crumbs'  => array(
+			array( 'label' => __( 'Home', 'salu-dxbtz' ), 'url' => home_url( '/' ) ),
+			array( 'label' => get_the_title() ),
+		),
+		'actions' => array(
+			array(
+				'label' => __( 'Request a Quote', 'salu-dxbtz' ),
+				'url'   => salu_page_url( 'contact' ),
+				'style' => 'btn-primary',
+			),
+		),
+		'photo'   => $salu_banner_photo,
+	)
+);
+?>
+
+<?php
+$salu_photos = $args['photos'];
+if ( ! empty( $salu_photos ) ) :
+	$salu_featured = array_shift( $salu_photos );
+	?>
+	<section class="section">
+		<div class="container">
+			<?php salu_render_product_split( $salu_featured ); ?>
+		</div>
+	</section>
+
+	<?php if ( ! empty( $salu_photos ) ) : ?>
+		<section class="section section-alt">
+			<div class="container">
+				<header class="section-head">
+					<h2><?php echo esc_html( get_the_title() ); ?></h2>
+				</header>
+				<div class="photo-grid">
+					<?php foreach ( $salu_photos as $salu_photo ) : ?>
+						<?php salu_render_product_card( $salu_photo ); ?>
+					<?php endforeach; ?>
+				</div>
+			</div>
+		</section>
+	<?php endif; ?>
+<?php endif; ?>
 
 <?php if ( ! empty( $args['groups'] ) ) : ?>
 	<section class="section">
@@ -55,30 +98,6 @@ $salu_group_icons = array( 'gear', 'bolt', 'cart', 'chip', 'shield', 'truck' );
 			</div>
 		</div>
 	</section>
-<?php endif; ?>
-
-<?php
-$salu_photos = $args['photos'];
-if ( ! empty( $salu_photos ) ) :
-	$salu_featured = array_shift( $salu_photos );
-	?>
-	<section class="section section-alt">
-		<div class="container">
-			<?php salu_render_product_split( $salu_featured ); ?>
-		</div>
-	</section>
-
-	<?php if ( ! empty( $salu_photos ) ) : ?>
-		<section class="section">
-			<div class="container">
-				<div class="photo-grid">
-					<?php foreach ( $salu_photos as $salu_photo ) : ?>
-						<?php salu_render_product_card( $salu_photo ); ?>
-					<?php endforeach; ?>
-				</div>
-			</div>
-		</section>
-	<?php endif; ?>
 <?php endif; ?>
 
 <?php if ( '' !== trim( wp_strip_all_tags( get_the_content() ) ) ) : ?>

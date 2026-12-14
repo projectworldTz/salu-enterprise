@@ -77,13 +77,15 @@ function salu_content_fields() {
 		// About page.
 		'about_eyebrow'      => array( 'about', __( 'Eyebrow label', 'salu-dxbtz' ), 'text', __( 'Company profile', 'salu-dxbtz' ) ),
 		'about_lead'         => array( 'about', __( 'Introduction', 'salu-dxbtz' ), 'textarea', __( 'SALU DXBTZ is a sourcing and procurement partner for industrial, automotive, electronics and wholesale buyers.', 'salu-dxbtz' ) ),
-		'about_pillars_title' => array( 'about', __( 'Section heading', 'salu-dxbtz' ), 'text', __( 'What we do', 'salu-dxbtz' ) ),
-		'about_pillar1_title' => array( 'about', __( 'Service 1 title', 'salu-dxbtz' ), 'text', __( 'Sourcing', 'salu-dxbtz' ) ),
-		'about_pillar1_text'  => array( 'about', __( 'Service 1 text', 'salu-dxbtz' ), 'textarea', __( 'We find suitable products and suppliers from your part list, sample or photo.', 'salu-dxbtz' ) ),
-		'about_pillar2_title' => array( 'about', __( 'Service 2 title', 'salu-dxbtz' ), 'text', __( 'Quotation', 'salu-dxbtz' ) ),
-		'about_pillar2_text'  => array( 'about', __( 'Service 2 text', 'salu-dxbtz' ), 'textarea', __( 'Clear pricing, availability and lead times, sent to you in writing.', 'salu-dxbtz' ) ),
-		'about_pillar3_title' => array( 'about', __( 'Service 3 title', 'salu-dxbtz' ), 'text', __( 'Coordination', 'salu-dxbtz' ) ),
-		'about_pillar3_text'  => array( 'about', __( 'Service 3 text', 'salu-dxbtz' ), 'textarea', __( 'One point of contact from order confirmation through to delivery.', 'salu-dxbtz' ) ),
+		'about_values_title' => array( 'about', __( 'Core values heading', 'salu-dxbtz' ), 'text', __( 'Core values', 'salu-dxbtz' ) ),
+		'about_value1_title' => array( 'about', __( 'Value 1 title', 'salu-dxbtz' ), 'text', __( 'Integrity', 'salu-dxbtz' ) ),
+		'about_value1_text' => array( 'about', __( 'Value 1 text', 'salu-dxbtz' ), 'textarea', __( 'We do what is right, every time.', 'salu-dxbtz' ) ),
+		'about_value2_title' => array( 'about', __( 'Value 2 title', 'salu-dxbtz' ), 'text', __( 'Partnership', 'salu-dxbtz' ) ),
+		'about_value2_text' => array( 'about', __( 'Value 2 text', 'salu-dxbtz' ), 'textarea', __( 'We grow together with our customers and suppliers.', 'salu-dxbtz' ) ),
+		'about_value3_title' => array( 'about', __( 'Value 3 title', 'salu-dxbtz' ), 'text', __( 'Innovation', 'salu-dxbtz' ) ),
+		'about_value3_text' => array( 'about', __( 'Value 3 text', 'salu-dxbtz' ), 'textarea', __( 'We look for better sources and faster ways to deliver.', 'salu-dxbtz' ) ),
+		'about_value4_title' => array( 'about', __( 'Value 4 title', 'salu-dxbtz' ), 'text', __( 'Excellence', 'salu-dxbtz' ) ),
+		'about_value4_text' => array( 'about', __( 'Value 4 text', 'salu-dxbtz' ), 'textarea', __( 'We check every quotation and deliver to the agreed standard.', 'salu-dxbtz' ) ),
 		'about_cta_title'     => array( 'about', __( 'Call to action heading', 'salu-dxbtz' ), 'text', __( 'Work with us', 'salu-dxbtz' ) ),
 		'about_cta_text'      => array( 'about', __( 'Call to action text', 'salu-dxbtz' ), 'textarea', __( 'Tell us what you need and we will get back to you.', 'salu-dxbtz' ) ),
 
@@ -156,6 +158,7 @@ function salu_service_args( $slug ) {
 		'eyebrow' => salu_text( $slug . '_eyebrow' ),
 		'lead'    => salu_text( $slug . '_lead' ),
 		'photos'  => salu_photo_items( $slug ),
+		'banner'  => salu_photo_items( $slug . '_banner' ),
 		'groups'  => array(
 			array(
 				'heading' => salu_text( $slug . '_group1_heading' ),

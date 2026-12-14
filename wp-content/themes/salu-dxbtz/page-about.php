@@ -12,31 +12,41 @@ get_header();
 	<?php
 	while ( have_posts() ) :
 		the_post();
+
+		salu_render_page_banner(
+			'about_banner',
+			array(
+				'eyebrow' => salu_text( 'about_eyebrow' ),
+				'title'   => get_the_title(),
+				'lead'    => salu_text( 'about_lead' ),
+				'crumbs'  => array(
+					array( 'label' => __( 'Home', 'salu-dxbtz' ), 'url' => home_url( '/' ) ),
+					array( 'label' => get_the_title() ),
+				),
+			)
+		);
+
+		$salu_about_main = salu_photo_items( 'about_main' );
 		?>
-		<section class="page-hero">
-			<div class="container">
-				<p class="eyebrow"><?php echo esc_html( salu_text( 'about_eyebrow' ) ); ?></p>
-				<h1><?php the_title(); ?></h1>
-				<p class="lead"><?php echo esc_html( salu_text( 'about_lead' ) ); ?></p>
-			</div>
-		</section>
 
 		<section class="section">
-			<div class="container narrow prose">
-				<?php the_content(); ?>
+			<div class="container">
+				<?php if ( ! empty( $salu_about_main ) ) : ?>
+					<div class="split">
+						<figure class="photo split-media">
+							<?php salu_photo_img( $salu_about_main[0] ); ?>
+						</figure>
+						<div class="split-text prose">
+							<?php the_content(); ?>
+						</div>
+					</div>
+				<?php else : ?>
+					<div class="narrow prose">
+						<?php the_content(); ?>
+					</div>
+				<?php endif; ?>
 			</div>
 		</section>
-
-		<?php
-		$salu_about_main = salu_photo_items( 'about_main' );
-		if ( ! empty( $salu_about_main ) ) :
-			?>
-			<section class="section">
-				<div class="container">
-					<?php salu_render_photo_split( $salu_about_main[0] ); ?>
-				</div>
-			</section>
-		<?php endif; ?>
 
 		<?php
 		$salu_about_cards = salu_photo_items( 'about_gallery' );
@@ -56,13 +66,17 @@ get_header();
 		<section class="section section-alt">
 			<div class="container">
 				<header class="section-head">
-					<h2><?php echo esc_html( salu_text( 'about_pillars_title' ) ); ?></h2>
+					<h2><?php echo esc_html( salu_text( 'about_values_title' ) ); ?></h2>
 				</header>
-				<div class="cards-grid">
-					<?php for ( $i = 1; $i <= 3; $i++ ) : ?>
-						<article class="card">
-							<h3 class="card-title"><?php echo esc_html( salu_text( 'about_pillar' . $i . '_title' ) ); ?></h3>
-							<p><?php echo esc_html( salu_text( 'about_pillar' . $i . '_text' ) ); ?></p>
+				<div class="values-grid">
+					<?php
+					$salu_value_icons = array( 'shield', 'globe', 'bolt', 'check' );
+					for ( $i = 1; $i <= 4; $i++ ) :
+						?>
+						<article class="card value-card">
+							<span class="card-icon"><?php echo salu_icon( $salu_value_icons[ $i - 1 ] ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- trusted SVG. ?></span>
+							<h3 class="card-title"><?php echo esc_html( salu_text( 'about_value' . $i . '_title' ) ); ?></h3>
+							<p><?php echo esc_html( salu_text( 'about_value' . $i . '_text' ) ); ?></p>
 						</article>
 					<?php endfor; ?>
 				</div>

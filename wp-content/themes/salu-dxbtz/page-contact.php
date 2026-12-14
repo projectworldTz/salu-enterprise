@@ -17,29 +17,44 @@ $salu_wa      = salu_whatsapp_url( __( 'Hello SALU DXBTZ, I would like to reques
 	<?php
 	while ( have_posts() ) :
 		the_post();
-		?>
-		<section class="page-hero">
-			<div class="container">
-				<p class="eyebrow"><?php esc_html_e( 'Request a quotation', 'salu-dxbtz' ); ?></p>
-				<h1><?php the_title(); ?></h1>
-				<p class="lead"><?php echo esc_html( salu_text( 'contact_lead' ) ); ?></p>
-			</div>
-		</section>
 
-		<?php salu_render_photo_banner( 'contact_side' ); ?>
+		salu_render_page_banner(
+			'contact_side',
+			array(
+				'eyebrow' => __( 'Request a quotation', 'salu-dxbtz' ),
+				'title'   => get_the_title(),
+				'lead'    => salu_text( 'contact_lead' ),
+				'crumbs'  => array(
+					array( 'label' => __( 'Home', 'salu-dxbtz' ), 'url' => home_url( '/' ) ),
+					array( 'label' => get_the_title() ),
+				),
+			)
+		);
+		?>
 
 		<section class="section">
 			<div class="container contact-grid">
-				<div class="quote-form-wrap">
-					<?php get_template_part( 'template-parts/quote-form' ); ?>
-				</div>
-
 				<aside class="contact-aside">
-					<?php if ( '' !== trim( wp_strip_all_tags( get_the_content() ) ) ) : ?>
-						<div class="card prose">
-							<?php the_content(); ?>
-						</div>
-					<?php endif; ?>
+					<div class="card">
+						<h2 class="card-title"><?php esc_html_e( 'Our contact information', 'salu-dxbtz' ); ?></h2>
+						<?php if ( '' !== $salu_phone || '' !== $salu_email || '' !== $salu_address ) : ?>
+							<ul class="contact-list">
+								<?php if ( '' !== $salu_address ) : ?>
+									<li><strong><?php esc_html_e( 'Business address', 'salu-dxbtz' ); ?></strong><span><?php echo nl2br( esc_html( $salu_address ) ); ?></span></li>
+								<?php endif; ?>
+								<?php if ( '' !== $salu_email ) : ?>
+									<li><strong><?php esc_html_e( 'Email', 'salu-dxbtz' ); ?></strong> <a href="<?php echo esc_attr( 'mailto:' . $salu_email ); ?>"><?php echo esc_html( $salu_email ); ?></a></li>
+								<?php endif; ?>
+								<?php if ( '' !== $salu_phone ) : ?>
+									<li><strong><?php esc_html_e( 'Call', 'salu-dxbtz' ); ?></strong> <a href="<?php echo esc_attr( 'tel:' . preg_replace( '/[^\d+]/', '', $salu_phone ) ); ?>"><?php echo esc_html( $salu_phone ); ?></a></li>
+								<?php endif; ?>
+							</ul>
+						<?php endif; ?>
+
+						<?php if ( '' !== $salu_wa ) : ?>
+							<a class="btn btn-whatsapp btn-block" href="<?php echo esc_url( $salu_wa ); ?>" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Chat on WhatsApp', 'salu-dxbtz' ); ?></a>
+						<?php endif; ?>
+					</div>
 
 					<div class="card">
 						<span class="card-icon"><?php echo salu_icon( 'shield' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- trusted SVG. ?></span>
@@ -52,26 +67,16 @@ $salu_wa      = salu_whatsapp_url( __( 'Hello SALU DXBTZ, I would like to reques
 						</ul>
 					</div>
 
-					<?php if ( '' !== $salu_phone || '' !== $salu_email || '' !== $salu_address || '' !== $salu_wa ) : ?>
-						<div class="card">
-							<h2 class="card-title"><?php esc_html_e( 'Contact details', 'salu-dxbtz' ); ?></h2>
-							<ul class="contact-list">
-								<?php if ( '' !== $salu_phone ) : ?>
-									<li><strong><?php esc_html_e( 'Phone', 'salu-dxbtz' ); ?></strong> <a href="<?php echo esc_attr( 'tel:' . preg_replace( '/[^\d+]/', '', $salu_phone ) ); ?>"><?php echo esc_html( $salu_phone ); ?></a></li>
-								<?php endif; ?>
-								<?php if ( '' !== $salu_email ) : ?>
-									<li><strong><?php esc_html_e( 'Email', 'salu-dxbtz' ); ?></strong> <a href="<?php echo esc_attr( 'mailto:' . $salu_email ); ?>"><?php echo esc_html( $salu_email ); ?></a></li>
-								<?php endif; ?>
-								<?php if ( '' !== $salu_address ) : ?>
-									<li><strong><?php esc_html_e( 'Address', 'salu-dxbtz' ); ?></strong><span><?php echo nl2br( esc_html( $salu_address ) ); ?></span></li>
-								<?php endif; ?>
-							</ul>
-							<?php if ( '' !== $salu_wa ) : ?>
-								<a class="btn btn-whatsapp btn-block" href="<?php echo esc_url( $salu_wa ); ?>" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Chat on WhatsApp', 'salu-dxbtz' ); ?></a>
-							<?php endif; ?>
+					<?php if ( '' !== trim( wp_strip_all_tags( get_the_content() ) ) ) : ?>
+						<div class="card prose">
+							<?php the_content(); ?>
 						</div>
 					<?php endif; ?>
 				</aside>
+
+				<div class="quote-form-wrap">
+					<?php get_template_part( 'template-parts/quote-form' ); ?>
+				</div>
 			</div>
 		</section>
 		<?php
