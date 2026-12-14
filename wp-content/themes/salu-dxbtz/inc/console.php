@@ -117,6 +117,7 @@ function salu_console_icon( $name ) {
 		'arrow'     => '<path d="M5 12h14M13 6l6 6-6 6"/>',
 		'plus'      => '<path d="M12 5v14M5 12h14"/>',
 		'trash'     => '<path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/>',
+		'bell'      => '<path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/>',
 	);
 	if ( ! isset( $paths[ $name ] ) ) {
 		return '';
@@ -316,7 +317,7 @@ function salu_console_sidebar() {
 								<?php echo salu_console_icon( $item['icon'] ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- trusted SVG. ?>
 								<span><?php echo esc_html( $item['label'] ); ?></span>
 								<?php if ( isset( $item['page'] ) && 'salu-requests' === $item['page'] && $pending > 0 ) : ?>
-									<span class="sc-badge" aria-label="<?php echo esc_attr( sprintf( _n( '%d new request', '%d new requests', $pending, 'salu-dxbtz' ), $pending ) ); ?>"><?php echo esc_html( (string) $pending ); ?></span>
+									<span class="sc-badge sc-badge--alert" aria-label="<?php echo esc_attr( sprintf( _n( '%d new request', '%d new requests', $pending, 'salu-dxbtz' ), $pending ) ); ?>"><?php echo esc_html( (string) $pending ); ?></span>
 								<?php endif; ?>
 							</a>
 						</li>
@@ -349,6 +350,41 @@ function salu_console_body_class( $classes ) {
 	return $classes;
 }
 add_filter( 'admin_body_class', 'salu_console_body_class' );
+
+/**
+ * Bell in the top bar: shows the number of quotation requests waiting for action
+ * (pending). Clicking it opens the pending list.
+ *
+ * @param WP_Admin_Bar $wp_admin_bar Admin bar.
+ */
+function salu_console_bell( $wp_admin_bar ) {
+	if ( ! salu_console_active() || ! current_user_can( 'edit_pages' ) ) {
+		return;
+	}
+
+	$count = (int) salu_console_request_stats()['pending'];
+	$title = '<span class="salu-bell">' . salu_console_icon( 'bell' ) . '</span>';
+	if ( $count > 0 ) {
+		$title .= '<span class="salu-bell-count">' . esc_html( $count > 99 ? '99+' : (string) $count ) . '</span>';
+	}
+
+	$wp_admin_bar->add_node(
+		array(
+			'id'    => 'salu-bell',
+			'title' => $title, // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- trusted SVG and escaped count.
+			'href'  => salu_console_url( 'salu-requests', array( 'status' => 'pending' ) ),
+			'meta'  => array(
+				'class' => 'salu-bell-node',
+				'title' => sprintf(
+					/* translators: %d: number of pending quotation requests. */
+					_n( '%d quotation request waiting', '%d quotation requests waiting', $count, 'salu-dxbtz' ),
+					$count
+				),
+			),
+		)
+	);
+}
+add_action( 'admin_bar_menu', 'salu_console_bell', 90 );
 
 /**
  * Loads the console stylesheet and script on all admin screens.

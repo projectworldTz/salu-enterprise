@@ -1061,3 +1061,51 @@ a.sc-card:hover,
 	.sc-nav .sc-group,
 	.sc-nav .sc-sep { display: none; }
 }
+
+/* Unread quotation requests: red count in the sidebar and a bell in the top bar. */
+.sc-badge--alert {
+	background: #ef4444;
+	color: #ffffff;
+	box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.22);
+}
+
+#wpadminbar .salu-bell-node > .ab-item {
+	position: relative;
+	display: flex;
+	align-items: center;
+	height: 32px;
+	padding: 0 12px;
+}
+
+#wpadminbar .salu-bell {
+	display: inline-flex;
+	color: #A9BCD2;
+}
+
+#wpadminbar .salu-bell .sc-icon {
+	width: 20px;
+	height: 20px;
+	color: inherit;
+}
+
+#wpadminbar .salu-bell-node:hover .salu-bell,
+#wpadminbar .salu-bell-node:focus-within .salu-bell {
+	color: #FFFFFF;
+}
+
+#wpadminbar .salu-bell-count {
+	position: absolute;
+	top: 3px;
+	right: 4px;
+	min-width: 16px;
+	height: 16px;
+	padding: 0 4px;
+	border-radius: 999px;
+	background: #ef4444;
+	color: #ffffff;
+	font-size: 10px;
+	font-weight: 700;
+	line-height: 16px;
+	text-align: center;
+	box-shadow: 0 0 0 2px #0B1729;
+}
