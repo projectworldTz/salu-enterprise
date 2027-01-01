@@ -378,10 +378,7 @@ function salu_handle_review_submission() {
 	}
 
 	// 8. Tell the team that a rating is waiting for approval.
-	$to = salu_option( 'salu_notification_email', '' );
-	if ( ! is_email( $to ) ) {
-		$to = get_option( 'admin_email' );
-	}
+	$to = salu_notification_recipient();
 	salu_send_mail(
 		$to,
 		'[SALU DXBTZ] New product rating waiting for approval',

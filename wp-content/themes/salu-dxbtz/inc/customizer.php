@@ -68,10 +68,10 @@ function salu_customize_register( $wp_customize ) {
 			'default'  => '',
 		),
 		'salu_notification_email' => array(
-			'label'    => __( 'Email that receives quotation requests', 'salu-dxbtz' ),
+			'label'    => __( 'Email that receives quotation requests, reviews and ratings', 'salu-dxbtz' ),
 			'sanitize' => 'sanitize_email',
 			'type'     => 'text',
-			'default'  => get_option( 'admin_email' ),
+			'default'  => SALU_SALES_EMAIL,
 		),
 	);
 

@@ -281,10 +281,7 @@ function salu_request_plain_text( array $data ) {
  * @return array{admin:string,requester:string} Send result for each email.
  */
 function salu_send_request_emails( $post_id, array $data, $image_url ) {
-	$to = salu_option( 'salu_notification_email', '' );
-	if ( ! is_email( $to ) ) {
-		$to = get_option( 'admin_email' );
-	}
+	$to = salu_notification_recipient();
 
 	$categories = salu_request_categories();
 	$edit_link  = admin_url( 'post.php?post=' . $post_id . '&action=edit' );

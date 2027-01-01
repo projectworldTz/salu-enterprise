@@ -339,11 +339,8 @@ function salu_handle_feedback_submission() {
 		salu_feedback_redirect( 'error', $data );
 	}
 
-	// 7. Tell the team that a view is waiting for approval.
-	$to = salu_option( 'salu_notification_email', '' );
-	if ( ! is_email( $to ) ) {
-		$to = get_option( 'admin_email' );
-	}
+	// 7. Tell the team that a review is waiting for approval.
+	$to = salu_notification_recipient();
 	salu_send_mail(
 		$to,
 		'[SALU DXBTZ] New customer review waiting for approval',

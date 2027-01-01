@@ -1095,7 +1095,7 @@ function salu_console_screen_contact() {
 				</label>
 				<label class="sc-field">
 					<span><?php esc_html_e( 'Email that receives quotation requests', 'salu-dxbtz' ); ?></span>
-					<input type="email" name="salu_notification_email" maxlength="150" value="<?php echo esc_attr( salu_option( 'salu_notification_email', get_option( 'admin_email' ) ) ); ?>" />
+					<input type="email" name="salu_notification_email" maxlength="150" value="<?php echo esc_attr( salu_notification_recipient() ); ?>" />
 					<small><?php esc_html_e( 'Each new request is emailed here. This address is not shown on the website.', 'salu-dxbtz' ); ?></small>
 				</label>
 				<button type="submit" class="sc-btn sc-btn--primary"><?php esc_html_e( 'Save changes', 'salu-dxbtz' ); ?></button>

@@ -92,6 +92,20 @@ function salu_capture_mail_error( $error ) {
 }
 add_action( 'wp_mail_failed', 'salu_capture_mail_error' );
 
+/** Official sales address: receives quotation requests, reviews and ratings. */
+const SALU_SALES_EMAIL = 'sales@saludxbtz.com';
+
+/**
+ * Address that receives team alerts (quotation requests, reviews, ratings). Uses the
+ * address set in Contact Information; the official sales address when none is set.
+ *
+ * @return string
+ */
+function salu_notification_recipient() {
+	$to = sanitize_email( (string) salu_option( 'salu_notification_email', '' ) );
+	return is_email( $to ) ? $to : SALU_SALES_EMAIL;
+}
+
 /**
  * Sends an email and returns a short status string: "sent" or "failed: reason".
  *
