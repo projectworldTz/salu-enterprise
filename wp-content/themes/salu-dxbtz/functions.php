@@ -11,6 +11,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 define( 'SALU_VERSION', '1.4.0' );
 
+require_once get_template_directory() . '/inc/i18n.php';
+require_once get_template_directory() . '/inc/i18n-admin.php';
 require_once get_template_directory() . '/inc/customizer.php';
 require_once get_template_directory() . '/inc/content.php';
 require_once get_template_directory() . '/inc/seo.php';
@@ -28,6 +30,7 @@ require_once get_template_directory() . '/inc/setup.php';
 require_once get_template_directory() . '/inc/sections.php';
 require_once get_template_directory() . '/inc/migrations.php';
 require_once get_template_directory() . '/inc/products.php';
+require_once get_template_directory() . '/inc/products-i18n.php';
 require_once get_template_directory() . '/inc/products-admin.php';
 require_once get_template_directory() . '/inc/feedback.php';
 require_once get_template_directory() . '/inc/feedback-admin.php';
@@ -105,6 +108,7 @@ function salu_enqueue_assets() {
 	wp_enqueue_style( 'salu-main', get_theme_file_uri( 'assets/css/theme.css' ), array(), SALU_VERSION );
 	wp_enqueue_style( 'salu-motion', get_theme_file_uri( 'assets/css/motion.css' ), array( 'salu-main' ), SALU_VERSION );
 	wp_enqueue_style( 'salu-sections', get_theme_file_uri( 'assets/css/sections.css' ), array( 'salu-main' ), SALU_VERSION );
+	wp_enqueue_style( 'salu-i18n', get_theme_file_uri( 'assets/css/i18n.css' ), array( 'salu-main' ), SALU_VERSION );
 	wp_enqueue_script(
 		'salu-motion',
 		get_theme_file_uri( 'assets/js/motion.js' ),
@@ -133,11 +137,13 @@ add_action( 'wp_enqueue_scripts', 'salu_enqueue_assets' );
  * Customer Reviews form (only on the page that has it).
  */
 function salu_enqueue_feature_assets() {
+	wp_localize_script( 'salu-main', 'saluI18n', salu_js_strings() );
 	wp_enqueue_style( 'salu-products', get_theme_file_uri( 'assets/css/products.css' ), array( 'salu-main' ), SALU_VERSION );
 	wp_enqueue_style( 'salu-feedback', get_theme_file_uri( 'assets/css/feedback.css' ), array( 'salu-main' ), SALU_VERSION );
 	wp_enqueue_style( 'salu-reviews', get_theme_file_uri( 'assets/css/reviews.css' ), array( 'salu-products' ), SALU_VERSION );
 	if ( is_page_template( 'page-customer-views.php' ) ) {
 		wp_enqueue_script( 'salu-feedback', get_theme_file_uri( 'assets/js/feedback.js' ), array(), SALU_VERSION, array( 'in_footer' => true, 'strategy' => 'defer' ) );
+		wp_localize_script( 'salu-feedback', 'saluI18n', salu_js_strings() );
 	}
 }
 add_action( 'wp_enqueue_scripts', 'salu_enqueue_feature_assets' );

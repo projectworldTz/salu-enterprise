@@ -113,6 +113,7 @@ function salu_seo_sitemap_entries() {
 			'loc'     => $product['url'],
 			'lastmod' => $post ? salu_seo_lastmod( $post ) : '',
 			'images'  => $images,
+			'product' => (int) $product['id'],
 		);
 	}
 
@@ -138,20 +139,35 @@ function salu_seo_sitemap_output() {
 	header( 'Content-Type: application/xml; charset=UTF-8' );
 
 	echo '<?xml version="1.0" encoding="UTF-8"?>' . "\n";
-	echo '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">' . "\n";
+	echo '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">' . "\n";
 	foreach ( $entries as $entry ) {
-		echo "\t<url>\n";
-		echo "\t\t<loc>" . esc_url( $entry['loc'] ) . "</loc>\n";
-		if ( '' !== $entry['lastmod'] ) {
-			echo "\t\t<lastmod>" . esc_html( $entry['lastmod'] ) . "</lastmod>\n";
+		// One <url> per language version of the page, each listing all versions (hreflang).
+		$alternates = salu_lang_alternates( $entry['loc'] );
+		$versions   = array();
+		foreach ( salu_lang_catalog() as $code => $lang ) {
+			if ( 'en' !== $code && ! empty( $entry['product'] ) && ! salu_product_has_translation( $entry['product'], $code ) ) {
+				continue;
+			}
+			$versions[ $code ] = $alternates[ $code ];
 		}
-		foreach ( $entry['images'] as $image ) {
-			echo "\t\t<image:image>\n";
-			echo "\t\t\t<image:loc>" . esc_url( $image['loc'] ) . "</image:loc>\n";
-			echo "\t\t\t<image:title>" . esc_html( $image['title'] ) . "</image:title>\n";
-			echo "\t\t</image:image>\n";
+		foreach ( $versions as $code => $loc ) {
+			echo "\t<url>\n";
+			echo "\t\t<loc>" . esc_url( $loc ) . "</loc>\n";
+			if ( '' !== $entry['lastmod'] ) {
+				echo "\t\t<lastmod>" . esc_html( $entry['lastmod'] ) . "</lastmod>\n";
+			}
+			foreach ( $versions as $alt_code => $alt_loc ) {
+				echo "\t\t<xhtml:link rel=\"alternate\" hreflang=\"" . esc_attr( $alt_code ) . "\" href=\"" . esc_url( $alt_loc ) . "\" />\n";
+			}
+			echo "\t\t<xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"" . esc_url( $alternates['en'] ) . "\" />\n";
+			foreach ( $entry['images'] as $image ) {
+				echo "\t\t<image:image>\n";
+				echo "\t\t\t<image:loc>" . esc_url( $image['loc'] ) . "</image:loc>\n";
+				echo "\t\t\t<image:title>" . esc_html( $image['title'] ) . "</image:title>\n";
+				echo "\t\t</image:image>\n";
+			}
+			echo "\t</url>\n";
 		}
-		echo "\t</url>\n";
 	}
 	echo "</urlset>\n";
 	exit;

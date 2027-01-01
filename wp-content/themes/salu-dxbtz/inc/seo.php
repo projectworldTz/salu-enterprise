@@ -155,6 +155,20 @@ add_filter( 'pre_get_document_title', 'salu_seo_document_title', 20 );
  * @param WP_Post|null $post Current post.
  * @return string
  */
+/**
+ * A product with no translation in this language has no page of its own here: its canonical
+ * points to the English page, and it is kept out of search results (see salu_seo_robots_directives).
+ *
+ * @param WP_Post $post Post.
+ * @return bool
+ */
+function salu_seo_untranslated_product( $post ) {
+	return $post instanceof WP_Post
+		&& SALU_PRODUCT_POST_TYPE === $post->post_type
+		&& 'en' !== salu_current_lang()
+		&& ! salu_product_has_translation( $post->ID, salu_current_lang() );
+}
+
 function salu_seo_canonical_url( $post ) {
 	if ( is_search() || is_404() ) {
 		return '';
@@ -164,7 +178,11 @@ function salu_seo_canonical_url( $post ) {
 	}
 	if ( $post ) {
 		$seo = salu_seo_get( $post->ID );
-		return '' !== $seo['canonical'] ? $seo['canonical'] : get_permalink( $post );
+		$url = '' !== $seo['canonical'] ? $seo['canonical'] : get_permalink( $post );
+		if ( salu_seo_untranslated_product( $post ) ) {
+			return salu_lang_alternates( $url )['en'];
+		}
+		return $url;
 	}
 	return '';
 }
@@ -216,6 +234,41 @@ function salu_seo_share_image( $post ) {
 }
 
 /**
+ * Language versions of the page for search engines (hreflang), including x-default = English.
+ * A product without a translation in a language is left out of that language.
+ *
+ * @param string   $url  Canonical address of the page.
+ * @param WP_Post|null $post Current post.
+ */
+function salu_seo_hreflang_links( $url, $post ) {
+	$alternates = salu_lang_alternates( $url );
+	foreach ( salu_lang_catalog() as $code => $lang ) {
+		if ( $post && SALU_PRODUCT_POST_TYPE === $post->post_type && 'en' !== $code && ! salu_product_has_translation( $post->ID, $code ) ) {
+			continue;
+		}
+		echo '<link rel="alternate" hreflang="' . esc_attr( $code ) . '" href="' . esc_url( $alternates[ $code ] ) . '" />' . "\n";
+	}
+	echo '<link rel="alternate" hreflang="x-default" href="' . esc_url( $alternates['en'] ) . '" />' . "\n";
+}
+
+/**
+ * Open Graph: the other language versions of the page.
+ *
+ * @param WP_Post|null $post Current post.
+ */
+function salu_seo_locale_alternates( $post ) {
+	foreach ( salu_lang_catalog() as $code => $lang ) {
+		if ( $code === salu_current_lang() ) {
+			continue;
+		}
+		if ( $post && SALU_PRODUCT_POST_TYPE === $post->post_type && 'en' !== $code && ! salu_product_has_translation( $post->ID, $code ) ) {
+			continue;
+		}
+		echo '<meta property="og:locale:alternate" content="' . esc_attr( $lang['locale'] ) . '" />' . "\n";
+	}
+}
+
+/**
  * Outputs the search and sharing tags in the head.
  */
 function salu_seo_head() {
@@ -236,10 +289,12 @@ function salu_seo_head() {
 	echo '<meta name="description" content="' . esc_attr( $description ) . '" />' . "\n";
 	if ( '' !== $url ) {
 		echo '<link rel="canonical" href="' . esc_url( $url ) . '" />' . "\n";
+		salu_seo_hreflang_links( $url, $post );
 	}
 
 	echo '<meta property="og:site_name" content="' . esc_attr( SALU_BRAND_NAME ) . '" />' . "\n";
 	echo '<meta property="og:locale" content="' . esc_attr( str_replace( '-', '_', get_locale() ) ) . '" />' . "\n";
+	salu_seo_locale_alternates( $post );
 	echo '<meta property="og:title" content="' . esc_attr( $og_title ) . '" />' . "\n";
 	echo '<meta property="og:description" content="' . esc_attr( $og_desc ) . '" />' . "\n";
 	echo '<meta property="og:type" content="' . esc_attr( $is_product ? 'product' : 'website' ) . '" />' . "\n";
@@ -279,6 +334,10 @@ add_action( 'wp_head', 'salu_seo_head', 1 );
  */
 function salu_seo_robots_directives( $robots ) {
 	$post = salu_seo_current_post();
+	if ( salu_seo_untranslated_product( $post ) ) {
+		$robots['noindex'] = true;
+		$robots['follow']  = true;
+	}
 	if ( is_search() || is_404() || is_preview() ) {
 		$robots['noindex'] = true;
 		$robots['follow']  = true;

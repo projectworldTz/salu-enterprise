@@ -17,11 +17,11 @@ get_header();
 			'about_banner',
 			array(
 				'eyebrow' => salu_text( 'about_eyebrow' ),
-				'title'   => get_the_title(),
+				'title'   => salu_page_label(),
 				'lead'    => salu_text( 'about_lead' ),
 				'crumbs'  => array(
 					array( 'label' => __( 'Home', 'salu-dxbtz' ), 'url' => home_url( '/' ) ),
-					array( 'label' => get_the_title() ),
+					array( 'label' => salu_page_label() ),
 				),
 			)
 		);

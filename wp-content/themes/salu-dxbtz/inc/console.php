@@ -143,6 +143,7 @@ function salu_console_nav() {
 		array( 'label' => __( 'Customer Reviews', 'salu-dxbtz' ), 'page' => 'salu-feedback', 'cap' => 'edit_pages', 'group' => __( 'Enquiries', 'salu-dxbtz' ), 'icon' => 'star' ),
 		array( 'label' => __( 'Product Reviews', 'salu-dxbtz' ), 'page' => 'salu-reviews', 'cap' => 'edit_pages', 'group' => __( 'Enquiries', 'salu-dxbtz' ), 'icon' => 'star' ),
 		array( 'label' => __( 'Website Settings', 'salu-dxbtz' ), 'page' => 'salu-website', 'cap' => 'manage_options', 'group' => __( 'Settings', 'salu-dxbtz' ), 'icon' => 'sliders' ),
+			array( 'label' => __( 'Website Translations', 'salu-dxbtz' ), 'page' => 'salu-translations', 'cap' => 'edit_theme_options', 'group' => __( 'Settings', 'salu-dxbtz' ), 'icon' => 'sliders' ),
 		array( 'label' => __( 'Contact Information', 'salu-dxbtz' ), 'page' => 'salu-contact', 'cap' => 'manage_options', 'group' => __( 'Settings', 'salu-dxbtz' ), 'icon' => 'phone' ),
 		array( 'label' => __( 'WhatsApp Settings', 'salu-dxbtz' ), 'page' => 'salu-whatsapp', 'cap' => 'manage_options', 'group' => __( 'Settings', 'salu-dxbtz' ), 'icon' => 'chat' ),
 		array( 'label' => __( 'SEO Settings', 'salu-dxbtz' ), 'page' => 'salu-seo', 'cap' => 'manage_options', 'group' => __( 'Settings', 'salu-dxbtz' ), 'icon' => 'search' ),
@@ -346,6 +347,8 @@ function salu_console_sidebar() {
 					<?php endforeach; ?>
 				</ul>
 		</nav>
+
+		<?php salu_console_admin_lang_picker(); ?>
 
 		<div class="sc-user">
 			<span class="sc-avatar" aria-hidden="true"><?php echo esc_html( $initial ); ?></span>

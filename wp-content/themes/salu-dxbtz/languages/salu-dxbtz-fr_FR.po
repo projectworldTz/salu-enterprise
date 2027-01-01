@@ -1,0 +1,2061 @@
+# SALU DXBTZ interface translation: fr_FR
+msgid ""
+msgstr ""
+"Project-Id-Version: SALU DXBTZ\n"
+"Language: fr_FR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "%d in total"
+msgstr "%d au total"
+
+msgid "%d%% off"
+msgstr "-%d %%"
+
+msgid "%s out of 5 stars"
+msgstr "%s étoiles sur 5"
+
+msgid "(deleted product)"
+msgstr "(produit supprimé)"
+
+msgid "A detailed description is not available yet. Ask us for the full details and a quotation."
+msgstr "Une description détaillée n’est pas encore disponible. Demandez-nous les détails complets et un devis."
+
+msgid "A product can have up to %d photos. Remove some photos and try again. Nothing was saved."
+msgstr "Un produit peut avoir jusqu’à %d photos. Retirez quelques photos et réessayez. Rien n’a été enregistré."
+
+msgid "A simple, documented process from first request to delivery."
+msgstr "Un processus simple et documenté, de la première demande à la livraison."
+
+msgid "About"
+msgstr "À propos"
+
+msgid "About SALU DXBTZ | Sourcing Partner for Business Buyers"
+msgstr "À propos de SALU DXBTZ | Partenaire d’approvisionnement pour les acheteurs professionnels"
+
+msgid "About Us"
+msgstr "À propos de nous"
+
+msgid "About page"
+msgstr "Page À propos"
+
+msgid "Actions"
+msgstr "Actions"
+
+msgid "Add a meta description. Search results show it under the title."
+msgstr "Ajoutez une méta-description. Les résultats de recherche l’affichent sous le titre."
+
+msgid "Add a photo, then fill in its title, description and alt text. Write each description in one or two sentences that name the product or service and explain why it matters to the buyer. \"Make featured\" moves a photo to the front, \"Replace photo\" swaps the picture and keeps its text. Removing a photo from a section does not delete it from the Media Library. Click Save for each section."
+msgstr "Ajoutez une photo, puis renseignez son titre, sa description et son texte alternatif. Rédigez chaque description en une ou deux phrases qui nomment le produit ou le service et expliquent son intérêt pour l’acheteur. « Mettre en avant » place la photo en premier, « Remplacer la photo » change l’image et conserve son texte. Retirer une photo d’une section ne la supprime pas de la médiathèque. Cliquez sur Enregistrer pour chaque section."
+
+msgid "Add an SEO title. Search results show it as the main blue link."
+msgstr "Ajoutez un titre SEO. Les résultats de recherche l’affichent comme lien bleu principal."
+
+msgid "Add or change photos"
+msgstr "Ajouter ou modifier des photos"
+
+msgid "Add page"
+msgstr "Ajouter une page"
+
+msgid "Add photo"
+msgstr "Ajouter une photo"
+
+msgid "Add photos"
+msgstr "Ajouter des photos"
+
+msgid "Add product"
+msgstr "Ajouter un produit"
+
+msgid "Add user"
+msgstr "Ajouter un utilisateur"
+
+msgid "Address"
+msgstr "Adresse"
+
+msgid "Adds a noindex instruction and leaves the page out of the sitemap."
+msgstr "Ajoute une instruction noindex et exclut la page du plan du site."
+
+msgid "Administrator"
+msgstr "Administrateur"
+
+msgid "All"
+msgstr "Tous"
+
+msgid "All categories"
+msgstr "Toutes les catégories"
+
+msgid "All products"
+msgstr "Tous les produits"
+
+msgid "All rights reserved."
+msgstr "Tous droits réservés."
+
+msgid "Allow search engines to list the website"
+msgstr "Autoriser les moteurs de recherche à référencer le site"
+
+msgid "Alt text (describes the photo for screen readers and search engines)"
+msgstr "Texte alternatif (décrit la photo pour les lecteurs d’écran et les moteurs de recherche)"
+
+msgid "Answer 1 (leave empty to hide this item)"
+msgstr "Réponse 1 (laisser vide pour masquer cet élément)"
+
+msgid "Answer 2 (leave empty to hide this item)"
+msgstr "Réponse 2 (laisser vide pour masquer cet élément)"
+
+msgid "Answer 3 (leave empty to hide this item)"
+msgstr "Réponse 3 (laisser vide pour masquer cet élément)"
+
+msgid "Answer 4 (leave empty to hide this item)"
+msgstr "Réponse 4 (laisser vide pour masquer cet élément)"
+
+msgid "Answer 5 (leave empty to hide this item)"
+msgstr "Réponse 5 (laisser vide pour masquer cet élément)"
+
+msgid "Answer 6 (leave empty to hide this item)"
+msgstr "Réponse 6 (laisser vide pour masquer cet élément)"
+
+msgid "Approve"
+msgstr "Approuver"
+
+msgid "Approved"
+msgstr "Approuvé"
+
+msgid "Automotive Spare Parts"
+msgstr "Pièces détachées automobiles"
+
+msgid "Automotive spare parts"
+msgstr "Pièces détachées automobiles"
+
+msgid "Availability"
+msgstr "Disponibilité"
+
+msgid "Available on order"
+msgstr "Disponible sur commande"
+
+msgid "Average rating"
+msgstr "Note moyenne"
+
+msgid "Back to home"
+msgstr "Retour à l’accueil"
+
+msgid "Banner photo (wide, top of page)"
+msgstr "Photo de bannière (large, haut de page)"
+
+msgid "Barcode, GTIN (optional)"
+msgstr "Code-barres, GTIN (facultatif)"
+
+msgid "Be the first to rate this product after you have used it."
+msgstr "Soyez le premier à noter ce produit après l’avoir utilisé."
+
+msgid "Best at 1200 x 630 pixels. Leave empty to use the first product photo or the site logo."
+msgstr "Idéalement 1200 x 630 pixels. Laisser vide pour utiliser la première photo du produit ou le logo du site."
+
+msgid "Brand (optional)"
+msgstr "Marque (facultatif)"
+
+msgid "Breadcrumb"
+msgstr "Fil d’Ariane"
+
+msgid "Bulk and recurring supply for businesses that need dependable replenishment."
+msgstr "Approvisionnement en gros et récurrent pour les entreprises qui ont besoin d’un réassort fiable."
+
+msgid "Bulk supply and recurring procurement for businesses that buy across several categories."
+msgstr "Approvisionnement en gros et achats récurrents pour les entreprises qui achètent dans plusieurs catégories."
+
+msgid "Bulk supply and recurring replenishment across several categories, under one account."
+msgstr "Approvisionnement en gros et réassort récurrent dans plusieurs catégories, sous un même compte."
+
+msgid "Bulk supply and recurring replenishment across several product categories under one business account. Request a wholesale quotation."
+msgstr "Approvisionnement en gros et réassort récurrent dans plusieurs catégories de produits, sous un seul compte professionnel. Demandez un devis de gros."
+
+msgid "Business address"
+msgstr "Adresse professionnelle"
+
+msgid "Business partners"
+msgstr "Partenaires commerciaux"
+
+msgid "Button link (optional, leave empty for the quotation page)"
+msgstr "Lien du bouton (facultatif, laisser vide pour la page de devis)"
+
+msgid "Button text (optional)"
+msgstr "Texte du bouton (facultatif)"
+
+msgid "Call"
+msgstr "Appeler"
+
+msgid "Call to action heading"
+msgstr "Titre de l’appel à l’action"
+
+msgid "Call to action text"
+msgstr "Texte de l’appel à l’action"
+
+msgid "Call, email or WhatsApp us using the contact details on this website, or send a request through the quotation form."
+msgstr "Appelez-nous, écrivez-nous ou contactez-nous sur WhatsApp avec les coordonnées de ce site, ou envoyez une demande via le formulaire de devis."
+
+msgid "Can I request products that are not listed on the website?"
+msgstr "Puis-je demander des produits qui ne figurent pas sur le site ?"
+
+msgid "Can I upload product images with my request?"
+msgstr "Puis-je joindre des photos de produits à ma demande ?"
+
+msgid "Canonical address (optional)"
+msgstr "Adresse canonique (facultatif)"
+
+msgid "Card 1 text"
+msgstr "Texte de la carte 1"
+
+msgid "Card 1 title"
+msgstr "Titre de la carte 1"
+
+msgid "Card 2 text"
+msgstr "Texte de la carte 2"
+
+msgid "Card 2 title"
+msgstr "Titre de la carte 2"
+
+msgid "Card 3 text"
+msgstr "Texte de la carte 3"
+
+msgid "Card 3 title"
+msgstr "Titre de la carte 3"
+
+msgid "Category"
+msgstr "Catégorie"
+
+msgid "Category card: Electronics & Technology"
+msgstr "Carte de catégorie : Électronique et technologie"
+
+msgid "Category card: Industrial & Automotive"
+msgstr "Carte de catégorie : Industrie et automobile"
+
+msgid "Category card: Wholesale & Procurement"
+msgstr "Carte de catégorie : Gros et approvisionnement"
+
+msgid "Changes saved."
+msgstr "Modifications enregistrées."
+
+msgid "Chat on WhatsApp"
+msgstr "Discuter sur WhatsApp"
+
+msgid "Chat with SALU DXBTZ on WhatsApp (opens in a new tab)"
+msgstr "Discuter avec SALU DXBTZ sur WhatsApp (s’ouvre dans un nouvel onglet)"
+
+msgid "Check the link"
+msgstr "Vérifiez le lien"
+
+msgid "Choose a category"
+msgstr "Choisissez une catégorie"
+
+msgid "Choose language"
+msgstr "Choisir la langue"
+
+msgid "Choose photos"
+msgstr "Choisir des photos"
+
+msgid "Choose sharing image"
+msgstr "Choisir l’image de partage"
+
+msgid "Choose the main photo. Tick Remove to take a photo off this product (it stays in the Media Library)."
+msgstr "Choisissez la photo principale. Cochez Retirer pour enlever une photo de ce produit (elle reste dans la médiathèque)."
+
+msgid "Clear quotations, documented steps and careful handling of every requirement."
+msgstr "Des devis clairs, des étapes documentées et un traitement soigneux de chaque exigence."
+
+msgid "Clear search"
+msgstr "Effacer la recherche"
+
+msgid "Company"
+msgstr "Entreprise"
+
+msgid "Company / name"
+msgstr "Entreprise / nom"
+
+msgid "Company figures"
+msgstr "Chiffres clés de l’entreprise"
+
+msgid "Company introduction photo"
+msgstr "Photo de présentation de l’entreprise"
+
+msgid "Company profile"
+msgstr "Présentation de l’entreprise"
+
+msgid "Completed"
+msgstr "Terminé"
+
+msgid "Components"
+msgstr "Composants"
+
+msgid "Components, connectors, power modules and test equipment for engineering and production teams."
+msgstr "Composants, connecteurs, modules d’alimentation et équipements de test pour les équipes d’ingénierie et de production."
+
+msgid "Components, modules and technology products for engineering, production and IT teams."
+msgstr "Composants, modules et produits technologiques pour les équipes d’ingénierie, de production et informatique."
+
+msgid "Components, modules and test equipment for technical buyers and maintenance teams."
+msgstr "Composants, modules et équipements de test pour les acheteurs techniques et les équipes de maintenance."
+
+msgid "Contact"
+msgstr "Contact"
+
+msgid "Contact Information"
+msgstr "Coordonnées"
+
+msgid "Contact SALU DXBTZ to request a quotation for spare parts, electronics or wholesale supplies. Send part numbers or photos for a faster reply."
+msgstr "Contactez SALU DXBTZ pour demander un devis de pièces détachées, d’électronique ou de fournitures en gros. Envoyez les références ou des photos pour une réponse plus rapide."
+
+msgid "Contact SALU DXBTZ | Request a Quotation"
+msgstr "Contacter SALU DXBTZ | Demander un devis"
+
+msgid "Contact Us"
+msgstr "Nous contacter"
+
+msgid "Contact page"
+msgstr "Page Contact"
+
+msgid "Contact page photo"
+msgstr "Photo de la page Contact"
+
+msgid "Contact page photo (optional, keep it small)"
+msgstr "Photo de la page Contact (facultatif, de petite taille)"
+
+msgid "Content"
+msgstr "Contenu"
+
+msgid "Content and quotation management"
+msgstr "Gestion du contenu et des devis"
+
+msgid "Core values"
+msgstr "Valeurs fondamentales"
+
+msgid "Core values heading"
+msgstr "Titre des valeurs fondamentales"
+
+msgid "Country code and digits only, no + or spaces. Leave empty to hide the WhatsApp buttons."
+msgstr "Indicatif pays et chiffres uniquement, sans + ni espaces. Laisser vide pour masquer les boutons WhatsApp."
+
+msgid "Currency shown with prices is set in Website Settings."
+msgstr "La devise affichée avec les prix se règle dans les paramètres du site."
+
+msgid "Currency shown with product prices"
+msgstr "Devise affichée avec les prix des produits"
+
+msgid "Current status"
+msgstr "Statut actuel"
+
+msgid "Currently unavailable"
+msgstr "Actuellement indisponible"
+
+msgid "Customer Reviews"
+msgstr "Avis clients"
+
+msgid "Customer Reviews page and home page section"
+msgstr "Page Avis clients et section de la page d’accueil"
+
+msgid "Customer Reviews | SALU DXBTZ"
+msgstr "Avis clients | SALU DXBTZ"
+
+msgid "Customer details"
+msgstr "Coordonnées du client"
+
+msgid "Customer ratings"
+msgstr "Notes des clients"
+
+msgid "Customer-focused service"
+msgstr "Service centré sur le client"
+
+msgid "Dashboard"
+msgstr "Tableau de bord"
+
+msgid "Date"
+msgstr "Date"
+
+msgid "Default description (shown in Google results)"
+msgstr "Description par défaut (affichée dans les résultats Google)"
+
+msgid "Default description is set."
+msgstr "La description par défaut est définie."
+
+msgid "Delete"
+msgstr "Supprimer"
+
+msgid "Delete product"
+msgstr "Supprimer le produit"
+
+msgid "Delete request"
+msgstr "Supprimer la demande"
+
+msgid "Delete this product? This cannot be undone."
+msgstr "Supprimer ce produit ? Cette action est irréversible."
+
+msgid "Delete this quotation request? This cannot be undone."
+msgstr "Supprimer cette demande de devis ? Cette action est irréversible."
+
+msgid "Delete this review permanently?"
+msgstr "Supprimer définitivement cet avis ?"
+
+msgid "Describe the products, quantities and attach a photo or part number."
+msgstr "Décrivez les produits et les quantités, et joignez une photo ou une référence."
+
+msgid "Describes the photos for screen readers and image search. Used for every photo of this product."
+msgstr "Décrit les photos pour les lecteurs d’écran et la recherche d’images. Utilisé pour chaque photo de ce produit."
+
+msgid "Description"
+msgstr "Description"
+
+msgid "Discounted price (optional)"
+msgstr "Prix promotionnel (facultatif)"
+
+msgid "Display order"
+msgstr "Ordre d’affichage"
+
+msgid "Does SALU DXBTZ handle bulk procurement?"
+msgstr "SALU DXBTZ assure-t-elle les achats en gros ?"
+
+msgid "EAN-8, UPC-A (12), EAN-13 or GTIN-14: digits only."
+msgstr "EAN-8, UPC-A (12), EAN-13 ou GTIN-14 : chiffres uniquement."
+
+msgid "Each new request is emailed here. This address is not shown on the website."
+msgstr "Chaque nouvelle demande est envoyée par e-mail à cette adresse. Elle n’est pas affichée sur le site."
+
+msgid "Each photo must be a JPG, PNG or WebP file no larger than 5 MB. The product was saved without the rejected photos."
+msgstr "Chaque photo doit être un fichier JPG, PNG ou WebP d’au plus 5 Mo. Le produit a été enregistré sans les photos refusées."
+
+msgid "Edit"
+msgstr "Modifier"
+
+msgid "Edit the text, photos and layout of each page. Changes appear on the website after you click Update in the editor."
+msgstr "Modifiez le texte, les photos et la mise en page de chaque page. Les modifications apparaissent sur le site après avoir cliqué sur Mettre à jour dans l’éditeur."
+
+msgid "Edit the wording on the home page, About, service and contact pages. Page titles and body text are edited under Pages."
+msgstr "Modifiez les textes de la page d’accueil, de la page À propos, des pages de services et de contact. Les titres et le texte des pages se modifient dans Pages."
+
+msgid "Edit website pages"
+msgstr "Modifier les pages du site"
+
+msgid "Edit website text"
+msgstr "Modifier le texte du site"
+
+msgid "Editor"
+msgstr "Éditeur"
+
+msgid "Electronic components, connectors, power modules and test equipment for engineering and production teams. Browse prices and request a quote."
+msgstr "Composants électroniques, connecteurs, modules d’alimentation et équipements de test pour les équipes d’ingénierie et de production. Consultez les prix et demandez un devis."
+
+msgid "Electronics"
+msgstr "Électronique"
+
+msgid "Electronics & Technology"
+msgstr "Électronique et technologie"
+
+msgid "Electronics & Technology page"
+msgstr "Page Électronique et technologie"
+
+msgid "Electronics & technology"
+msgstr "Électronique et technologie"
+
+msgid "Electronics & technology procurement"
+msgstr "Approvisionnement en électronique et technologie"
+
+msgid "Electronics and Technology Products | SALU DXBTZ"
+msgstr "Produits d’électronique et de technologie | SALU DXBTZ"
+
+msgid "Electronics and Technology banner"
+msgstr "Bannière électronique et technologie"
+
+msgid "Electronics and Technology product"
+msgstr "Produit électronique et technologie"
+
+msgid "Email"
+msgstr "E-mail"
+
+msgid "Email status"
+msgstr "Statut de l’e-mail"
+
+msgid "Email that receives quotation requests"
+msgstr "E-mail qui reçoit les demandes de devis"
+
+msgid "Email that receives quotation requests, reviews and ratings"
+msgstr "E-mail qui reçoit les demandes de devis, avis et notes"
+
+msgid "Enquiries"
+msgstr "Demandes"
+
+msgid "Enter the selling price as a number, for example 12500 or 12500.50. The price is required and is shown to customers. Nothing was saved."
+msgstr "Saisissez le prix de vente sous forme de nombre, par exemple 12500 ou 12500.50. Le prix est obligatoire et affiché aux clients. Rien n’a été enregistré."
+
+msgid "Equipment & technology"
+msgstr "Équipement et technologie"
+
+msgid "Every request sent from the website. Open a request to see its details and photo, change its status, or delete it."
+msgstr "Toutes les demandes envoyées depuis le site. Ouvrez une demande pour voir ses détails et sa photo, changer son statut ou la supprimer."
+
+msgid "Everything: settings, contact details, users and all content."
+msgstr "Tout : paramètres, coordonnées, utilisateurs et tout le contenu."
+
+msgid "Excellence"
+msgstr "Excellence"
+
+msgid "Explore Our Services"
+msgstr "Découvrez nos services"
+
+msgid "Eyebrow label"
+msgstr "Libellé d’introduction"
+
+msgid "Facebook link (full address)"
+msgstr "Lien Facebook (adresse complète)"
+
+msgid "Failed"
+msgstr "Échec"
+
+msgid "Figure 1 (leave empty to hide)"
+msgstr "Chiffre 1 (laisser vide pour masquer)"
+
+msgid "Figure 2 (leave empty to hide)"
+msgstr "Chiffre 2 (laisser vide pour masquer)"
+
+msgid "Figure 3 (leave empty to hide)"
+msgstr "Chiffre 3 (laisser vide pour masquer)"
+
+msgid "Figure 4 (leave empty to hide)"
+msgstr "Chiffre 4 (laisser vide pour masquer)"
+
+msgid "File is larger than the allowed size."
+msgstr "Le fichier dépasse la taille autorisée."
+
+msgid "Fill in the details customers will see. Use a blank line between paragraphs of the full description."
+msgstr "Renseignez les informations que verront les clients. Laissez une ligne vide entre les paragraphes de la description complète."
+
+msgid "Filter"
+msgstr "Filtrer"
+
+msgid "Filter by status"
+msgstr "Filtrer par statut"
+
+msgid "Flexible sourcing requirements"
+msgstr "Exigences d’approvisionnement flexibles"
+
+msgid "Focus keyword"
+msgstr "Mot-clé principal"
+
+msgid "Footer: social media links (a link left empty is hidden)"
+msgstr "Pied de page : liens vers les réseaux sociaux (un lien vide est masqué)"
+
+msgid "For business buyers"
+msgstr "Pour les acheteurs professionnels"
+
+msgid "Frequently asked questions"
+msgstr "Questions fréquentes"
+
+msgid "Full description"
+msgstr "Description complète"
+
+msgid "Full name"
+msgstr "Nom complet"
+
+msgid "Good afternoon"
+msgstr "Bon après-midi"
+
+msgid "Good evening"
+msgstr "Bonsoir"
+
+msgid "Good morning"
+msgstr "Bonjour"
+
+msgid "Google Search Console verification code (the content value of the meta tag only)"
+msgstr "Code de vérification Google Search Console (uniquement la valeur content de la balise meta)"
+
+msgid "Heading"
+msgstr "Titre"
+
+msgid "Headings, introductions, service descriptions and button wording on the home page and service pages. Changes preview live before you publish."
+msgstr "Titres, introductions, descriptions de services et libellés de boutons de la page d’accueil et des pages de services. Les modifications s’affichent en direct avant publication."
+
+msgid "Hello SALU DXBTZ, I would like to inquire about %1$s (%2$s)."
+msgstr "Bonjour SALU DXBTZ, je souhaiterais me renseigner sur %1$s (%2$s)."
+
+msgid "Hello SALU DXBTZ, I would like to know more about %1$s (%2$s)."
+msgstr "Bonjour SALU DXBTZ, je souhaiterais en savoir plus sur %1$s (%2$s)."
+
+msgid "Hello SALU DXBTZ, I would like to request a quotation."
+msgstr "Bonjour SALU DXBTZ, je souhaiterais demander un devis."
+
+msgid "Helps search engines describe the website. Each page keeps its own title and description where one is set."
+msgstr "Aide les moteurs de recherche à décrire le site. Chaque page conserve son propre titre et sa description lorsqu’ils sont renseignés."
+
+msgid "Here is how your website and quotation requests are doing today."
+msgstr "Voici l’état de votre site et de vos demandes de devis aujourd’hui."
+
+msgid "Hero banner photo"
+msgstr "Photo de la bannière principale"
+
+msgid "Hidden"
+msgstr "Masqué"
+
+msgid "Hide this page from search engines"
+msgstr "Masquer cette page des moteurs de recherche"
+
+msgid "Hide this product from search engines"
+msgstr "Masquer ce produit des moteurs de recherche"
+
+msgid "Home"
+msgstr "Accueil"
+
+msgid "Home page"
+msgstr "Page d’accueil"
+
+msgid "Home page: heading above approved reviews"
+msgstr "Page d’accueil : titre au-dessus des avis approuvés"
+
+msgid "Home: call to action"
+msgstr "Accueil : appel à l’action"
+
+msgid "Home: customer testimonials (shown only when entered)"
+msgstr "Accueil : témoignages clients (affichés uniquement s’ils sont saisis)"
+
+msgid "Home: frequently asked questions (an answer left empty is hidden)"
+msgstr "Accueil : questions fréquentes (une réponse vide est masquée)"
+
+msgid "Home: hero"
+msgstr "Accueil : bannière principale"
+
+msgid "Home: how we work"
+msgstr "Accueil : notre fonctionnement"
+
+msgid "Home: service cards"
+msgstr "Accueil : cartes de services"
+
+msgid "Home: statistics (shown only when figures are entered)"
+msgstr "Accueil : chiffres clés (affichés uniquement s’ils sont saisis)"
+
+msgid "Home: why choose SALU DXBTZ"
+msgstr "Accueil : pourquoi choisir SALU DXBTZ"
+
+msgid "How can I contact the company?"
+msgstr "Comment contacter l’entreprise ?"
+
+msgid "How can I request a quotation?"
+msgstr "Comment demander un devis ?"
+
+msgid "How did the product perform?"
+msgstr "Comment le produit s’est-il comporté ?"
+
+msgid "How long does it take to receive a quotation?"
+msgstr "Combien de temps faut-il pour recevoir un devis ?"
+
+msgid "How we work with you"
+msgstr "Comment nous travaillons avec vous"
+
+msgid "I agree that SALU DXBTZ may contact me about this request."
+msgstr "J’accepte que SALU DXBTZ me contacte au sujet de cette demande."
+
+msgid "I would like a quotation for: %1$s (%2$s)"
+msgstr "Je souhaiterais un devis pour : %1$s (%2$s)"
+
+msgid "If you bought this product from us, add the number. Our team checks it and marks your review as a verified purchase."
+msgstr "Si vous avez acheté ce produit chez nous, indiquez le numéro de commande. Notre équipe le vérifie et marque votre avis comme achat vérifié."
+
+msgid "If you write a comment, please use at least 10 characters (and no more than 1000)."
+msgstr "Si vous rédigez un commentaire, merci d’utiliser au moins 10 caractères (et au plus 1000)."
+
+msgid "Image"
+msgstr "Image"
+
+msgid "Include country code"
+msgstr "Inclure l’indicatif pays"
+
+msgid "Industrial & Automotive"
+msgstr "Industrie et automobile"
+
+msgid "Industrial & Automotive Spare Parts"
+msgstr "Pièces détachées industrielles et automobiles"
+
+msgid "Industrial & Automotive page"
+msgstr "Page Industrie et automobile"
+
+msgid "Industrial & automotive sourcing"
+msgstr "Approvisionnement industriel et automobile"
+
+msgid "Industrial Spare Parts"
+msgstr "Pièces détachées industrielles"
+
+msgid "Industrial and Automotive Spare Parts | SALU DXBTZ"
+msgstr "Pièces détachées industrielles et automobiles | SALU DXBTZ"
+
+msgid "Industrial and Automotive product"
+msgstr "Produit industriel et automobile"
+
+msgid "Industrial and automotive spare parts sourced to your specification or sample: machinery, drivetrain, brake, filter and electrical parts."
+msgstr "Pièces détachées industrielles et automobiles approvisionnées selon votre cahier des charges ou un échantillon : machines, transmission, freinage, filtres et pièces électriques."
+
+msgid "Industrial spare parts"
+msgstr "Pièces détachées industrielles"
+
+msgid "Innovation"
+msgstr "Innovation"
+
+msgid "Inquire on WhatsApp"
+msgstr "Demander sur WhatsApp"
+
+msgid "Instagram link (full address)"
+msgstr "Lien Instagram (adresse complète)"
+
+msgid "Integrity"
+msgstr "Intégrité"
+
+msgid "Introduction"
+msgstr "Introduction"
+
+msgid "It stays on the website but is left out of Google and the sitemap."
+msgstr "Elle reste sur le site mais n’est pas référencée par Google ni incluse dans le plan du site."
+
+msgid "Item 1 text"
+msgstr "Texte de l’élément 1"
+
+msgid "Item 1 title"
+msgstr "Titre de l’élément 1"
+
+msgid "Item 2 text"
+msgstr "Texte de l’élément 2"
+
+msgid "Item 2 title"
+msgstr "Titre de l’élément 2"
+
+msgid "Item 3 text"
+msgstr "Texte de l’élément 3"
+
+msgid "Item 3 title"
+msgstr "Titre de l’élément 3"
+
+msgid "Item 4 text"
+msgstr "Texte de l’élément 4"
+
+msgid "Item 4 title"
+msgstr "Titre de l’élément 4"
+
+msgid "Item 5 text"
+msgstr "Texte de l’élément 5"
+
+msgid "Item 5 title"
+msgstr "Titre de l’élément 5"
+
+msgid "Item 6 text"
+msgstr "Texte de l’élément 6"
+
+msgid "Item 6 title"
+msgstr "Titre de l’élément 6"
+
+msgid "JPG, PNG or WebP, up to %d MB. Please re-attach the image if you resubmit."
+msgstr "JPG, PNG ou WebP, jusqu’à %d Mo. Veuillez joindre à nouveau l’image si vous renvoyez le formulaire."
+
+msgid "JPG, PNG or WebP, up to 5 MB each. Up to %d photos per product."
+msgstr "JPG, PNG ou WebP, jusqu’à 5 Mo chacune. Jusqu’à %d photos par produit."
+
+msgid "Kept private. One rating per product for each email address."
+msgstr "Information confidentielle. Une seule note par produit pour chaque adresse e-mail."
+
+msgid "Kept private. We use it only to reply to you."
+msgstr "Information confidentielle. Nous l’utilisons uniquement pour vous répondre."
+
+msgid "Key features"
+msgstr "Caractéristiques principales"
+
+msgid "Label 1"
+msgstr "Étiquette 1"
+
+msgid "Label 2"
+msgstr "Étiquette 2"
+
+msgid "Label 3"
+msgstr "Étiquette 3"
+
+msgid "Label 4"
+msgstr "Étiquette 4"
+
+msgid "Language"
+msgstr "Langue"
+
+msgid "Learn More"
+msgstr "En savoir plus"
+
+msgid "Learn who SALU DXBTZ is, how we source spare parts, electronics and wholesale supplies, and how we work with business customers."
+msgstr "Découvrez qui est SALU DXBTZ, comment nous approvisionnons les pièces détachées, l’électronique et les fournitures en gros, et comment nous travaillons avec les clients professionnels."
+
+msgid "Leave a field empty and it stays hidden on the website."
+msgstr "Laissez un champ vide et il reste masqué sur le site."
+
+msgid "Leave a field empty to use the default shown in grey. These fields control how the page appears in Google and when it is shared."
+msgstr "Laissez un champ vide pour utiliser la valeur par défaut affichée en gris. Ces champs déterminent l’apparence de la page dans Google et son aperçu lors du partage."
+
+msgid "Leave a field empty to use the product name, short description and photos."
+msgstr "Laissez un champ vide pour utiliser le nom du produit, la description courte et les photos."
+
+msgid "Leave this field empty"
+msgstr "Laissez ce champ vide"
+
+msgid "Limited stock"
+msgstr "Stock limité"
+
+msgid "Linkedin link (full address)"
+msgstr "Lien LinkedIn (adresse complète)"
+
+msgid "List 1 heading"
+msgstr "Titre de la liste 1"
+
+msgid "List 1 items (one per line)"
+msgstr "Éléments de la liste 1 (un par ligne)"
+
+msgid "List 2 heading"
+msgstr "Titre de la liste 2"
+
+msgid "List 2 items (one per line)"
+msgstr "Éléments de la liste 2 (un par ligne)"
+
+msgid "Logout"
+msgstr "Déconnexion"
+
+msgid "Lower-case words with hyphens, for example dell-latitude-5420. The old address redirects to the new one."
+msgstr "Mots en minuscules séparés par des tirets, par exemple dell-latitude-5420. L’ancienne adresse redirige vers la nouvelle."
+
+msgid "Machinery, drivetrain, brake, filter and electrical parts, sourced to your specification or sample."
+msgstr "Machines, transmission, freinage, filtres et pièces électriques, approvisionnés selon votre cahier des charges ou un échantillon."
+
+msgid "Main photo"
+msgstr "Photo principale"
+
+msgid "Main photo beside the company text"
+msgstr "Photo principale à côté du texte de l’entreprise"
+
+msgid "Manage Pages"
+msgstr "Gérer les pages"
+
+msgid "Management"
+msgstr "Gestion"
+
+msgid "Management sections"
+msgstr "Sections de gestion"
+
+msgid "Mark verified purchase"
+msgstr "Marquer comme achat vérifié"
+
+msgid "Material: Ceramic\nWeight: 1.2 kg\nCompatibility: Toyota Hilux 2015-2020"
+msgstr "Matériau : céramique\nPoids : 1,2 kg\nCompatibilité : Toyota Hilux 2015-2020"
+
+msgid "Media Library"
+msgstr "Médiathèque"
+
+msgid "Menu"
+msgstr "Menu"
+
+msgid "Meta description"
+msgstr "Méta-description"
+
+msgid "Missing price: hidden from the website"
+msgstr "Prix manquant : masqué sur le site"
+
+msgid "Model number (MPN, optional)"
+msgstr "Numéro de modèle (MPN, facultatif)"
+
+msgid "More photos"
+msgstr "Plus de photos"
+
+msgid "Move down"
+msgstr "Descendre"
+
+msgid "Move up"
+msgstr "Monter"
+
+msgid "Must be lower than the price."
+msgstr "Doit être inférieur au prix."
+
+msgid "Name"
+msgstr "Nom"
+
+msgid "Name, company, email or part number"
+msgstr "Nom, entreprise, e-mail ou référence"
+
+msgid "Name, email, comment or order number"
+msgstr "Nom, e-mail, commentaire ou numéro de commande"
+
+msgid "Name, email, subject or text"
+msgstr "Nom, e-mail, objet ou texte"
+
+msgid "Need a part quoted today?"
+msgstr "Besoin d’un devis pour une pièce aujourd’hui ?"
+
+msgid "New product"
+msgstr "Nouveau produit"
+
+msgid "Next"
+msgstr "Suivant"
+
+msgid "No category"
+msgstr "Aucune catégorie"
+
+msgid "No comment was written."
+msgstr "Aucun commentaire n’a été rédigé."
+
+msgid "No default description yet."
+msgstr "Pas encore de description par défaut."
+
+msgid "No name"
+msgstr "Sans nom"
+
+msgid "No number saved. The WhatsApp buttons are hidden on the website."
+msgstr "Aucun numéro enregistré. Les boutons WhatsApp sont masqués sur le site."
+
+msgid "No photo was attached to this request."
+msgstr "Aucune photo n’était jointe à cette demande."
+
+msgid "No photo yet. This part of the website shows only text until you add one."
+msgstr "Pas encore de photo. Cette partie du site n’affiche que du texte tant que vous n’en ajoutez pas."
+
+msgid "No photos yet. Add at least one so the product shows in listings."
+msgstr "Pas encore de photos. Ajoutez-en au moins une pour que le produit apparaisse dans les listes."
+
+msgid "No products match these filters. Add a product to show it on the website."
+msgstr "Aucun produit ne correspond à ces filtres. Ajoutez un produit pour l’afficher sur le site."
+
+msgid "No products match your search. Try another word, or send us the product you need and we will source it."
+msgstr "Aucun produit ne correspond à votre recherche. Essayez un autre mot, ou envoyez-nous le produit recherché et nous le sourcerons."
+
+msgid "No products yet."
+msgstr "Aucun produit pour le moment."
+
+msgid "No quotation requests match these filters."
+msgstr "Aucune demande de devis ne correspond à ces filtres."
+
+msgid "No quotation requests yet. New requests from the website appear here."
+msgstr "Aucune demande de devis pour le moment. Les nouvelles demandes du site apparaissent ici."
+
+msgid "No ratings yet"
+msgstr "Aucune note pour le moment"
+
+msgid "No ratings yet."
+msgstr "Aucune note pour le moment."
+
+msgid "No reviews have been published yet. Be the first to share your experience."
+msgstr "Aucun avis n’a encore été publié. Soyez le premier à partager votre expérience."
+
+msgid "No reviews have been published yet. Be the first to share yours."
+msgstr "Aucun avis n’a encore été publié. Soyez le premier à partager le vôtre."
+
+msgid "No reviews match these filters."
+msgstr "Aucun avis ne correspond à ces filtres."
+
+msgid "No social sharing image. Choose one so shared links show a picture."
+msgstr "Aucune image de partage sur les réseaux. Choisissez-en une pour que les liens partagés affichent une image."
+
+msgid "Not allowed"
+msgstr "Non autorisé"
+
+msgid "Not recorded"
+msgstr "Non enregistré"
+
+msgid "Nothing found."
+msgstr "Aucun résultat."
+
+msgid "On website"
+msgstr "Sur le site"
+
+msgid "Once you approve, we confirm the order and coordinate delivery."
+msgstr "Après votre approbation, nous confirmons la commande et organisons la livraison."
+
+msgid "One feature per line."
+msgstr "Une caractéristique par ligne."
+
+msgid "One of the email addresses is not valid. Nothing was saved."
+msgstr "L’une des adresses e-mail n’est pas valide. Rien n’a été enregistré."
+
+msgid "One or two sentences: what it is and who it is for."
+msgstr "Une ou deux phrases : ce que c’est et à qui cela s’adresse."
+
+msgid "One or two sentences: what it is, who it is for, and why it matters to the buyer."
+msgstr "Une ou deux phrases : ce que c’est, à qui cela s’adresse et pourquoi c’est important pour l’acheteur."
+
+msgid "One per line, as \"Name: value\"."
+msgstr "Un par ligne, sous la forme « Nom : valeur »."
+
+msgid "One point of contact from your first request to the final quotation."
+msgstr "Un seul interlocuteur, de votre première demande jusqu’au devis final."
+
+msgid "One request, one point of contact"
+msgstr "Une demande, un seul interlocuteur"
+
+msgid "Only for duplicate pages. Must be an address on this website. Leave empty to use this page’s address."
+msgstr "Uniquement pour les pages en double. Doit être une adresse de ce site. Laisser vide pour utiliser l’adresse de cette page."
+
+msgid "Open"
+msgstr "Ouvert"
+
+msgid "Open WhatsApp"
+msgstr "Ouvrir WhatsApp"
+
+msgid "Open in WhatsApp"
+msgstr "Ouvrir dans WhatsApp"
+
+msgid "Order and delivery"
+msgstr "Commande et livraison"
+
+msgid "Order number given: %s"
+msgstr "Numéro de commande indiqué : %s"
+
+msgid "Order or invoice number (optional)"
+msgstr "Numéro de commande ou de facture (facultatif)"
+
+msgid "Other / not sure"
+msgstr "Autre / je ne sais pas"
+
+msgid "Our contact information"
+msgstr "Nos coordonnées"
+
+msgid "Our services"
+msgstr "Nos services"
+
+msgid "Overview"
+msgstr "Vue d’ensemble"
+
+msgid "Page"
+msgstr "Page"
+
+msgid "Page Images"
+msgstr "Images de la page"
+
+msgid "Page SEO"
+msgstr "SEO de la page"
+
+msgid "Page introduction"
+msgstr "Introduction de la page"
+
+msgid "Page label (small text above the heading)"
+msgstr "Libellé de la page (petit texte au-dessus du titre)"
+
+msgid "Page not found"
+msgstr "Page introuvable"
+
+msgid "Pages of products"
+msgstr "Pages de produits"
+
+msgid "Pages of requests"
+msgstr "Pages de demandes"
+
+msgid "Pages of reviews"
+msgstr "Pages d’avis"
+
+msgid "Pages, photos and quotation requests. Cannot change settings or users."
+msgstr "Pages, photos et demandes de devis. Ne peut pas modifier les paramètres ni les utilisateurs."
+
+msgid "Part numbers, brand, specifications, or a description of what you need"
+msgstr "Références, marque, caractéristiques, ou description de ce dont vous avez besoin"
+
+msgid "Partner and brand logos (the section is hidden while empty)"
+msgstr "Logos des partenaires et des marques (la section est masquée tant qu’elle est vide)"
+
+msgid "Partners and brands"
+msgstr "Partenaires et marques"
+
+msgid "Partnership"
+msgstr "Partenariat"
+
+msgid "Pending"
+msgstr "En attente"
+
+msgid "Pending requests"
+msgstr "Demandes en attente"
+
+msgid "Phone"
+msgstr "Téléphone"
+
+msgid "Photo"
+msgstr "Photo"
+
+msgid "Photo ALT text"
+msgstr "Texte alternatif de la photo"
+
+msgid "Photo cards"
+msgstr "Cartes photo"
+
+msgid "Photos"
+msgstr "Photos"
+
+msgid "Please choose a category. Nothing was saved."
+msgstr "Veuillez choisir une catégorie. Rien n’a été enregistré."
+
+msgid "Please choose a rating from 1 to 5 stars."
+msgstr "Veuillez choisir une note de 1 à 5 étoiles."
+
+msgid "Please choose a valid availability. Nothing was saved."
+msgstr "Veuillez choisir une disponibilité valide. Rien n’a été enregistré."
+
+msgid "Please complete all required fields."
+msgstr "Veuillez remplir tous les champs obligatoires."
+
+msgid "Please confirm that we may contact you about this request."
+msgstr "Veuillez confirmer que nous pouvons vous contacter au sujet de cette demande."
+
+msgid "Please enter a product name of at least 2 characters. Nothing was saved."
+msgstr "Veuillez saisir un nom de produit d’au moins 2 caractères. Rien n’a été enregistré."
+
+msgid "Please enter a subject (at least 3 characters)."
+msgstr "Veuillez saisir un objet (au moins 3 caractères)."
+
+msgid "Please enter a valid email address."
+msgstr "Veuillez saisir une adresse e-mail valide."
+
+msgid "Please enter your name (at least 2 characters)."
+msgstr "Veuillez saisir votre nom (au moins 2 caractères)."
+
+msgid "Please use no more than %d characters."
+msgstr "Veuillez utiliser au plus %d caractères."
+
+msgid "Please write your review in at least 10 characters (and no more than 2000)."
+msgstr "Veuillez rédiger votre avis en au moins 10 caractères (et au plus 2000)."
+
+msgid "Please write your review in at least 10 characters."
+msgstr "Veuillez rédiger votre avis en au moins 10 caractères."
+
+msgid "Previous"
+msgstr "Précédent"
+
+msgid "Price"
+msgstr "Prix"
+
+msgid "Price %s."
+msgstr "Prix %s."
+
+msgid "Price (%s)"
+msgstr "Prix (%s)"
+
+msgid "Price and availability"
+msgstr "Prix et disponibilité"
+
+msgid "Pricing and availability are sent to you by email or WhatsApp."
+msgstr "Les prix et la disponibilité vous sont transmis par e-mail ou WhatsApp."
+
+msgid "Primary"
+msgstr "Principal"
+
+msgid "Primary menu"
+msgstr "Menu principal"
+
+msgid "Privacy Policy"
+msgstr "Politique de confidentialité"
+
+msgid "Process"
+msgstr "Processus"
+
+msgid "Processing"
+msgstr "En cours de traitement"
+
+msgid "Procurement projects"
+msgstr "Projets d’approvisionnement"
+
+msgid "Procurement services"
+msgstr "Services d’approvisionnement"
+
+msgid "Product"
+msgstr "Produit"
+
+msgid "Product & photo entries"
+msgstr "Saisies de produits et de photos"
+
+msgid "Product Reviews"
+msgstr "Avis sur les produits"
+
+msgid "Product Sourcing"
+msgstr "Approvisionnement produits"
+
+msgid "Product categories"
+msgstr "Catégories de produits"
+
+msgid "Product category"
+msgstr "Catégorie de produit"
+
+msgid "Product details"
+msgstr "Détails du produit"
+
+msgid "Product details or part numbers"
+msgstr "Détails du produit ou références"
+
+msgid "Product image"
+msgstr "Image du produit"
+
+msgid "Product image (optional)"
+msgstr "Image du produit (facultatif)"
+
+msgid "Product name"
+msgstr "Nom du produit"
+
+msgid "Product name or description"
+msgstr "Nom ou description du produit"
+
+msgid "Product photo sent by the customer"
+msgstr "Photo du produit envoyée par le client"
+
+msgid "Products"
+msgstr "Produits"
+
+msgid "Products supplied"
+msgstr "Produits fournis"
+
+msgid "Professional business support"
+msgstr "Accompagnement professionnel"
+
+msgid "Public business address"
+msgstr "Adresse professionnelle publique"
+
+msgid "Public email address"
+msgstr "Adresse e-mail publique"
+
+msgid "Public phone number"
+msgstr "Numéro de téléphone public"
+
+msgid "Quantity"
+msgstr "Quantité"
+
+msgid "Quantity / volume"
+msgstr "Quantité / volume"
+
+msgid "Question 1"
+msgstr "Question 1"
+
+msgid "Question 2"
+msgstr "Question 2"
+
+msgid "Question 3"
+msgstr "Question 3"
+
+msgid "Question 4"
+msgstr "Question 4"
+
+msgid "Question 5"
+msgstr "Question 5"
+
+msgid "Question 6"
+msgstr "Question 6"
+
+msgid "Quick actions"
+msgstr "Actions rapides"
+
+msgid "Quick links"
+msgstr "Liens rapides"
+
+msgid "Quotation Request"
+msgstr "Demande de devis"
+
+msgid "Quotation Requests"
+msgstr "Demandes de devis"
+
+msgid "Quotation request"
+msgstr "Demande de devis"
+
+msgid "Quotation requests"
+msgstr "Demandes de devis"
+
+msgid "Quotation requests received per day over the last 14 days"
+msgstr "Demandes de devis reçues par jour au cours des 14 derniers jours"
+
+msgid "Quotation sent in writing by email or WhatsApp"
+msgstr "Devis envoyé par écrit par e-mail ou WhatsApp"
+
+msgid "Quote Requests"
+msgstr "Demandes de devis"
+
+msgid "Rate this product"
+msgstr "Noter ce produit"
+
+msgid "Ratings"
+msgstr "Notes"
+
+msgid "Ratings by number of stars"
+msgstr "Notes par nombre d’étoiles"
+
+msgid "Read more reviews"
+msgstr "Lire plus d’avis"
+
+msgid "Read what business customers say about SALU DXBTZ, and share your own review of our products and service."
+msgstr "Découvrez ce que disent les clients professionnels de SALU DXBTZ, et partagez votre avis sur nos produits et services."
+
+msgid "Ready to order or need a quotation?"
+msgstr "Prêt à commander ou besoin d’un devis ?"
+
+msgid "Received"
+msgstr "Reçu"
+
+msgid "Recent enquiries"
+msgstr "Demandes récentes"
+
+msgid "Recently updated pages"
+msgstr "Pages récemment mises à jour"
+
+msgid "Reject"
+msgstr "Rejeter"
+
+msgid "Rejected"
+msgstr "Rejeté"
+
+msgid "Remove"
+msgstr "Retirer"
+
+msgid "Remove from section"
+msgstr "Retirer de la section"
+
+msgid "Remove verified mark"
+msgstr "Retirer le marquage d’achat vérifié"
+
+msgid "Removes the product and its details from the website. Its photos stay in the Media Library."
+msgstr "Supprime le produit et ses détails du site. Ses photos restent dans la médiathèque."
+
+msgid "Removes this request from the list. The photo stays in the Media Library."
+msgstr "Retire cette demande de la liste. La photo reste dans la médiathèque."
+
+msgid "Replace photo"
+msgstr "Remplacer la photo"
+
+msgid "Replace this photo"
+msgstr "Remplacer cette photo"
+
+msgid "Reply by email"
+msgstr "Répondre par e-mail"
+
+msgid "Request"
+msgstr "Demande"
+
+msgid "Request a Quotation"
+msgstr "Demander un devis"
+
+msgid "Request a Quote"
+msgstr "Demander un devis"
+
+msgid "Request a quotation"
+msgstr "Demander un devis"
+
+msgid "Request a quotation or order online from SALU DXBTZ."
+msgstr "Demandez un devis ou passez commande en ligne auprès de SALU DXBTZ."
+
+msgid "Request details"
+msgstr "Détails de la demande"
+
+msgid "Request from %1$s (%2$s)"
+msgstr "Demande de %1$s (%2$s)"
+
+msgid "Requester"
+msgstr "Demandeur"
+
+msgid "Requests, last 14 days"
+msgstr "Demandes, 14 derniers jours"
+
+msgid "Required. Shown to customers on the website and in the listing."
+msgstr "Obligatoire. Affiché aux clients sur le site et dans les listes."
+
+msgid "Review pending requests"
+msgstr "Examiner les demandes en attente"
+
+msgid "Reviews from customers about our products, service and delivery."
+msgstr "Avis de clients sur nos produits, notre service et nos livraisons."
+
+msgid "Reviews sent by customers. Only approved reviews appear on the website. Email addresses are never shown publicly."
+msgstr "Avis envoyés par les clients. Seuls les avis approuvés apparaissent sur le site. Les adresses e-mail ne sont jamais affichées publiquement."
+
+msgid "Role"
+msgstr "Rôle"
+
+msgid "SALU Console"
+msgstr "Console SALU"
+
+msgid "SALU Contact & WhatsApp"
+msgstr "Contact et WhatsApp SALU"
+
+msgid "SALU DXBTZ is a sourcing and procurement partner for industrial, automotive, electronics and wholesale buyers."
+msgstr "SALU DXBTZ est un partenaire d’approvisionnement pour les acheteurs industriels, automobiles, électroniques et grossistes."
+
+msgid "SALU DXBTZ management"
+msgstr "Direction de SALU DXBTZ"
+
+msgid "SALU DXBTZ sources industrial and automotive spare parts, electronics and technology products, and wholesale supplies for business buyers. Request a quotation online."
+msgstr "SALU DXBTZ approvisionne les acheteurs professionnels en pièces détachées industrielles et automobiles, en produits électroniques et technologiques, et en fournitures en gros. Demandez un devis en ligne."
+
+msgid "SALU DXBTZ | Industrial, Automotive and Electronics Parts Sourcing"
+msgstr "SALU DXBTZ | Approvisionnement en pièces industrielles, automobiles et électroniques"
+
+msgid "SALU Website Content"
+msgstr "Contenu du site SALU"
+
+msgid "SALU management menu"
+msgstr "Menu de gestion SALU"
+
+msgid "SEO"
+msgstr "SEO"
+
+msgid "SEO Settings"
+msgstr "Paramètres SEO"
+
+msgid "SEO title"
+msgstr "Titre SEO"
+
+msgid "SEO: %s"
+msgstr "SEO : %s"
+
+msgid "SKU (optional)"
+msgstr "SKU (facultatif)"
+
+msgid "Save"
+msgstr "Enregistrer"
+
+msgid "Save SEO"
+msgstr "Enregistrer le SEO"
+
+msgid "Save changes"
+msgstr "Enregistrer les modifications"
+
+msgid "Save product"
+msgstr "Enregistrer le produit"
+
+msgid "Save status"
+msgstr "Enregistrer le statut"
+
+msgid "Saved. The website has been updated."
+msgstr "Enregistré. Le site a été mis à jour."
+
+msgid "Search and sharing"
+msgstr "Recherche et partage"
+
+msgid "Search by name or description"
+msgstr "Rechercher par nom ou description"
+
+msgid "Search engine status"
+msgstr "Statut pour les moteurs de recherche"
+
+msgid "Search engines are allowed to list the site."
+msgstr "Les moteurs de recherche sont autorisés à référencer le site."
+
+msgid "Search engines are blocked from listing the site."
+msgstr "Les moteurs de recherche sont bloqués pour le référencement du site."
+
+msgid "Search products"
+msgstr "Rechercher des produits"
+
+msgid "Search requests"
+msgstr "Rechercher des demandes"
+
+msgid "Search reviews"
+msgstr "Rechercher des avis"
+
+msgid "Send a part number, a photo or a full list. We work with the detail you have."
+msgstr "Envoyez une référence, une photo ou une liste complète. Nous travaillons avec les détails que vous avez."
+
+msgid "Send my review"
+msgstr "Envoyer mon avis"
+
+msgid "Send part numbers, specifications or a photo"
+msgstr "Envoyez des références, des caractéristiques ou une photo"
+
+msgid "Send request"
+msgstr "Envoyer la demande"
+
+msgid "Send us the quantity and your delivery location. We will reply with a written quotation."
+msgstr "Indiquez-nous la quantité et votre lieu de livraison. Nous vous répondrons par un devis écrit."
+
+msgid "Send us your part list or a product photo. We source, quote and coordinate supply for business buyers, in one place."
+msgstr "Envoyez-nous votre liste de pièces ou une photo de produit. Nous sourçons, chiffrons et coordonnons l’approvisionnement pour les acheteurs professionnels, en un seul endroit."
+
+msgid "Send us your requirement"
+msgstr "Envoyez-nous votre besoin"
+
+msgid "Send your request"
+msgstr "Envoyez votre demande"
+
+msgid "Sent"
+msgstr "Envoyé"
+
+msgid "Settings"
+msgstr "Paramètres"
+
+msgid "Share description (optional)"
+msgstr "Description de partage (facultatif)"
+
+msgid "Share title (optional)"
+msgstr "Titre de partage (facultatif)"
+
+msgid "Share your experience after using the product. No account is needed. Your name and comment appear once our team has approved them. Your email address is never shown."
+msgstr "Partagez votre expérience après avoir utilisé le produit. Aucun compte n’est nécessaire. Votre nom et votre commentaire apparaissent une fois validés par notre équipe. Votre adresse e-mail n’est jamais affichée."
+
+msgid "Share your experience, suggestion or feedback."
+msgstr "Partagez votre expérience, suggestion ou retour."
+
+msgid "Share your part list, quantities and a product photo. We will come back with a quotation."
+msgstr "Partagez votre liste de pièces, les quantités et une photo du produit. Nous reviendrons vers vous avec un devis."
+
+msgid "Share your review"
+msgstr "Partagez votre avis"
+
+msgid "Shared: service page call to action"
+msgstr "Partagé : appel à l’action de la page de service"
+
+msgid "Short description (shown in listings)"
+msgstr "Description courte (affichée dans les listes)"
+
+msgid "Short tagline"
+msgstr "Slogan court"
+
+msgid "Show this product on the website"
+msgstr "Afficher ce produit sur le site"
+
+msgid "Shown"
+msgstr "Affiché"
+
+msgid "Shown in the footer and on the Contact page. Leave a field empty to hide it on the website."
+msgstr "Affiché dans le pied de page et sur la page Contact. Laissez un champ vide pour le masquer sur le site."
+
+msgid "Shown on the product details page. Leave a blank line between paragraphs."
+msgstr "Affiché sur la page de détails du produit. Laissez une ligne vide entre les paragraphes."
+
+msgid "Site name and tagline"
+msgstr "Nom et slogan du site"
+
+msgid "Sitemap is generated automatically by WordPress."
+msgstr "Le plan du site est généré automatiquement par WordPress."
+
+msgid "Skip to content"
+msgstr "Aller au contenu"
+
+msgid "Smaller numbers appear first. Products with the same number are listed by name."
+msgstr "Les plus petits numéros apparaissent en premier. Les produits de même numéro sont classés par nom."
+
+msgid "Social media"
+msgstr "Réseaux sociaux"
+
+msgid "Social sharing"
+msgstr "Partage sur les réseaux"
+
+msgid "Some photos could not be uploaded. Please try again. The product was saved."
+msgstr "Certaines photos n’ont pas pu être envoyées. Veuillez réessayer. Le produit a été enregistré."
+
+msgid "Something went wrong. Please try again, or contact us on WhatsApp."
+msgstr "Une erreur s’est produite. Veuillez réessayer, ou contactez-nous sur WhatsApp."
+
+msgid "Sourcing for industrial, automotive and electronics parts"
+msgstr "Approvisionnement en pièces industrielles, automobiles et électroniques"
+
+msgid "Sourcing you can rely on"
+msgstr "Un approvisionnement fiable"
+
+msgid "Sourcing · Procurement · Supply"
+msgstr "Approvisionnement · Achats · Fourniture"
+
+msgid "Spare parts for machinery, production lines and vehicles, sourced against your part numbers."
+msgstr "Pièces détachées pour machines, lignes de production et véhicules, approvisionnées selon vos références."
+
+msgid "Spare parts for machinery, production lines and vehicles, sourced to your specification."
+msgstr "Pièces détachées pour machines, lignes de production et véhicules, approvisionnées selon votre cahier des charges."
+
+msgid "Specifications"
+msgstr "Caractéristiques techniques"
+
+msgid "Specifications are provided on request."
+msgstr "Les caractéristiques techniques sont fournies sur demande."
+
+msgid "Star ratings and comments from customers. Only approved reviews appear on product pages. Mark a review as a verified purchase only after you have checked the order number."
+msgstr "Notes et commentaires des clients. Seuls les avis approuvés apparaissent sur les pages produits. Ne marquez un avis comme achat vérifié qu’après avoir contrôlé le numéro de commande."
+
+msgid "Status"
+msgstr "Statut"
+
+msgid "Status updated."
+msgstr "Statut mis à jour."
+
+msgid "Step 1 text"
+msgstr "Texte de l’étape 1"
+
+msgid "Step 1 title"
+msgstr "Titre de l’étape 1"
+
+msgid "Step 2 text"
+msgstr "Texte de l’étape 2"
+
+msgid "Step 2 title"
+msgstr "Titre de l’étape 2"
+
+msgid "Step 3 text"
+msgstr "Texte de l’étape 3"
+
+msgid "Step 3 title"
+msgstr "Titre de l’étape 3"
+
+msgid "Step 4 text"
+msgstr "Texte de l’étape 4"
+
+msgid "Step 4 title"
+msgstr "Titre de l’étape 4"
+
+msgid "Subject"
+msgstr "Objet"
+
+msgid "Submit my rating"
+msgstr "Envoyer ma note"
+
+msgid "Team"
+msgstr "Équipe"
+
+msgid "Tell us about your experience, suggestions or feedback. No account is needed. Your name and subject appear with your review once it is approved. Your email address is never shown."
+msgstr "Parlez-nous de votre expérience, de vos suggestions ou de vos remarques. Aucun compte n’est nécessaire. Votre nom et l’objet apparaissent avec votre avis une fois validé. Votre adresse e-mail n’est jamais affichée."
+
+msgid "Tell us what you need and we will get back to you."
+msgstr "Dites-nous ce dont vous avez besoin, nous reviendrons vers vous."
+
+msgid "Tell us what you need. Include part numbers or a photo where you can, and we will reply with a quotation."
+msgstr "Dites-nous ce dont vous avez besoin. Indiquez les références ou une photo si possible, et nous vous répondrons par un devis."
+
+msgid "Tell us what you need. It takes a few minutes."
+msgstr "Dites-nous ce dont vous avez besoin. Cela ne prend que quelques minutes."
+
+msgid "Tell us what you think of our products, service and delivery. Your review helps other buyers, and it helps us improve."
+msgstr "Dites-nous ce que vous pensez de nos produits, de notre service et de nos livraisons. Votre avis aide les autres acheteurs et nous aide à progresser."
+
+msgid "Terms and Conditions"
+msgstr "Conditions générales"
+
+msgid "Testimonial 1 company (optional)"
+msgstr "Entreprise du témoignage 1 (facultatif)"
+
+msgid "Testimonial 1 name (only with permission)"
+msgstr "Nom du témoignage 1 (avec autorisation uniquement)"
+
+msgid "Testimonial 1 quote (leave empty to hide)"
+msgstr "Citation du témoignage 1 (laisser vide pour masquer)"
+
+msgid "Testimonial 2 company (optional)"
+msgstr "Entreprise du témoignage 2 (facultatif)"
+
+msgid "Testimonial 2 name (only with permission)"
+msgstr "Nom du témoignage 2 (avec autorisation uniquement)"
+
+msgid "Testimonial 2 quote (leave empty to hide)"
+msgstr "Citation du témoignage 2 (laisser vide pour masquer)"
+
+msgid "Testimonial 3 company (optional)"
+msgstr "Entreprise du témoignage 3 (facultatif)"
+
+msgid "Testimonial 3 name (only with permission)"
+msgstr "Nom du témoignage 3 (avec autorisation uniquement)"
+
+msgid "Testimonial 3 quote (leave empty to hide)"
+msgstr "Citation du témoignage 3 (laisser vide pour masquer)"
+
+msgid "Text"
+msgstr "Texte"
+
+msgid "Thank you for your rating. It will appear on this page once our team has approved it."
+msgstr "Merci pour votre note. Elle apparaîtra sur cette page une fois validée par notre équipe."
+
+msgid "Thank you. Your request has been received. Our team will contact you by email."
+msgstr "Merci. Votre demande a bien été reçue. Notre équipe vous contactera par e-mail."
+
+msgid "Thank you. Your review has been received. It will appear on this page once our team has approved it."
+msgstr "Merci. Votre avis a bien été reçu. Il apparaîtra sur cette page une fois validé par notre équipe."
+
+msgid "That photo is already in this section."
+msgstr "Cette photo est déjà dans cette section."
+
+msgid "That product no longer exists."
+msgstr "Ce produit n’existe plus."
+
+msgid "That quotation request no longer exists."
+msgstr "Cette demande de devis n’existe plus."
+
+msgid "That review no longer exists."
+msgstr "Cet avis n’existe plus."
+
+msgid "That status is not allowed. Nothing was changed."
+msgstr "Ce statut n’est pas autorisé. Rien n’a été modifié."
+
+msgid "That status is not allowed. Nothing was saved."
+msgstr "Ce statut n’est pas autorisé. Rien n’a été enregistré."
+
+msgid "The SEO title is longer than %d characters and may be cut off in search results."
+msgstr "Le titre SEO dépasse %d caractères et risque d’être tronqué dans les résultats de recherche."
+
+msgid "The WhatsApp button on every page and on the Contact page opens a chat with this number."
+msgstr "Le bouton WhatsApp présent sur chaque page et sur la page Contact ouvre une conversation avec ce numéro."
+
+msgid "The barcode (GTIN) must contain only digits: 8, 12, 13 or 14 of them. Leave it empty if you do not have one. Nothing was saved."
+msgstr "Le code-barres (GTIN) ne doit contenir que des chiffres : 8, 12, 13 ou 14. Laissez-le vide si vous n’en avez pas. Rien n’a été enregistré."
+
+msgid "The currency code must be 3 letters, for example USD or TZS. Nothing was saved."
+msgstr "Le code devise doit comporter 3 lettres, par exemple USD ou TZS. Rien n’a été enregistré."
+
+msgid "The focus keyword does not appear in the SEO title or meta description. Use it naturally in one of them."
+msgstr "Le mot-clé principal n’apparaît ni dans le titre SEO ni dans la méta-description. Utilisez-le naturellement dans l’un des deux."
+
+msgid "The image could not be uploaded. Please try again."
+msgstr "L’image n’a pas pu être envoyée. Veuillez réessayer."
+
+msgid "The main phrase this page should rank for. Used only for the recommendations below."
+msgstr "L’expression principale pour laquelle cette page doit ressortir. Utilisée uniquement pour les recommandations ci-dessous."
+
+msgid "The meta description is longer than %d characters and may be cut off."
+msgstr "La méta-description dépasse %d caractères et risque d’être tronquée."
+
+msgid "The meta description is short. Aim for about 120 to 160 characters."
+msgstr "La méta-description est courte. Visez environ 120 à 160 caractères."
+
+msgid "The name and short description of the website, and the wording of its pages."
+msgstr "Le nom et la description courte du site, ainsi que les textes de ses pages."
+
+msgid "The order number is too long. Please use up to 60 characters."
+msgstr "Le numéro de commande est trop long. Veuillez utiliser 60 caractères maximum."
+
+msgid "The page you are looking for does not exist or has moved."
+msgstr "La page que vous recherchez n’existe pas ou a été déplacée."
+
+msgid "The product could not be saved. Please try again."
+msgstr "Le produit n’a pas pu être enregistré. Veuillez réessayer."
+
+msgid "The product has been saved."
+msgstr "Le produit a été enregistré."
+
+msgid "The product image must be a JPG, PNG or WebP file no larger than 5 MB."
+msgstr "L’image du produit doit être un fichier JPG, PNG ou WebP d’au plus 5 Mo."
+
+msgid "The product was deleted. Its photos remain in the Media Library."
+msgstr "Le produit a été supprimé. Ses photos restent dans la médiathèque."
+
+msgid "The products shown in each service category, with their photos, prices, availability and details. Hidden products stay saved but are not shown on the website."
+msgstr "Les produits affichés dans chaque catégorie de service, avec leurs photos, prix, disponibilité et détails. Les produits masqués restent enregistrés mais ne sont pas affichés sur le site."
+
+msgid "The quotation request was deleted."
+msgstr "La demande de devis a été supprimée."
+
+msgid "The review is marked as a verified purchase."
+msgstr "L’avis est marqué comme achat vérifié."
+
+msgid "The review was deleted."
+msgstr "L’avis a été supprimé."
+
+msgid "The review was updated. Approved reviews appear on the product page."
+msgstr "L’avis a été mis à jour. Les avis approuvés apparaissent sur la page du produit."
+
+msgid "The review was updated. Approved reviews appear on the website."
+msgstr "L’avis a été mis à jour. Les avis approuvés apparaissent sur le site."
+
+msgid "The sale price must be a number, lower than the regular price, and needs a regular price. Nothing was saved."
+msgstr "Le prix promotionnel doit être un nombre, inférieur au prix normal, et nécessite un prix normal. Rien n’a été enregistré."
+
+msgid "The verified purchase mark was removed."
+msgstr "Le marquage d’achat vérifié a été retiré."
+
+msgid "This field is required."
+msgstr "Ce champ est obligatoire."
+
+msgid "This is what visitors open when they tap WhatsApp:"
+msgstr "Voici ce que les visiteurs ouvrent lorsqu’ils touchent WhatsApp :"
+
+msgid "This product cannot be rated right now."
+msgstr "Ce produit ne peut pas être noté pour le moment."
+
+msgid "This section holds up to %d photo."
+msgstr "Cette section accepte jusqu’à %d photo."
+
+msgid "This section holds up to %d photos."
+msgstr "Cette section accepte jusqu’à %d photos."
+
+msgid "Three areas, one point of contact"
+msgstr "Trois domaines, un seul interlocuteur"
+
+msgid "Three letters, for example TZS or USD."
+msgstr "Trois lettres, par exemple TZS ou USD."
+
+msgid "Title"
+msgstr "Titre"
+
+msgid "To requester"
+msgstr "Au demandeur"
+
+msgid "To team"
+msgstr "À l’équipe"
+
+msgid "To the customer"
+msgstr "Au client"
+
+msgid "To the team"
+msgstr "À l’équipe"
+
+msgid "Toggle menu"
+msgstr "Ouvrir ou fermer le menu"
+
+msgid "Too many messages were sent from your connection. Please wait a few minutes and try again."
+msgstr "Trop de messages ont été envoyés depuis votre connexion. Veuillez patienter quelques minutes et réessayer."
+
+msgid "Too many requests. Please wait a few minutes and try again."
+msgstr "Trop de demandes. Veuillez patienter quelques minutes et réessayer."
+
+msgid "Turn off only while the site is being built. Keep it on for the live website."
+msgstr "À désactiver uniquement pendant la construction du site. Laissez-le activé pour le site en ligne."
+
+msgid "Unknown section."
+msgstr "Section inconnue."
+
+msgid "Untick to hide it while you prepare it."
+msgstr "Décochez pour le masquer pendant sa préparation."
+
+msgid "Update contact details"
+msgstr "Mettre à jour les coordonnées"
+
+msgid "Use the Request a Quotation form on this website, or message us on WhatsApp. Include the product name or part number, the quantity and a photo if you have one."
+msgstr "Utilisez le formulaire Demander un devis de ce site, ou écrivez-nous sur WhatsApp. Indiquez le nom du produit ou la référence, la quantité et une photo si vous en avez une."
+
+msgid "Use these photos"
+msgstr "Utiliser ces photos"
+
+msgid "Use this image"
+msgstr "Utiliser cette image"
+
+msgid "Use this photo"
+msgstr "Utiliser cette photo"
+
+msgid "Users & Permissions"
+msgstr "Utilisateurs et droits"
+
+msgid "Value 1 text"
+msgstr "Texte de la valeur 1"
+
+msgid "Value 1 title"
+msgstr "Titre de la valeur 1"
+
+msgid "Value 2 text"
+msgstr "Texte de la valeur 2"
+
+msgid "Value 2 title"
+msgstr "Titre de la valeur 2"
+
+msgid "Value 3 text"
+msgstr "Texte de la valeur 3"
+
+msgid "Value 3 title"
+msgstr "Titre de la valeur 3"
+
+msgid "Value 4 text"
+msgstr "Texte de la valeur 4"
+
+msgid "Value 4 title"
+msgstr "Titre de la valeur 4"
+
+msgid "Verified"
+msgstr "Vérifié"
+
+msgid "Verified purchase"
+msgstr "Achat vérifié"
+
+msgid "View"
+msgstr "Voir"
+
+msgid "View Details"
+msgstr "Voir les détails"
+
+msgid "View Quotation Request"
+msgstr "Voir la demande de devis"
+
+msgid "View Website"
+msgstr "Voir le site"
+
+msgid "View all"
+msgstr "Tout voir"
+
+msgid "View sitemap"
+msgstr "Voir le plan du site"
+
+msgid "We check every quotation and deliver to the agreed standard."
+msgstr "Nous vérifions chaque devis et livrons selon le niveau convenu."
+
+msgid "We do what is right, every time."
+msgstr "Nous faisons ce qui est juste, à chaque fois."
+
+msgid "We grow together with our customers and suppliers."
+msgstr "Nous grandissons ensemble avec nos clients et nos fournisseurs."
+
+msgid "We identify suitable products and suppliers for your requirement."
+msgstr "Nous identifions les produits et les fournisseurs adaptés à votre besoin."
+
+msgid "We look for better sources and faster ways to deliver."
+msgstr "Nous cherchons de meilleures sources et des moyens de livraison plus rapides."
+
+msgid "We source"
+msgstr "Nous approvisionnons"
+
+msgid "Web address (URL slug)"
+msgstr "Adresse web (slug d’URL)"
+
+msgid "Website"
+msgstr "Site web"
+
+msgid "Website Settings"
+msgstr "Paramètres du site"
+
+msgid "Website name"
+msgstr "Nom du site"
+
+msgid "Website pages"
+msgstr "Pages du site"
+
+msgid "Website text"
+msgstr "Texte du site"
+
+msgid "What buyers think of this product"
+msgstr "Ce que pensent les acheteurs de ce produit"
+
+msgid "What customers say"
+msgstr "Ce que disent les clients"
+
+msgid "What our customers say"
+msgstr "Ce que disent nos clients"
+
+msgid "What we source"
+msgstr "Ce que nous approvisionnons"
+
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+msgid "WhatsApp Inquiry"
+msgstr "Demande via WhatsApp"
+
+msgid "WhatsApp Settings"
+msgstr "Paramètres WhatsApp"
+
+msgid "WhatsApp number"
+msgstr "Numéro WhatsApp"
+
+msgid "WhatsApp number (country code, digits only, e.g. 2348012345678)"
+msgstr "Numéro WhatsApp (indicatif pays, chiffres uniquement, ex. 33612345678)"
+
+msgid "Whether you buy a single bearing or a full year of supplies, you deal with one team."
+msgstr "Que vous achetiez un seul roulement ou un an d’approvisionnement, vous n’avez affaire qu’à une seule équipe."
+
+msgid "Who can sign in to manage the website, and what each person is allowed to do."
+msgstr "Qui peut se connecter pour gérer le site, et ce que chaque personne est autorisée à faire."
+
+msgid "Wholesale"
+msgstr "Gros"
+
+msgid "Wholesale & Business"
+msgstr "Gros et entreprises"
+
+msgid "Wholesale & Business Procurement"
+msgstr "Approvisionnement en gros et pour entreprises"
+
+msgid "Wholesale & Business page"
+msgstr "Page Gros et entreprises"
+
+msgid "Wholesale & Procurement"
+msgstr "Gros et approvisionnement"
+
+msgid "Wholesale & Procurement product 1"
+msgstr "Produit gros et approvisionnement 1"
+
+msgid "Wholesale & Procurement product 2"
+msgstr "Produit gros et approvisionnement 2"
+
+msgid "Wholesale & Procurement product 3"
+msgstr "Produit gros et approvisionnement 3"
+
+msgid "Wholesale & business procurement"
+msgstr "Approvisionnement en gros et pour entreprises"
+
+msgid "Wholesale / bulk supply"
+msgstr "Gros / approvisionnement en volume"
+
+msgid "Wholesale Procurement"
+msgstr "Approvisionnement en gros"
+
+msgid "Wholesale and Business Procurement | SALU DXBTZ"
+msgstr "Approvisionnement en gros et pour entreprises | SALU DXBTZ"
+
+msgid "Wholesale and Procurement banner"
+msgstr "Bannière gros et approvisionnement"
+
+msgid "Why SALU DXBTZ"
+msgstr "Pourquoi SALU DXBTZ"
+
+msgid "Why request through SALU DXBTZ"
+msgstr "Pourquoi passer par SALU DXBTZ"
+
+msgid "Work with us"
+msgstr "Travaillez avec nous"
+
+msgid "X link (full address)"
+msgstr "Lien X (adresse complète)"
+
+msgid "Years of experience"
+msgstr "Années d’expérience"
+
+msgid "Yes. Bulk and recurring supply is part of our wholesale and business procurement service. Quantities and terms are agreed for each request."
+msgstr "Oui. L’approvisionnement en gros et récurrent fait partie de notre service d’approvisionnement en gros et pour entreprises. Les quantités et les conditions sont convenues pour chaque demande."
+
+msgid "Yes. The website shows our main categories, and we source products beyond that list. Describe what you need in the request form."
+msgstr "Oui. Le site présente nos principales catégories, et nous approvisionnons des produits au-delà de cette liste. Décrivez votre besoin dans le formulaire de demande."
+
+msgid "Yes. You can attach a JPG, PNG or WebP image of up to 5 MB with your request."
+msgstr "Oui. Vous pouvez joindre une image JPG, PNG ou WebP d’au plus 5 Mo à votre demande."
+
+msgid "You do not have permission to manage these photos."
+msgstr "Vous n’avez pas l’autorisation de gérer ces photos."
+
+msgid "You do not have permission to open this page."
+msgstr "Vous n’avez pas l’autorisation d’ouvrir cette page."
+
+msgid "You have already rated this product with this email address. Thank you for your feedback."
+msgstr "Vous avez déjà noté ce produit avec cette adresse e-mail. Merci pour votre retour."
+
+msgid "You receive a quotation"
+msgstr "Vous recevez un devis"
+
+msgid "Your comment (optional)"
+msgstr "Votre commentaire (facultatif)"
+
+msgid "Your details are used only to answer your request"
+msgstr "Vos coordonnées servent uniquement à répondre à votre demande"
+
+msgid "Your name"
+msgstr "Votre nom"
+
+msgid "Your rating"
+msgstr "Votre note"
+
+msgid "Your review"
+msgstr "Votre avis"
+
+msgid "Your session expired. Please send your rating again."
+msgstr "Votre session a expiré. Veuillez renvoyer votre note."
+
+msgid "Your session expired. Please send your review again."
+msgstr "Votre session a expiré. Veuillez renvoyer votre avis."
+
+msgid "Your session expired. Please submit the form again."
+msgstr "Votre session a expiré. Veuillez renvoyer le formulaire."
+
+msgid "characters (about 155 is best)"
+msgstr "caractères (environ 155 est idéal)"
+
+msgid "characters recommended"
+msgstr "caractères recommandés"
+
+msgid "e.g. 12500.00"
+msgstr "ex. 12500.00"
+
+msgid "e.g. 200 pcs, 2 pallets per month"
+msgstr "ex. 200 pièces, 2 palettes par mois"
+
+msgid "e.g. Brake pads for light commercial vehicles"
+msgstr "ex. Plaquettes de frein pour véhicules utilitaires légers"
+
+msgid "e.g. Fast delivery of brake pads"
+msgstr "ex. Livraison rapide de plaquettes de frein"
+
+msgid "e.g. Request a quote"
+msgstr "ex. Demander un devis"
+
+msgid "e.g. Set of brake pads on a workbench"
+msgstr "ex. Jeu de plaquettes de frein sur un établi"
+
+msgid "none"
+msgstr "aucun"
+

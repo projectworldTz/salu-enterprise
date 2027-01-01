@@ -34,11 +34,11 @@ salu_render_page_banner(
 	'',
 	array(
 		'eyebrow' => $args['eyebrow'],
-		'title'   => get_the_title(),
+		'title'   => salu_page_label(),
 		'lead'    => $args['lead'],
 		'crumbs'  => array(
 			array( 'label' => __( 'Home', 'salu-dxbtz' ), 'url' => home_url( '/' ) ),
-			array( 'label' => get_the_title() ),
+			array( 'label' => salu_page_label() ),
 		),
 		'actions' => array(
 			array(
@@ -67,7 +67,7 @@ if ( ! empty( $salu_photos ) ) :
 		<section class="section section-alt">
 			<div class="container">
 				<header class="section-head">
-					<h2><?php echo esc_html( get_the_title() ); ?></h2>
+					<h2><?php echo esc_html( salu_page_label() ); ?></h2>
 				</header>
 				<div class="product-tools" data-product-search>
 					<label class="product-search">

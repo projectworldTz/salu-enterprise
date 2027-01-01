@@ -133,7 +133,7 @@ function salu_photo_items( $key ) {
 
 		$custom_alt = isset( $row['alt'] ) ? (string) $row['alt'] : '';
 		$media_alt  = (string) get_post_meta( $id, '_wp_attachment_image_alt', true );
-		$alt        = '' !== trim( $custom_alt ) ? $custom_alt : $media_alt;
+		$alt        = '' !== trim( $custom_alt ) ? $custom_alt : __( $media_alt, 'salu-dxbtz' ); // Seeded photo titles are translated; other titles stay as entered.
 		if ( '' === trim( $alt ) ) {
 			$alt = get_the_title( $id );
 		}
@@ -305,6 +305,7 @@ function salu_page_images_assets( $hook ) {
 	}
 	wp_enqueue_media();
 	wp_enqueue_script( 'salu-page-images', get_theme_file_uri( 'assets/js/page-images.js' ), array(), SALU_VERSION, true );
+	wp_localize_script( 'salu-page-images', 'saluI18n', salu_js_strings() );
 	wp_enqueue_style( 'salu-page-images', get_theme_file_uri( 'assets/css/page-images.css' ), array(), SALU_VERSION );
 }
 add_action( 'admin_enqueue_scripts', 'salu_page_images_assets' );

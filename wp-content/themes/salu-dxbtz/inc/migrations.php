@@ -14,7 +14,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-const SALU_DB_VERSION = 4;
+const SALU_DB_VERSION = 5;
 
 /**
  * Runs any migration steps that have not run yet.
@@ -43,6 +43,9 @@ function salu_maybe_migrate() {
 	}
 	if ( (int) get_option( 'salu_db_version', 0 ) < 4 ) {
 		salu_db_migrate_to_4();
+		}
+		if ( (int) get_option( 'salu_db_version', 0 ) < 5 ) {
+			salu_db_migrate_to_5();
 	}
 
 	update_option( 'salu_db_version', SALU_DB_VERSION, false );
@@ -90,4 +93,11 @@ function salu_db_migrate_to_4() {
 			)
 		);
 	}
+}
+
+/**
+ * Version 5: language prefixes (/en/, /sw/, /fr/) are new rewrite rules, so they are flushed once.
+ */
+function salu_db_migrate_to_5() {
+	flush_rewrite_rules( false );
 }

@@ -193,6 +193,23 @@ function salu_content_fields() {
 function salu_text( $key ) {
 	$fields  = salu_content_fields();
 	$default = isset( $fields[ $key ] ) ? $fields[ $key ][3] : '';
+	$lang    = function_exists( 'salu_current_lang' ) ? salu_current_lang() : 'en';
+
+	if ( 'en' !== $lang ) {
+		// 1. Text the admin saved for this language.
+		$translated = trim( (string) get_theme_mod( 'salu_' . $key . '__' . $lang, '' ) );
+		if ( '' !== $translated ) {
+			return $translated;
+		}
+		// 2. English text the admin edited (no translation saved yet).
+		$edited_en = get_theme_mod( 'salu_' . $key, null );
+		if ( null !== $edited_en ) {
+			return (string) $edited_en;
+		}
+		// 3. Translated default from the interface translation file.
+		return (string) $default;
+	}
+
 	return (string) get_theme_mod( 'salu_' . $key, $default );
 }
 

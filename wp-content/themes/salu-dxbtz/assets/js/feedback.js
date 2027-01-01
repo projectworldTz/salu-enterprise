@@ -13,11 +13,13 @@
 	}
 
 	var EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+	// Messages come from the page's language (saluI18n); English is the fallback.
+	var S = window.saluI18n || {};
 	var rules = [
-		{ id: 'views-name', min: 2, max: 120, label: 'Please enter your name (at least 2 characters).' },
-		{ id: 'views-email', email: true, max: 150, label: 'Please enter a valid email address.' },
-		{ id: 'views-subject', min: 3, max: 150, label: 'Please enter a subject (at least 3 characters).' },
-		{ id: 'views-message', min: 10, max: 2000, label: 'Please write your review in at least 10 characters.' }
+		{ id: 'views-name', min: 2, max: 120, label: S.nameError || 'Please enter your name (at least 2 characters).' },
+		{ id: 'views-email', email: true, max: 150, label: S.emailError || 'Please enter a valid email address.' },
+		{ id: 'views-subject', min: 3, max: 150, label: S.subjectError || 'Please enter a subject (at least 3 characters).' },
+		{ id: 'views-message', min: 10, max: 2000, label: S.messageError || 'Please write your review in at least 10 characters.' }
 	];
 
 	function errorNode( field ) {
@@ -36,7 +38,7 @@
 	function problemWith( field, rule ) {
 		var value = field.value.trim();
 		if ( '' === value ) {
-			return 'This field is required.';
+			return S.required || 'This field is required.';
 		}
 		if ( rule.email && ! EMAIL.test( value ) ) {
 			return rule.label;
@@ -45,7 +47,7 @@
 			return rule.label;
 		}
 		if ( rule.max && value.length > rule.max ) {
-			return 'Please use no more than ' + rule.max + ' characters.';
+			return ( S.tooLong || 'Please use no more than %d characters.' ).replace( '%d', rule.max );
 		}
 		return '';
 	}

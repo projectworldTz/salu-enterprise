@@ -31,6 +31,8 @@
 			?>
 		</a>
 
+		<?php salu_render_language_switcher(); ?>
+
 		<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
 			<span class="screen-reader-text"><?php esc_html_e( 'Toggle menu', 'salu-dxbtz' ); ?></span>
 			<span class="nav-toggle-bars" aria-hidden="true"></span>

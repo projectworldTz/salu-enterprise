@@ -236,6 +236,7 @@ function salu_seo_admin_assets( $hook ) {
 		wp_enqueue_media();
 	}
 	wp_enqueue_script( 'salu-seo-admin', get_theme_file_uri( 'assets/js/seo-admin.js' ), array(), SALU_VERSION, true );
+	wp_localize_script( 'salu-seo-admin', 'saluI18n', salu_js_strings() );
 }
 add_action( 'admin_enqueue_scripts', 'salu_seo_admin_assets' );
 

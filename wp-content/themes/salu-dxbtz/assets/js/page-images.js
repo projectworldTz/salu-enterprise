@@ -7,6 +7,20 @@
 ( function () {
 	'use strict';
 
+	// Messages in the console language (saluI18n from PHP); English when missing.
+	function T() {
+		var s = window.saluI18n || {};
+		return {
+			photoLimitOne: s.photoLimitOne || 'This section holds up to %d photo.',
+			photoLimitMany: s.photoLimitMany || 'This section holds up to %d photos.',
+			replacePhoto: s.replacePhoto || 'Replace this photo',
+			choosePhotos: s.choosePhotos || 'Choose photos',
+			useThisPhoto: s.useThisPhoto || 'Use this photo',
+			useThesePhotos: s.useThesePhotos || 'Use these photos',
+			photoDuplicate: s.photoDuplicate || 'That photo is already in this section.'
+		};
+	}
+
 	function esc( value ) {
 		var div = document.createElement( 'div' );
 		div.textContent = value;
@@ -77,7 +91,7 @@
 			return;
 		}
 		if ( rowsOf( card ).length >= maxOf( card ) ) {
-			window.alert( 'This section holds up to ' + maxOf( card ) + ' photo' + ( maxOf( card ) === 1 ? '' : 's' ) + '.' );
+			window.alert( ( maxOf( card ) === 1 ? T().photoLimitOne : T().photoLimitMany ).replace( '%d', maxOf( card ) ) );
 			return;
 		}
 
@@ -109,8 +123,8 @@
 	function pick( card, row ) {
 		var replacing = !! row;
 		var frame = wp.media( {
-			title: replacing ? 'Replace this photo' : 'Choose photos',
-			button: { text: replacing ? 'Use this photo' : 'Use these photos' },
+			title: replacing ? T().replacePhoto : T().choosePhotos,
+			button: { text: replacing ? T().useThisPhoto : T().useThesePhotos },
 			library: { type: 'image' },
 			multiple: ! replacing && maxOf( card ) > 1
 		} );
@@ -125,7 +139,7 @@
 				}
 				var attachment = chosen.toJSON();
 				if ( hasId( card, String( attachment.id ), row ) ) {
-					window.alert( 'That photo is already in this section.' );
+					window.alert( T().photoDuplicate );
 					return;
 				}
 				setRowImage( row, attachment );

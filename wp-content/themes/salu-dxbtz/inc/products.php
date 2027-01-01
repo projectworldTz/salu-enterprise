@@ -274,7 +274,7 @@ function salu_product_get( $post_id ) {
 	$features = get_post_meta( $post->ID, '_salu_features', true );
 	$specs    = get_post_meta( $post->ID, '_salu_specs', true );
 
-	return array(
+	$product = array(
 		'id'                 => (int) $post->ID,
 		'name'               => get_the_title( $post ),
 		'slug'               => $post->post_name,
@@ -295,6 +295,8 @@ function salu_product_get( $post_id ) {
 		'visible'            => 'publish' === $post->post_status,
 		'order'              => (int) $post->menu_order,
 	);
+
+	return salu_product_localize( $product, $post->ID );
 }
 
 /**

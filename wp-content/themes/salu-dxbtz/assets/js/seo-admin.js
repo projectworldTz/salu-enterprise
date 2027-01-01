@@ -39,8 +39,8 @@
 				var input = box ? box.querySelector('[data-seo-image-input]') : null;
 				var preview = box ? box.querySelector('[data-seo-image-preview]') : null;
 				var frame = wp.media({
-					title: 'Choose sharing image',
-					button: { text: 'Use this image' },
+					title: ( window.saluI18n || {} ).chooseSharingImage || 'Choose sharing image',
+					button: { text: ( window.saluI18n || {} ).useThisImage || 'Use this image' },
 					library: { type: 'image' },
 					multiple: false
 				});

@@ -124,7 +124,7 @@ function salu_seo_breadcrumb_items( WP_Post $post ) {
 			);
 		}
 		$items[] = array(
-			'name' => get_the_title( $post ),
+			'name' => salu_page_label( $post ),
 			'url'  => get_permalink( $post ),
 		);
 		return $items;
@@ -133,12 +133,12 @@ function salu_seo_breadcrumb_items( WP_Post $post ) {
 	if ( 'page' === $post->post_type && ! is_front_page() ) {
 		foreach ( array_reverse( get_post_ancestors( $post ) ) as $ancestor_id ) {
 			$items[] = array(
-				'name' => get_the_title( $ancestor_id ),
+				'name' => salu_page_label( $ancestor_id ),
 				'url'  => get_permalink( $ancestor_id ),
 			);
 		}
 		$items[] = array(
-			'name' => get_the_title( $post ),
+			'name' => salu_page_label( $post ),
 			'url'  => get_permalink( $post ),
 		);
 	}
@@ -290,7 +290,7 @@ function salu_seo_schema_graph() {
 			'url'             => home_url( '/' ),
 			'name'            => SALU_BRAND_NAME,
 			'publisher'       => array( '@id' => home_url( '/#organization' ) ),
-			'inLanguage'      => get_bloginfo( 'language' ),
+			'inLanguage'      => str_replace( '_', '-', get_locale() ),
 		),
 	);
 
@@ -328,7 +328,7 @@ function salu_seo_schema_graph() {
 		$type = 'ContactPage';
 	}
 
-	$name    = get_the_title( $post );
+	$name    = salu_page_label( $post );
 	$seo     = salu_seo_get( $post->ID );
 	$page    = array(
 		'@type'       => $type,

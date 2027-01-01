@@ -1,0 +1,685 @@
+%d in total|||%d au total
+%d%% off|||-%d %%
+%s out of 5 stars|||%s étoiles sur 5
+(deleted product)|||(produit supprimé)
+A detailed description is not available yet. Ask us for the full details and a quotation.|||Une description détaillée n’est pas encore disponible. Demandez-nous les détails complets et un devis.
+A product can have up to %d photos. Remove some photos and try again. Nothing was saved.|||Un produit peut avoir jusqu’à %d photos. Retirez quelques photos et réessayez. Rien n’a été enregistré.
+A simple, documented process from first request to delivery.|||Un processus simple et documenté, de la première demande à la livraison.
+About|||À propos
+About SALU DXBTZ | Sourcing Partner for Business Buyers|||À propos de SALU DXBTZ | Partenaire d’approvisionnement pour les acheteurs professionnels
+About Us|||À propos de nous
+About page|||Page À propos
+Actions|||Actions
+Add a meta description. Search results show it under the title.|||Ajoutez une méta-description. Les résultats de recherche l’affichent sous le titre.
+Add a photo, then fill in its title, description and alt text. Write each description in one or two sentences that name the product or service and explain why it matters to the buyer. "Make featured" moves a photo to the front, "Replace photo" swaps the picture and keeps its text. Removing a photo from a section does not delete it from the Media Library. Click Save for each section.|||Ajoutez une photo, puis renseignez son titre, sa description et son texte alternatif. Rédigez chaque description en une ou deux phrases qui nomment le produit ou le service et expliquent son intérêt pour l’acheteur. « Mettre en avant » place la photo en premier, « Remplacer la photo » change l’image et conserve son texte. Retirer une photo d’une section ne la supprime pas de la médiathèque. Cliquez sur Enregistrer pour chaque section.
+Add an SEO title. Search results show it as the main blue link.|||Ajoutez un titre SEO. Les résultats de recherche l’affichent comme lien bleu principal.
+Add or change photos|||Ajouter ou modifier des photos
+Add page|||Ajouter une page
+Add photo|||Ajouter une photo
+Add photos|||Ajouter des photos
+Add product|||Ajouter un produit
+Add user|||Ajouter un utilisateur
+Address|||Adresse
+Adds a noindex instruction and leaves the page out of the sitemap.|||Ajoute une instruction noindex et exclut la page du plan du site.
+Administrator|||Administrateur
+All|||Tous
+All categories|||Toutes les catégories
+All products|||Tous les produits
+All rights reserved.|||Tous droits réservés.
+Allow search engines to list the website|||Autoriser les moteurs de recherche à référencer le site
+Alt text (describes the photo for screen readers and search engines)|||Texte alternatif (décrit la photo pour les lecteurs d’écran et les moteurs de recherche)
+Answer 1 (leave empty to hide this item)|||Réponse 1 (laisser vide pour masquer cet élément)
+Answer 2 (leave empty to hide this item)|||Réponse 2 (laisser vide pour masquer cet élément)
+Answer 3 (leave empty to hide this item)|||Réponse 3 (laisser vide pour masquer cet élément)
+Answer 4 (leave empty to hide this item)|||Réponse 4 (laisser vide pour masquer cet élément)
+Answer 5 (leave empty to hide this item)|||Réponse 5 (laisser vide pour masquer cet élément)
+Answer 6 (leave empty to hide this item)|||Réponse 6 (laisser vide pour masquer cet élément)
+Approve|||Approuver
+Approved|||Approuvé
+Automotive Spare Parts|||Pièces détachées automobiles
+Automotive spare parts|||Pièces détachées automobiles
+Availability|||Disponibilité
+Available on order|||Disponible sur commande
+Average rating|||Note moyenne
+Back to home|||Retour à l’accueil
+Banner photo (wide, top of page)|||Photo de bannière (large, haut de page)
+Barcode, GTIN (optional)|||Code-barres, GTIN (facultatif)
+Be the first to rate this product after you have used it.|||Soyez le premier à noter ce produit après l’avoir utilisé.
+Best at 1200 x 630 pixels. Leave empty to use the first product photo or the site logo.|||Idéalement 1200 x 630 pixels. Laisser vide pour utiliser la première photo du produit ou le logo du site.
+Brand (optional)|||Marque (facultatif)
+Breadcrumb|||Fil d’Ariane
+Bulk and recurring supply for businesses that need dependable replenishment.|||Approvisionnement en gros et récurrent pour les entreprises qui ont besoin d’un réassort fiable.
+Bulk supply and recurring procurement for businesses that buy across several categories.|||Approvisionnement en gros et achats récurrents pour les entreprises qui achètent dans plusieurs catégories.
+Bulk supply and recurring replenishment across several categories, under one account.|||Approvisionnement en gros et réassort récurrent dans plusieurs catégories, sous un même compte.
+Bulk supply and recurring replenishment across several product categories under one business account. Request a wholesale quotation.|||Approvisionnement en gros et réassort récurrent dans plusieurs catégories de produits, sous un seul compte professionnel. Demandez un devis de gros.
+Business address|||Adresse professionnelle
+Business partners|||Partenaires commerciaux
+Button link (optional, leave empty for the quotation page)|||Lien du bouton (facultatif, laisser vide pour la page de devis)
+Button text (optional)|||Texte du bouton (facultatif)
+Call|||Appeler
+Call to action heading|||Titre de l’appel à l’action
+Call to action text|||Texte de l’appel à l’action
+Call, email or WhatsApp us using the contact details on this website, or send a request through the quotation form.|||Appelez-nous, écrivez-nous ou contactez-nous sur WhatsApp avec les coordonnées de ce site, ou envoyez une demande via le formulaire de devis.
+Can I request products that are not listed on the website?|||Puis-je demander des produits qui ne figurent pas sur le site ?
+Can I upload product images with my request?|||Puis-je joindre des photos de produits à ma demande ?
+Canonical address (optional)|||Adresse canonique (facultatif)
+Card 1 text|||Texte de la carte 1
+Card 1 title|||Titre de la carte 1
+Card 2 text|||Texte de la carte 2
+Card 2 title|||Titre de la carte 2
+Card 3 text|||Texte de la carte 3
+Card 3 title|||Titre de la carte 3
+Category|||Catégorie
+Category card: Electronics & Technology|||Carte de catégorie : Électronique et technologie
+Category card: Industrial & Automotive|||Carte de catégorie : Industrie et automobile
+Category card: Wholesale & Procurement|||Carte de catégorie : Gros et approvisionnement
+Changes saved.|||Modifications enregistrées.
+Chat on WhatsApp|||Discuter sur WhatsApp
+Chat with SALU DXBTZ on WhatsApp (opens in a new tab)|||Discuter avec SALU DXBTZ sur WhatsApp (s’ouvre dans un nouvel onglet)
+Check the link|||Vérifiez le lien
+Choose a category|||Choisissez une catégorie
+Choose sharing image|||Choisir l’image de partage
+Choose the main photo. Tick Remove to take a photo off this product (it stays in the Media Library).|||Choisissez la photo principale. Cochez Retirer pour enlever une photo de ce produit (elle reste dans la médiathèque).
+Clear quotations, documented steps and careful handling of every requirement.|||Des devis clairs, des étapes documentées et un traitement soigneux de chaque exigence.
+Clear search|||Effacer la recherche
+Company|||Entreprise
+Company / name|||Entreprise / nom
+Company figures|||Chiffres clés de l’entreprise
+Company introduction photo|||Photo de présentation de l’entreprise
+Company profile|||Présentation de l’entreprise
+Completed|||Terminé
+Components|||Composants
+Components, connectors, power modules and test equipment for engineering and production teams.|||Composants, connecteurs, modules d’alimentation et équipements de test pour les équipes d’ingénierie et de production.
+Components, modules and technology products for engineering, production and IT teams.|||Composants, modules et produits technologiques pour les équipes d’ingénierie, de production et informatique.
+Components, modules and test equipment for technical buyers and maintenance teams.|||Composants, modules et équipements de test pour les acheteurs techniques et les équipes de maintenance.
+Contact|||Contact
+Contact Information|||Coordonnées
+Contact SALU DXBTZ to request a quotation for spare parts, electronics or wholesale supplies. Send part numbers or photos for a faster reply.|||Contactez SALU DXBTZ pour demander un devis de pièces détachées, d’électronique ou de fournitures en gros. Envoyez les références ou des photos pour une réponse plus rapide.
+Contact SALU DXBTZ | Request a Quotation|||Contacter SALU DXBTZ | Demander un devis
+Contact Us|||Nous contacter
+Contact page|||Page Contact
+Contact page photo (optional, keep it small)|||Photo de la page Contact (facultatif, de petite taille)
+Content|||Contenu
+Content and quotation management|||Gestion du contenu et des devis
+Core values|||Valeurs fondamentales
+Core values heading|||Titre des valeurs fondamentales
+Country code and digits only, no + or spaces. Leave empty to hide the WhatsApp buttons.|||Indicatif pays et chiffres uniquement, sans + ni espaces. Laisser vide pour masquer les boutons WhatsApp.
+Currency shown with prices is set in Website Settings.|||La devise affichée avec les prix se règle dans les paramètres du site.
+Currency shown with product prices|||Devise affichée avec les prix des produits
+Current status|||Statut actuel
+Currently unavailable|||Actuellement indisponible
+Customer Reviews|||Avis clients
+Customer Reviews page and home page section|||Page Avis clients et section de la page d’accueil
+Customer Reviews | SALU DXBTZ|||Avis clients | SALU DXBTZ
+Customer details|||Coordonnées du client
+Customer ratings|||Notes des clients
+Customer-focused service|||Service centré sur le client
+Dashboard|||Tableau de bord
+Date|||Date
+Default description (shown in Google results)|||Description par défaut (affichée dans les résultats Google)
+Default description is set.|||La description par défaut est définie.
+Delete|||Supprimer
+Delete product|||Supprimer le produit
+Delete request|||Supprimer la demande
+Delete this product? This cannot be undone.|||Supprimer ce produit ? Cette action est irréversible.
+Delete this quotation request? This cannot be undone.|||Supprimer cette demande de devis ? Cette action est irréversible.
+Delete this review permanently?|||Supprimer définitivement cet avis ?
+Describe the products, quantities and attach a photo or part number.|||Décrivez les produits et les quantités, et joignez une photo ou une référence.
+Describes the photos for screen readers and image search. Used for every photo of this product.|||Décrit les photos pour les lecteurs d’écran et la recherche d’images. Utilisé pour chaque photo de ce produit.
+Description|||Description
+Discounted price (optional)|||Prix promotionnel (facultatif)
+Display order|||Ordre d’affichage
+Does SALU DXBTZ handle bulk procurement?|||SALU DXBTZ assure-t-elle les achats en gros ?
+EAN-8, UPC-A (12), EAN-13 or GTIN-14: digits only.|||EAN-8, UPC-A (12), EAN-13 ou GTIN-14 : chiffres uniquement.
+Each new request is emailed here. This address is not shown on the website.|||Chaque nouvelle demande est envoyée par e-mail à cette adresse. Elle n’est pas affichée sur le site.
+Each photo must be a JPG, PNG or WebP file no larger than 5 MB. The product was saved without the rejected photos.|||Chaque photo doit être un fichier JPG, PNG ou WebP d’au plus 5 Mo. Le produit a été enregistré sans les photos refusées.
+Edit|||Modifier
+Edit the text, photos and layout of each page. Changes appear on the website after you click Update in the editor.|||Modifiez le texte, les photos et la mise en page de chaque page. Les modifications apparaissent sur le site après avoir cliqué sur Mettre à jour dans l’éditeur.
+Edit the wording on the home page, About, service and contact pages. Page titles and body text are edited under Pages.|||Modifiez les textes de la page d’accueil, de la page À propos, des pages de services et de contact. Les titres et le texte des pages se modifient dans Pages.
+Edit website pages|||Modifier les pages du site
+Edit website text|||Modifier le texte du site
+Editor|||Éditeur
+Electronic components, connectors, power modules and test equipment for engineering and production teams. Browse prices and request a quote.|||Composants électroniques, connecteurs, modules d’alimentation et équipements de test pour les équipes d’ingénierie et de production. Consultez les prix et demandez un devis.
+Electronics & Technology|||Électronique et technologie
+Electronics & Technology page|||Page Électronique et technologie
+Electronics & technology|||Électronique et technologie
+Electronics & technology procurement|||Approvisionnement en électronique et technologie
+Electronics and Technology Products | SALU DXBTZ|||Produits d’électronique et de technologie | SALU DXBTZ
+Email|||E-mail
+Email status|||Statut de l’e-mail
+Email that receives quotation requests|||E-mail qui reçoit les demandes de devis
+Email that receives quotation requests, reviews and ratings|||E-mail qui reçoit les demandes de devis, avis et notes
+Enquiries|||Demandes
+Enter the selling price as a number, for example 12500 or 12500.50. The price is required and is shown to customers. Nothing was saved.|||Saisissez le prix de vente sous forme de nombre, par exemple 12500 ou 12500.50. Le prix est obligatoire et affiché aux clients. Rien n’a été enregistré.
+Equipment & technology|||Équipement et technologie
+Every request sent from the website. Open a request to see its details and photo, change its status, or delete it.|||Toutes les demandes envoyées depuis le site. Ouvrez une demande pour voir ses détails et sa photo, changer son statut ou la supprimer.
+Everything: settings, contact details, users and all content.|||Tout : paramètres, coordonnées, utilisateurs et tout le contenu.
+Excellence|||Excellence
+Explore Our Services|||Découvrez nos services
+Eyebrow label|||Libellé d’introduction
+Facebook link (full address)|||Lien Facebook (adresse complète)
+Failed|||Échec
+Figure 1 (leave empty to hide)|||Chiffre 1 (laisser vide pour masquer)
+Figure 2 (leave empty to hide)|||Chiffre 2 (laisser vide pour masquer)
+Figure 3 (leave empty to hide)|||Chiffre 3 (laisser vide pour masquer)
+Figure 4 (leave empty to hide)|||Chiffre 4 (laisser vide pour masquer)
+Fill in the details customers will see. Use a blank line between paragraphs of the full description.|||Renseignez les informations que verront les clients. Laissez une ligne vide entre les paragraphes de la description complète.
+Filter|||Filtrer
+Filter by status|||Filtrer par statut
+Flexible sourcing requirements|||Exigences d’approvisionnement flexibles
+Focus keyword|||Mot-clé principal
+Footer: social media links (a link left empty is hidden)|||Pied de page : liens vers les réseaux sociaux (un lien vide est masqué)
+For business buyers|||Pour les acheteurs professionnels
+Frequently asked questions|||Questions fréquentes
+Full description|||Description complète
+Full name|||Nom complet
+Good afternoon|||Bon après-midi
+Good evening|||Bonsoir
+Good morning|||Bonjour
+Google Search Console verification code (the content value of the meta tag only)|||Code de vérification Google Search Console (uniquement la valeur content de la balise meta)
+Heading|||Titre
+Headings, introductions, service descriptions and button wording on the home page and service pages. Changes preview live before you publish.|||Titres, introductions, descriptions de services et libellés de boutons de la page d’accueil et des pages de services. Les modifications s’affichent en direct avant publication.
+Hello SALU DXBTZ, I would like to inquire about %1$s (%2$s).|||Bonjour SALU DXBTZ, je souhaiterais me renseigner sur %1$s (%2$s).
+Hello SALU DXBTZ, I would like to know more about %1$s (%2$s).|||Bonjour SALU DXBTZ, je souhaiterais en savoir plus sur %1$s (%2$s).
+Hello SALU DXBTZ, I would like to request a quotation.|||Bonjour SALU DXBTZ, je souhaiterais demander un devis.
+Helps search engines describe the website. Each page keeps its own title and description where one is set.|||Aide les moteurs de recherche à décrire le site. Chaque page conserve son propre titre et sa description lorsqu’ils sont renseignés.
+Here is how your website and quotation requests are doing today.|||Voici l’état de votre site et de vos demandes de devis aujourd’hui.
+Hero banner photo|||Photo de la bannière principale
+Hidden|||Masqué
+Hide this page from search engines|||Masquer cette page des moteurs de recherche
+Hide this product from search engines|||Masquer ce produit des moteurs de recherche
+Home|||Accueil
+Home page|||Page d’accueil
+Home page: heading above approved reviews|||Page d’accueil : titre au-dessus des avis approuvés
+Home: call to action|||Accueil : appel à l’action
+Home: customer testimonials (shown only when entered)|||Accueil : témoignages clients (affichés uniquement s’ils sont saisis)
+Home: frequently asked questions (an answer left empty is hidden)|||Accueil : questions fréquentes (une réponse vide est masquée)
+Home: hero|||Accueil : bannière principale
+Home: how we work|||Accueil : notre fonctionnement
+Home: service cards|||Accueil : cartes de services
+Home: statistics (shown only when figures are entered)|||Accueil : chiffres clés (affichés uniquement s’ils sont saisis)
+Home: why choose SALU DXBTZ|||Accueil : pourquoi choisir SALU DXBTZ
+How can I contact the company?|||Comment contacter l’entreprise ?
+How can I request a quotation?|||Comment demander un devis ?
+How did the product perform?|||Comment le produit s’est-il comporté ?
+How long does it take to receive a quotation?|||Combien de temps faut-il pour recevoir un devis ?
+How we work with you|||Comment nous travaillons avec vous
+I agree that SALU DXBTZ may contact me about this request.|||J’accepte que SALU DXBTZ me contacte au sujet de cette demande.
+I would like a quotation for: %1$s (%2$s)|||Je souhaiterais un devis pour : %1$s (%2$s)
+If you bought this product from us, add the number. Our team checks it and marks your review as a verified purchase.|||Si vous avez acheté ce produit chez nous, indiquez le numéro de commande. Notre équipe le vérifie et marque votre avis comme achat vérifié.
+If you write a comment, please use at least 10 characters (and no more than 1000).|||Si vous rédigez un commentaire, merci d’utiliser au moins 10 caractères (et au plus 1000).
+Image|||Image
+Include country code|||Inclure l’indicatif pays
+Industrial & Automotive|||Industrie et automobile
+Industrial & Automotive Spare Parts|||Pièces détachées industrielles et automobiles
+Industrial & Automotive page|||Page Industrie et automobile
+Industrial & automotive sourcing|||Approvisionnement industriel et automobile
+Industrial Spare Parts|||Pièces détachées industrielles
+Industrial and Automotive Spare Parts | SALU DXBTZ|||Pièces détachées industrielles et automobiles | SALU DXBTZ
+Industrial and automotive spare parts sourced to your specification or sample: machinery, drivetrain, brake, filter and electrical parts.|||Pièces détachées industrielles et automobiles approvisionnées selon votre cahier des charges ou un échantillon : machines, transmission, freinage, filtres et pièces électriques.
+Industrial spare parts|||Pièces détachées industrielles
+Innovation|||Innovation
+Inquire on WhatsApp|||Demander sur WhatsApp
+Instagram link (full address)|||Lien Instagram (adresse complète)
+Integrity|||Intégrité
+Introduction|||Introduction
+It stays on the website but is left out of Google and the sitemap.|||Elle reste sur le site mais n’est pas référencée par Google ni incluse dans le plan du site.
+Item 1 text|||Texte de l’élément 1
+Item 1 title|||Titre de l’élément 1
+Item 2 text|||Texte de l’élément 2
+Item 2 title|||Titre de l’élément 2
+Item 3 text|||Texte de l’élément 3
+Item 3 title|||Titre de l’élément 3
+Item 4 text|||Texte de l’élément 4
+Item 4 title|||Titre de l’élément 4
+Item 5 text|||Texte de l’élément 5
+Item 5 title|||Titre de l’élément 5
+Item 6 text|||Texte de l’élément 6
+Item 6 title|||Titre de l’élément 6
+JPG, PNG or WebP, up to %d MB. Please re-attach the image if you resubmit.|||JPG, PNG ou WebP, jusqu’à %d Mo. Veuillez joindre à nouveau l’image si vous renvoyez le formulaire.
+JPG, PNG or WebP, up to 5 MB each. Up to %d photos per product.|||JPG, PNG ou WebP, jusqu’à 5 Mo chacune. Jusqu’à %d photos par produit.
+Kept private. One rating per product for each email address.|||Information confidentielle. Une seule note par produit pour chaque adresse e-mail.
+Kept private. We use it only to reply to you.|||Information confidentielle. Nous l’utilisons uniquement pour vous répondre.
+Key features|||Caractéristiques principales
+Label 1|||Étiquette 1
+Label 2|||Étiquette 2
+Label 3|||Étiquette 3
+Label 4|||Étiquette 4
+Language|||Langue
+Learn More|||En savoir plus
+Learn who SALU DXBTZ is, how we source spare parts, electronics and wholesale supplies, and how we work with business customers.|||Découvrez qui est SALU DXBTZ, comment nous approvisionnons les pièces détachées, l’électronique et les fournitures en gros, et comment nous travaillons avec les clients professionnels.
+Leave a field empty and it stays hidden on the website.|||Laissez un champ vide et il reste masqué sur le site.
+Leave a field empty to use the default shown in grey. These fields control how the page appears in Google and when it is shared.|||Laissez un champ vide pour utiliser la valeur par défaut affichée en gris. Ces champs déterminent l’apparence de la page dans Google et son aperçu lors du partage.
+Leave a field empty to use the product name, short description and photos.|||Laissez un champ vide pour utiliser le nom du produit, la description courte et les photos.
+Leave this field empty|||Laissez ce champ vide
+Limited stock|||Stock limité
+Linkedin link (full address)|||Lien LinkedIn (adresse complète)
+List 1 heading|||Titre de la liste 1
+List 1 items (one per line)|||Éléments de la liste 1 (un par ligne)
+List 2 heading|||Titre de la liste 2
+List 2 items (one per line)|||Éléments de la liste 2 (un par ligne)
+Logout|||Déconnexion
+Lower-case words with hyphens, for example dell-latitude-5420. The old address redirects to the new one.|||Mots en minuscules séparés par des tirets, par exemple dell-latitude-5420. L’ancienne adresse redirige vers la nouvelle.
+Machinery, drivetrain, brake, filter and electrical parts, sourced to your specification or sample.|||Machines, transmission, freinage, filtres et pièces électriques, approvisionnés selon votre cahier des charges ou un échantillon.
+Main photo|||Photo principale
+Main photo beside the company text|||Photo principale à côté du texte de l’entreprise
+Manage Pages|||Gérer les pages
+Management|||Gestion
+Management sections|||Sections de gestion
+Mark verified purchase|||Marquer comme achat vérifié
+Material: Ceramic\nWeight: 1.2 kg\nCompatibility: Toyota Hilux 2015-2020|||Matériau : céramique\nPoids : 1,2 kg\nCompatibilité : Toyota Hilux 2015-2020
+Media Library|||Médiathèque
+Menu|||Menu
+Meta description|||Méta-description
+Missing price: hidden from the website|||Prix manquant : masqué sur le site
+Model number (MPN, optional)|||Numéro de modèle (MPN, facultatif)
+More photos|||Plus de photos
+Move down|||Descendre
+Move up|||Monter
+Must be lower than the price.|||Doit être inférieur au prix.
+Name|||Nom
+Name, company, email or part number|||Nom, entreprise, e-mail ou référence
+Name, email, comment or order number|||Nom, e-mail, commentaire ou numéro de commande
+Name, email, subject or text|||Nom, e-mail, objet ou texte
+Need a part quoted today?|||Besoin d’un devis pour une pièce aujourd’hui ?
+New product|||Nouveau produit
+Next|||Suivant
+No category|||Aucune catégorie
+No comment was written.|||Aucun commentaire n’a été rédigé.
+No default description yet.|||Pas encore de description par défaut.
+No name|||Sans nom
+No number saved. The WhatsApp buttons are hidden on the website.|||Aucun numéro enregistré. Les boutons WhatsApp sont masqués sur le site.
+No photo was attached to this request.|||Aucune photo n’était jointe à cette demande.
+No photo yet. This part of the website shows only text until you add one.|||Pas encore de photo. Cette partie du site n’affiche que du texte tant que vous n’en ajoutez pas.
+No photos yet. Add at least one so the product shows in listings.|||Pas encore de photos. Ajoutez-en au moins une pour que le produit apparaisse dans les listes.
+No products match these filters. Add a product to show it on the website.|||Aucun produit ne correspond à ces filtres. Ajoutez un produit pour l’afficher sur le site.
+No products match your search. Try another word, or send us the product you need and we will source it.|||Aucun produit ne correspond à votre recherche. Essayez un autre mot, ou envoyez-nous le produit recherché et nous le sourcerons.
+No products yet.|||Aucun produit pour le moment.
+No quotation requests match these filters.|||Aucune demande de devis ne correspond à ces filtres.
+No quotation requests yet. New requests from the website appear here.|||Aucune demande de devis pour le moment. Les nouvelles demandes du site apparaissent ici.
+No ratings yet|||Aucune note pour le moment
+No ratings yet.|||Aucune note pour le moment.
+No reviews have been published yet. Be the first to share your experience.|||Aucun avis n’a encore été publié. Soyez le premier à partager votre expérience.
+No reviews have been published yet. Be the first to share yours.|||Aucun avis n’a encore été publié. Soyez le premier à partager le vôtre.
+No reviews match these filters.|||Aucun avis ne correspond à ces filtres.
+No social sharing image. Choose one so shared links show a picture.|||Aucune image de partage sur les réseaux. Choisissez-en une pour que les liens partagés affichent une image.
+Not allowed|||Non autorisé
+Not recorded|||Non enregistré
+Nothing found.|||Aucun résultat.
+On website|||Sur le site
+Once you approve, we confirm the order and coordinate delivery.|||Après votre approbation, nous confirmons la commande et organisons la livraison.
+One feature per line.|||Une caractéristique par ligne.
+One of the email addresses is not valid. Nothing was saved.|||L’une des adresses e-mail n’est pas valide. Rien n’a été enregistré.
+One or two sentences: what it is and who it is for.|||Une ou deux phrases : ce que c’est et à qui cela s’adresse.
+One or two sentences: what it is, who it is for, and why it matters to the buyer.|||Une ou deux phrases : ce que c’est, à qui cela s’adresse et pourquoi c’est important pour l’acheteur.
+One per line, as "Name: value".|||Un par ligne, sous la forme « Nom : valeur ».
+One point of contact from your first request to the final quotation.|||Un seul interlocuteur, de votre première demande jusqu’au devis final.
+One request, one point of contact|||Une demande, un seul interlocuteur
+Only for duplicate pages. Must be an address on this website. Leave empty to use this page’s address.|||Uniquement pour les pages en double. Doit être une adresse de ce site. Laisser vide pour utiliser l’adresse de cette page.
+Open|||Ouvert
+Open WhatsApp|||Ouvrir WhatsApp
+Open in WhatsApp|||Ouvrir dans WhatsApp
+Order and delivery|||Commande et livraison
+Order number given: %s|||Numéro de commande indiqué : %s
+Order or invoice number (optional)|||Numéro de commande ou de facture (facultatif)
+Other / not sure|||Autre / je ne sais pas
+Our contact information|||Nos coordonnées
+Our services|||Nos services
+Overview|||Vue d’ensemble
+Page|||Page
+Page Images|||Images de la page
+Page SEO|||SEO de la page
+Page introduction|||Introduction de la page
+Page label (small text above the heading)|||Libellé de la page (petit texte au-dessus du titre)
+Page not found|||Page introuvable
+Pages of products|||Pages de produits
+Pages of requests|||Pages de demandes
+Pages of reviews|||Pages d’avis
+Pages, photos and quotation requests. Cannot change settings or users.|||Pages, photos et demandes de devis. Ne peut pas modifier les paramètres ni les utilisateurs.
+Part numbers, brand, specifications, or a description of what you need|||Références, marque, caractéristiques, ou description de ce dont vous avez besoin
+Partner and brand logos (the section is hidden while empty)|||Logos des partenaires et des marques (la section est masquée tant qu’elle est vide)
+Partners and brands|||Partenaires et marques
+Partnership|||Partenariat
+Pending|||En attente
+Pending requests|||Demandes en attente
+Phone|||Téléphone
+Photo|||Photo
+Photo ALT text|||Texte alternatif de la photo
+Photo cards|||Cartes photo
+Photos|||Photos
+Please choose a category. Nothing was saved.|||Veuillez choisir une catégorie. Rien n’a été enregistré.
+Please choose a rating from 1 to 5 stars.|||Veuillez choisir une note de 1 à 5 étoiles.
+Please choose a valid availability. Nothing was saved.|||Veuillez choisir une disponibilité valide. Rien n’a été enregistré.
+Please complete all required fields.|||Veuillez remplir tous les champs obligatoires.
+Please confirm that we may contact you about this request.|||Veuillez confirmer que nous pouvons vous contacter au sujet de cette demande.
+Please enter a product name of at least 2 characters. Nothing was saved.|||Veuillez saisir un nom de produit d’au moins 2 caractères. Rien n’a été enregistré.
+Please enter a subject (at least 3 characters).|||Veuillez saisir un objet (au moins 3 caractères).
+Please enter a valid email address.|||Veuillez saisir une adresse e-mail valide.
+Please enter your name (at least 2 characters).|||Veuillez saisir votre nom (au moins 2 caractères).
+Please write your review in at least 10 characters (and no more than 2000).|||Veuillez rédiger votre avis en au moins 10 caractères (et au plus 2000).
+Previous|||Précédent
+Price|||Prix
+Price %s.|||Prix %s.
+Price (%s)|||Prix (%s)
+Price and availability|||Prix et disponibilité
+Pricing and availability are sent to you by email or WhatsApp.|||Les prix et la disponibilité vous sont transmis par e-mail ou WhatsApp.
+Primary|||Principal
+Primary menu|||Menu principal
+Privacy Policy|||Politique de confidentialité
+Process|||Processus
+Processing|||En cours de traitement
+Procurement projects|||Projets d’approvisionnement
+Procurement services|||Services d’approvisionnement
+Product|||Produit
+Product & photo entries|||Saisies de produits et de photos
+Product Reviews|||Avis sur les produits
+Product Sourcing|||Approvisionnement produits
+Product categories|||Catégories de produits
+Product category|||Catégorie de produit
+Product details|||Détails du produit
+Product details or part numbers|||Détails du produit ou références
+Product image|||Image du produit
+Product image (optional)|||Image du produit (facultatif)
+Product name|||Nom du produit
+Product name or description|||Nom ou description du produit
+Product photo sent by the customer|||Photo du produit envoyée par le client
+Products|||Produits
+Products supplied|||Produits fournis
+Professional business support|||Accompagnement professionnel
+Public business address|||Adresse professionnelle publique
+Public email address|||Adresse e-mail publique
+Public phone number|||Numéro de téléphone public
+Quantity|||Quantité
+Quantity / volume|||Quantité / volume
+Question 1|||Question 1
+Question 2|||Question 2
+Question 3|||Question 3
+Question 4|||Question 4
+Question 5|||Question 5
+Question 6|||Question 6
+Quick actions|||Actions rapides
+Quick links|||Liens rapides
+Quotation Request|||Demande de devis
+Quotation Requests|||Demandes de devis
+Quotation request|||Demande de devis
+Quotation requests|||Demandes de devis
+Quotation requests received per day over the last 14 days|||Demandes de devis reçues par jour au cours des 14 derniers jours
+Quotation sent in writing by email or WhatsApp|||Devis envoyé par écrit par e-mail ou WhatsApp
+Quote Requests|||Demandes de devis
+Rate this product|||Noter ce produit
+Ratings|||Notes
+Ratings by number of stars|||Notes par nombre d’étoiles
+Read more reviews|||Lire plus d’avis
+Read what business customers say about SALU DXBTZ, and share your own review of our products and service.|||Découvrez ce que disent les clients professionnels de SALU DXBTZ, et partagez votre avis sur nos produits et services.
+Ready to order or need a quotation?|||Prêt à commander ou besoin d’un devis ?
+Received|||Reçu
+Recent enquiries|||Demandes récentes
+Recently updated pages|||Pages récemment mises à jour
+Reject|||Rejeter
+Rejected|||Rejeté
+Remove|||Retirer
+Remove from section|||Retirer de la section
+Remove verified mark|||Retirer le marquage d’achat vérifié
+Removes the product and its details from the website. Its photos stay in the Media Library.|||Supprime le produit et ses détails du site. Ses photos restent dans la médiathèque.
+Removes this request from the list. The photo stays in the Media Library.|||Retire cette demande de la liste. La photo reste dans la médiathèque.
+Replace photo|||Remplacer la photo
+Reply by email|||Répondre par e-mail
+Request|||Demande
+Request a Quotation|||Demander un devis
+Request a Quote|||Demander un devis
+Request a quotation|||Demander un devis
+Request a quotation or order online from SALU DXBTZ.|||Demandez un devis ou passez commande en ligne auprès de SALU DXBTZ.
+Request details|||Détails de la demande
+Request from %1$s (%2$s)|||Demande de %1$s (%2$s)
+Requester|||Demandeur
+Requests, last 14 days|||Demandes, 14 derniers jours
+Required. Shown to customers on the website and in the listing.|||Obligatoire. Affiché aux clients sur le site et dans les listes.
+Review pending requests|||Examiner les demandes en attente
+Reviews from customers about our products, service and delivery.|||Avis de clients sur nos produits, notre service et nos livraisons.
+Reviews sent by customers. Only approved reviews appear on the website. Email addresses are never shown publicly.|||Avis envoyés par les clients. Seuls les avis approuvés apparaissent sur le site. Les adresses e-mail ne sont jamais affichées publiquement.
+Role|||Rôle
+SALU Console|||Console SALU
+SALU Contact & WhatsApp|||Contact et WhatsApp SALU
+SALU DXBTZ is a sourcing and procurement partner for industrial, automotive, electronics and wholesale buyers.|||SALU DXBTZ est un partenaire d’approvisionnement pour les acheteurs industriels, automobiles, électroniques et grossistes.
+SALU DXBTZ management|||Direction de SALU DXBTZ
+SALU DXBTZ sources industrial and automotive spare parts, electronics and technology products, and wholesale supplies for business buyers. Request a quotation online.|||SALU DXBTZ approvisionne les acheteurs professionnels en pièces détachées industrielles et automobiles, en produits électroniques et technologiques, et en fournitures en gros. Demandez un devis en ligne.
+SALU DXBTZ | Industrial, Automotive and Electronics Parts Sourcing|||SALU DXBTZ | Approvisionnement en pièces industrielles, automobiles et électroniques
+SALU Website Content|||Contenu du site SALU
+SALU management menu|||Menu de gestion SALU
+SEO|||SEO
+SEO Settings|||Paramètres SEO
+SEO title|||Titre SEO
+SEO: %s|||SEO : %s
+SKU (optional)|||SKU (facultatif)
+Save|||Enregistrer
+Save SEO|||Enregistrer le SEO
+Save changes|||Enregistrer les modifications
+Save product|||Enregistrer le produit
+Save status|||Enregistrer le statut
+Saved. The website has been updated.|||Enregistré. Le site a été mis à jour.
+Search and sharing|||Recherche et partage
+Search by name or description|||Rechercher par nom ou description
+Search engine status|||Statut pour les moteurs de recherche
+Search engines are allowed to list the site.|||Les moteurs de recherche sont autorisés à référencer le site.
+Search engines are blocked from listing the site.|||Les moteurs de recherche sont bloqués pour le référencement du site.
+Search products|||Rechercher des produits
+Search requests|||Rechercher des demandes
+Search reviews|||Rechercher des avis
+Send a part number, a photo or a full list. We work with the detail you have.|||Envoyez une référence, une photo ou une liste complète. Nous travaillons avec les détails que vous avez.
+Send my review|||Envoyer mon avis
+Send part numbers, specifications or a photo|||Envoyez des références, des caractéristiques ou une photo
+Send request|||Envoyer la demande
+Send us the quantity and your delivery location. We will reply with a written quotation.|||Indiquez-nous la quantité et votre lieu de livraison. Nous vous répondrons par un devis écrit.
+Send us your part list or a product photo. We source, quote and coordinate supply for business buyers, in one place.|||Envoyez-nous votre liste de pièces ou une photo de produit. Nous sourçons, chiffrons et coordonnons l’approvisionnement pour les acheteurs professionnels, en un seul endroit.
+Send us your requirement|||Envoyez-nous votre besoin
+Send your request|||Envoyez votre demande
+Sent|||Envoyé
+Settings|||Paramètres
+Share description (optional)|||Description de partage (facultatif)
+Share title (optional)|||Titre de partage (facultatif)
+Share your experience after using the product. No account is needed. Your name and comment appear once our team has approved them. Your email address is never shown.|||Partagez votre expérience après avoir utilisé le produit. Aucun compte n’est nécessaire. Votre nom et votre commentaire apparaissent une fois validés par notre équipe. Votre adresse e-mail n’est jamais affichée.
+Share your experience, suggestion or feedback.|||Partagez votre expérience, suggestion ou retour.
+Share your part list, quantities and a product photo. We will come back with a quotation.|||Partagez votre liste de pièces, les quantités et une photo du produit. Nous reviendrons vers vous avec un devis.
+Share your review|||Partagez votre avis
+Shared: service page call to action|||Partagé : appel à l’action de la page de service
+Short description (shown in listings)|||Description courte (affichée dans les listes)
+Short tagline|||Slogan court
+Show this product on the website|||Afficher ce produit sur le site
+Shown|||Affiché
+Shown in the footer and on the Contact page. Leave a field empty to hide it on the website.|||Affiché dans le pied de page et sur la page Contact. Laissez un champ vide pour le masquer sur le site.
+Shown on the product details page. Leave a blank line between paragraphs.|||Affiché sur la page de détails du produit. Laissez une ligne vide entre les paragraphes.
+Site name and tagline|||Nom et slogan du site
+Sitemap is generated automatically by WordPress.|||Le plan du site est généré automatiquement par WordPress.
+Skip to content|||Aller au contenu
+Smaller numbers appear first. Products with the same number are listed by name.|||Les plus petits numéros apparaissent en premier. Les produits de même numéro sont classés par nom.
+Social media|||Réseaux sociaux
+Social sharing|||Partage sur les réseaux
+Some photos could not be uploaded. Please try again. The product was saved.|||Certaines photos n’ont pas pu être envoyées. Veuillez réessayer. Le produit a été enregistré.
+Something went wrong. Please try again, or contact us on WhatsApp.|||Une erreur s’est produite. Veuillez réessayer, ou contactez-nous sur WhatsApp.
+Sourcing for industrial, automotive and electronics parts|||Approvisionnement en pièces industrielles, automobiles et électroniques
+Sourcing you can rely on|||Un approvisionnement fiable
+Sourcing · Procurement · Supply|||Approvisionnement · Achats · Fourniture
+Spare parts for machinery, production lines and vehicles, sourced against your part numbers.|||Pièces détachées pour machines, lignes de production et véhicules, approvisionnées selon vos références.
+Spare parts for machinery, production lines and vehicles, sourced to your specification.|||Pièces détachées pour machines, lignes de production et véhicules, approvisionnées selon votre cahier des charges.
+Specifications|||Caractéristiques techniques
+Specifications are provided on request.|||Les caractéristiques techniques sont fournies sur demande.
+Star ratings and comments from customers. Only approved reviews appear on product pages. Mark a review as a verified purchase only after you have checked the order number.|||Notes et commentaires des clients. Seuls les avis approuvés apparaissent sur les pages produits. Ne marquez un avis comme achat vérifié qu’après avoir contrôlé le numéro de commande.
+Status|||Statut
+Status updated.|||Statut mis à jour.
+Step 1 text|||Texte de l’étape 1
+Step 1 title|||Titre de l’étape 1
+Step 2 text|||Texte de l’étape 2
+Step 2 title|||Titre de l’étape 2
+Step 3 text|||Texte de l’étape 3
+Step 3 title|||Titre de l’étape 3
+Step 4 text|||Texte de l’étape 4
+Step 4 title|||Titre de l’étape 4
+Subject|||Objet
+Submit my rating|||Envoyer ma note
+Team|||Équipe
+Tell us about your experience, suggestions or feedback. No account is needed. Your name and subject appear with your review once it is approved. Your email address is never shown.|||Parlez-nous de votre expérience, de vos suggestions ou de vos remarques. Aucun compte n’est nécessaire. Votre nom et l’objet apparaissent avec votre avis une fois validé. Votre adresse e-mail n’est jamais affichée.
+Tell us what you need and we will get back to you.|||Dites-nous ce dont vous avez besoin, nous reviendrons vers vous.
+Tell us what you need. Include part numbers or a photo where you can, and we will reply with a quotation.|||Dites-nous ce dont vous avez besoin. Indiquez les références ou une photo si possible, et nous vous répondrons par un devis.
+Tell us what you need. It takes a few minutes.|||Dites-nous ce dont vous avez besoin. Cela ne prend que quelques minutes.
+Tell us what you think of our products, service and delivery. Your review helps other buyers, and it helps us improve.|||Dites-nous ce que vous pensez de nos produits, de notre service et de nos livraisons. Votre avis aide les autres acheteurs et nous aide à progresser.
+Terms and Conditions|||Conditions générales
+Testimonial 1 company (optional)|||Entreprise du témoignage 1 (facultatif)
+Testimonial 1 name (only with permission)|||Nom du témoignage 1 (avec autorisation uniquement)
+Testimonial 1 quote (leave empty to hide)|||Citation du témoignage 1 (laisser vide pour masquer)
+Testimonial 2 company (optional)|||Entreprise du témoignage 2 (facultatif)
+Testimonial 2 name (only with permission)|||Nom du témoignage 2 (avec autorisation uniquement)
+Testimonial 2 quote (leave empty to hide)|||Citation du témoignage 2 (laisser vide pour masquer)
+Testimonial 3 company (optional)|||Entreprise du témoignage 3 (facultatif)
+Testimonial 3 name (only with permission)|||Nom du témoignage 3 (avec autorisation uniquement)
+Testimonial 3 quote (leave empty to hide)|||Citation du témoignage 3 (laisser vide pour masquer)
+Text|||Texte
+Thank you for your rating. It will appear on this page once our team has approved it.|||Merci pour votre note. Elle apparaîtra sur cette page une fois validée par notre équipe.
+Thank you. Your request has been received. Our team will contact you by email.|||Merci. Votre demande a bien été reçue. Notre équipe vous contactera par e-mail.
+Thank you. Your review has been received. It will appear on this page once our team has approved it.|||Merci. Votre avis a bien été reçu. Il apparaîtra sur cette page une fois validé par notre équipe.
+That product no longer exists.|||Ce produit n’existe plus.
+That quotation request no longer exists.|||Cette demande de devis n’existe plus.
+That review no longer exists.|||Cet avis n’existe plus.
+That status is not allowed. Nothing was changed.|||Ce statut n’est pas autorisé. Rien n’a été modifié.
+That status is not allowed. Nothing was saved.|||Ce statut n’est pas autorisé. Rien n’a été enregistré.
+The SEO title is longer than %d characters and may be cut off in search results.|||Le titre SEO dépasse %d caractères et risque d’être tronqué dans les résultats de recherche.
+The WhatsApp button on every page and on the Contact page opens a chat with this number.|||Le bouton WhatsApp présent sur chaque page et sur la page Contact ouvre une conversation avec ce numéro.
+The barcode (GTIN) must contain only digits: 8, 12, 13 or 14 of them. Leave it empty if you do not have one. Nothing was saved.|||Le code-barres (GTIN) ne doit contenir que des chiffres : 8, 12, 13 ou 14. Laissez-le vide si vous n’en avez pas. Rien n’a été enregistré.
+The currency code must be 3 letters, for example USD or TZS. Nothing was saved.|||Le code devise doit comporter 3 lettres, par exemple USD ou TZS. Rien n’a été enregistré.
+The focus keyword does not appear in the SEO title or meta description. Use it naturally in one of them.|||Le mot-clé principal n’apparaît ni dans le titre SEO ni dans la méta-description. Utilisez-le naturellement dans l’un des deux.
+The image could not be uploaded. Please try again.|||L’image n’a pas pu être envoyée. Veuillez réessayer.
+The main phrase this page should rank for. Used only for the recommendations below.|||L’expression principale pour laquelle cette page doit ressortir. Utilisée uniquement pour les recommandations ci-dessous.
+The meta description is longer than %d characters and may be cut off.|||La méta-description dépasse %d caractères et risque d’être tronquée.
+The meta description is short. Aim for about 120 to 160 characters.|||La méta-description est courte. Visez environ 120 à 160 caractères.
+The name and short description of the website, and the wording of its pages.|||Le nom et la description courte du site, ainsi que les textes de ses pages.
+The order number is too long. Please use up to 60 characters.|||Le numéro de commande est trop long. Veuillez utiliser 60 caractères maximum.
+The page you are looking for does not exist or has moved.|||La page que vous recherchez n’existe pas ou a été déplacée.
+The product could not be saved. Please try again.|||Le produit n’a pas pu être enregistré. Veuillez réessayer.
+The product has been saved.|||Le produit a été enregistré.
+The product image must be a JPG, PNG or WebP file no larger than 5 MB.|||L’image du produit doit être un fichier JPG, PNG ou WebP d’au plus 5 Mo.
+The product was deleted. Its photos remain in the Media Library.|||Le produit a été supprimé. Ses photos restent dans la médiathèque.
+The products shown in each service category, with their photos, prices, availability and details. Hidden products stay saved but are not shown on the website.|||Les produits affichés dans chaque catégorie de service, avec leurs photos, prix, disponibilité et détails. Les produits masqués restent enregistrés mais ne sont pas affichés sur le site.
+The quotation request was deleted.|||La demande de devis a été supprimée.
+The review is marked as a verified purchase.|||L’avis est marqué comme achat vérifié.
+The review was deleted.|||L’avis a été supprimé.
+The review was updated. Approved reviews appear on the product page.|||L’avis a été mis à jour. Les avis approuvés apparaissent sur la page du produit.
+The review was updated. Approved reviews appear on the website.|||L’avis a été mis à jour. Les avis approuvés apparaissent sur le site.
+The sale price must be a number, lower than the regular price, and needs a regular price. Nothing was saved.|||Le prix promotionnel doit être un nombre, inférieur au prix normal, et nécessite un prix normal. Rien n’a été enregistré.
+The verified purchase mark was removed.|||Le marquage d’achat vérifié a été retiré.
+This is what visitors open when they tap WhatsApp:|||Voici ce que les visiteurs ouvrent lorsqu’ils touchent WhatsApp :
+This product cannot be rated right now.|||Ce produit ne peut pas être noté pour le moment.
+Three areas, one point of contact|||Trois domaines, un seul interlocuteur
+Three letters, for example TZS or USD.|||Trois lettres, par exemple TZS ou USD.
+Title|||Titre
+To requester|||Au demandeur
+To team|||À l’équipe
+To the customer|||Au client
+To the team|||À l’équipe
+Toggle menu|||Ouvrir ou fermer le menu
+Too many messages were sent from your connection. Please wait a few minutes and try again.|||Trop de messages ont été envoyés depuis votre connexion. Veuillez patienter quelques minutes et réessayer.
+Too many requests. Please wait a few minutes and try again.|||Trop de demandes. Veuillez patienter quelques minutes et réessayer.
+Turn off only while the site is being built. Keep it on for the live website.|||À désactiver uniquement pendant la construction du site. Laissez-le activé pour le site en ligne.
+Unknown section.|||Section inconnue.
+Untick to hide it while you prepare it.|||Décochez pour le masquer pendant sa préparation.
+Update contact details|||Mettre à jour les coordonnées
+Use the Request a Quotation form on this website, or message us on WhatsApp. Include the product name or part number, the quantity and a photo if you have one.|||Utilisez le formulaire Demander un devis de ce site, ou écrivez-nous sur WhatsApp. Indiquez le nom du produit ou la référence, la quantité et une photo si vous en avez une.
+Users & Permissions|||Utilisateurs et droits
+Value 1 text|||Texte de la valeur 1
+Value 1 title|||Titre de la valeur 1
+Value 2 text|||Texte de la valeur 2
+Value 2 title|||Titre de la valeur 2
+Value 3 text|||Texte de la valeur 3
+Value 3 title|||Titre de la valeur 3
+Value 4 text|||Texte de la valeur 4
+Value 4 title|||Titre de la valeur 4
+Verified|||Vérifié
+Verified purchase|||Achat vérifié
+View|||Voir
+View Details|||Voir les détails
+View Quotation Request|||Voir la demande de devis
+View Website|||Voir le site
+View all|||Tout voir
+View sitemap|||Voir le plan du site
+We check every quotation and deliver to the agreed standard.|||Nous vérifions chaque devis et livrons selon le niveau convenu.
+We do what is right, every time.|||Nous faisons ce qui est juste, à chaque fois.
+We grow together with our customers and suppliers.|||Nous grandissons ensemble avec nos clients et nos fournisseurs.
+We identify suitable products and suppliers for your requirement.|||Nous identifions les produits et les fournisseurs adaptés à votre besoin.
+We look for better sources and faster ways to deliver.|||Nous cherchons de meilleures sources et des moyens de livraison plus rapides.
+We source|||Nous approvisionnons
+Web address (URL slug)|||Adresse web (slug d’URL)
+Website|||Site web
+Website Settings|||Paramètres du site
+Website name|||Nom du site
+Website pages|||Pages du site
+Website text|||Texte du site
+What buyers think of this product|||Ce que pensent les acheteurs de ce produit
+What customers say|||Ce que disent les clients
+What our customers say|||Ce que disent nos clients
+What we source|||Ce que nous approvisionnons
+WhatsApp|||WhatsApp
+WhatsApp Inquiry|||Demande via WhatsApp
+WhatsApp Settings|||Paramètres WhatsApp
+WhatsApp number|||Numéro WhatsApp
+WhatsApp number (country code, digits only, e.g. 2348012345678)|||Numéro WhatsApp (indicatif pays, chiffres uniquement, ex. 33612345678)
+Whether you buy a single bearing or a full year of supplies, you deal with one team.|||Que vous achetiez un seul roulement ou un an d’approvisionnement, vous n’avez affaire qu’à une seule équipe.
+Who can sign in to manage the website, and what each person is allowed to do.|||Qui peut se connecter pour gérer le site, et ce que chaque personne est autorisée à faire.
+Wholesale & Business|||Gros et entreprises
+Wholesale & Business Procurement|||Approvisionnement en gros et pour entreprises
+Wholesale & Business page|||Page Gros et entreprises
+Wholesale & Procurement|||Gros et approvisionnement
+Wholesale & business procurement|||Approvisionnement en gros et pour entreprises
+Wholesale / bulk supply|||Gros / approvisionnement en volume
+Wholesale Procurement|||Approvisionnement en gros
+Wholesale and Business Procurement | SALU DXBTZ|||Approvisionnement en gros et pour entreprises | SALU DXBTZ
+Why SALU DXBTZ|||Pourquoi SALU DXBTZ
+Why request through SALU DXBTZ|||Pourquoi passer par SALU DXBTZ
+Work with us|||Travaillez avec nous
+X link (full address)|||Lien X (adresse complète)
+Years of experience|||Années d’expérience
+Yes. Bulk and recurring supply is part of our wholesale and business procurement service. Quantities and terms are agreed for each request.|||Oui. L’approvisionnement en gros et récurrent fait partie de notre service d’approvisionnement en gros et pour entreprises. Les quantités et les conditions sont convenues pour chaque demande.
+Yes. The website shows our main categories, and we source products beyond that list. Describe what you need in the request form.|||Oui. Le site présente nos principales catégories, et nous approvisionnons des produits au-delà de cette liste. Décrivez votre besoin dans le formulaire de demande.
+Yes. You can attach a JPG, PNG or WebP image of up to 5 MB with your request.|||Oui. Vous pouvez joindre une image JPG, PNG ou WebP d’au plus 5 Mo à votre demande.
+You do not have permission to manage these photos.|||Vous n’avez pas l’autorisation de gérer ces photos.
+You do not have permission to open this page.|||Vous n’avez pas l’autorisation d’ouvrir cette page.
+You have already rated this product with this email address. Thank you for your feedback.|||Vous avez déjà noté ce produit avec cette adresse e-mail. Merci pour votre retour.
+You receive a quotation|||Vous recevez un devis
+Your comment (optional)|||Votre commentaire (facultatif)
+Your details are used only to answer your request|||Vos coordonnées servent uniquement à répondre à votre demande
+Your name|||Votre nom
+Your rating|||Votre note
+Your review|||Votre avis
+Your session expired. Please send your rating again.|||Votre session a expiré. Veuillez renvoyer votre note.
+Your session expired. Please send your review again.|||Votre session a expiré. Veuillez renvoyer votre avis.
+Your session expired. Please submit the form again.|||Votre session a expiré. Veuillez renvoyer le formulaire.
+characters (about 155 is best)|||caractères (environ 155 est idéal)
+characters recommended|||caractères recommandés
+e.g. 12500.00|||ex. 12500.00
+e.g. 200 pcs, 2 pallets per month|||ex. 200 pièces, 2 palettes par mois
+e.g. Brake pads for light commercial vehicles|||ex. Plaquettes de frein pour véhicules utilitaires légers
+e.g. Fast delivery of brake pads|||ex. Livraison rapide de plaquettes de frein
+e.g. Request a quote|||ex. Demander un devis
+e.g. Set of brake pads on a workbench|||ex. Jeu de plaquettes de frein sur un établi
+none|||aucun
+Electronics|||Électronique
+Wholesale|||Gros
+This field is required.|||Ce champ est obligatoire.
+Please write your review in at least 10 characters.|||Veuillez rédiger votre avis en au moins 10 caractères.
+Please use no more than %d characters.|||Veuillez utiliser au plus %d caractères.
+File is larger than the allowed size.|||Le fichier dépasse la taille autorisée.
+This section holds up to %d photo.|||Cette section accepte jusqu’à %d photo.
+This section holds up to %d photos.|||Cette section accepte jusqu’à %d photos.
+That photo is already in this section.|||Cette photo est déjà dans cette section.
+Replace this photo|||Remplacer cette photo
+Choose photos|||Choisir des photos
+Use this photo|||Utiliser cette photo
+Use these photos|||Utiliser ces photos
+Use this image|||Utiliser cette image
+Industrial and Automotive product|||Produit industriel et automobile
+Electronics and Technology banner|||Bannière électronique et technologie
+Electronics and Technology product|||Produit électronique et technologie
+Wholesale and Procurement banner|||Bannière gros et approvisionnement
+Wholesale & Procurement product 1|||Produit gros et approvisionnement 1
+Wholesale & Procurement product 2|||Produit gros et approvisionnement 2
+Wholesale & Procurement product 3|||Produit gros et approvisionnement 3
+Contact page photo|||Photo de la page Contact
+
+Choose language|||Choisir la langue

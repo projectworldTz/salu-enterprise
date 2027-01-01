@@ -24,14 +24,14 @@ $salu_views      = salu_feedback_public( $salu_views_page, 9 );
 			'',
 			array(
 				'eyebrow' => salu_text( 'views_eyebrow' ),
-				'title'   => get_the_title(),
+				'title'   => salu_page_label(),
 				'lead'    => salu_text( 'views_lead' ),
 				'crumbs'  => array(
 					array(
 						'label' => __( 'Home', 'salu-dxbtz' ),
 						'url'   => home_url( '/' ),
 					),
-					array( 'label' => get_the_title() ),
+					array( 'label' => salu_page_label() ),
 				),
 				'actions' => array(
 					array(

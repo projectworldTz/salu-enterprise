@@ -1,0 +1,685 @@
+%d in total|||Jumla %d
+%d%% off|||Punguzo la %d%%
+%s out of 5 stars|||Nyota %s kati ya 5
+(deleted product)|||(bidhaa iliyofutwa)
+A detailed description is not available yet. Ask us for the full details and a quotation.|||Maelezo kamili bado hayapatikani. Tuulize maelezo yote na nukuu.
+A product can have up to %d photos. Remove some photos and try again. Nothing was saved.|||Bidhaa moja inaweza kuwa na picha hadi %d. Ondoa baadhi ya picha kisha ujaribu tena. Hakuna kilichohifadhiwa.
+A simple, documented process from first request to delivery.|||Utaratibu rahisi na wa wazi kuanzia ombi la kwanza hadi kukabidhi.
+About|||Kuhusu
+About SALU DXBTZ | Sourcing Partner for Business Buyers|||Kuhusu SALU DXBTZ | Mshirika wa Kutafuta Bidhaa kwa Wanunuzi wa Biashara
+About Us|||Kuhusu Sisi
+About page|||Ukurasa wa Kuhusu
+Actions|||Vitendo
+Add a meta description. Search results show it under the title.|||Ongeza maelezo mafupi ya ukurasa (meta description). Matokeo ya utafutaji huyaonyesha chini ya kichwa.
+Add a photo, then fill in its title, description and alt text. Write each description in one or two sentences that name the product or service and explain why it matters to the buyer. "Make featured" moves a photo to the front, "Replace photo" swaps the picture and keeps its text. Removing a photo from a section does not delete it from the Media Library. Click Save for each section.|||Ongeza picha, kisha jaza kichwa, maelezo na maelezo mbadala (alt text) yake. Andika kila maelezo kwa sentensi moja au mbili zinazotaja bidhaa au huduma na kueleza kwa nini ni muhimu kwa mnunuzi. "Fanya iwe kuu" huisogeza picha mbele, "Badilisha picha" hubadilisha picha na kubakiza maandishi yake. Kuondoa picha kwenye sehemu hakufuti kwenye Maktaba ya Midia. Bofya Hifadhi kwa kila sehemu.
+Add an SEO title. Search results show it as the main blue link.|||Ongeza kichwa cha SEO. Matokeo ya utafutaji huyaonyesha kama kiungo kikuu cha bluu.
+Add or change photos|||Ongeza au badilisha picha
+Add page|||Ongeza ukurasa
+Add photo|||Ongeza picha
+Add photos|||Ongeza picha
+Add product|||Ongeza bidhaa
+Add user|||Ongeza mtumiaji
+Address|||Anwani
+Adds a noindex instruction and leaves the page out of the sitemap.|||Inaongeza maagizo ya noindex na kuacha ukurasa nje ya ramani ya tovuti (sitemap).
+Administrator|||Msimamizi
+All|||Zote
+All categories|||Makundi yote
+All products|||Bidhaa zote
+All rights reserved.|||Haki zote zimehifadhiwa.
+Allow search engines to list the website|||Ruhusu injini za utafutaji kuorodhesha tovuti
+Alt text (describes the photo for screen readers and search engines)|||Maelezo mbadala ya picha (alt text) (yanaeleza picha kwa visomaji skrini na injini za utafutaji)
+Answer 1 (leave empty to hide this item)|||Jibu 1 (acha tupu ili kuficha kipengee hiki)
+Answer 2 (leave empty to hide this item)|||Jibu 2 (acha tupu ili kuficha kipengee hiki)
+Answer 3 (leave empty to hide this item)|||Jibu 3 (acha tupu ili kuficha kipengee hiki)
+Answer 4 (leave empty to hide this item)|||Jibu 4 (acha tupu ili kuficha kipengee hiki)
+Answer 5 (leave empty to hide this item)|||Jibu 5 (acha tupu ili kuficha kipengee hiki)
+Answer 6 (leave empty to hide this item)|||Jibu 6 (acha tupu ili kuficha kipengee hiki)
+Approve|||Idhinisha
+Approved|||Imeidhinishwa
+Automotive Spare Parts|||Vipuri vya Magari
+Automotive spare parts|||Vipuri vya magari
+Availability|||Upatikanaji
+Available on order|||Inapatikana kwa oda
+Average rating|||Wastani wa ukadiriaji
+Back to home|||Rudi nyumbani
+Banner photo (wide, top of page)|||Picha ya bango (pana, juu ya ukurasa)
+Barcode, GTIN (optional)|||Msimbopau, GTIN (si lazima)
+Be the first to rate this product after you have used it.|||Kuwa wa kwanza kukadiria bidhaa hii baada ya kuitumia.
+Best at 1200 x 630 pixels. Leave empty to use the first product photo or the site logo.|||Bora iwe pikseli 1200 x 630. Acha tupu ili kutumia picha ya kwanza ya bidhaa au nembo ya tovuti.
+Brand (optional)|||Chapa (si lazima)
+Breadcrumb|||Njia ya kupitia (breadcrumb)
+Bulk and recurring supply for businesses that need dependable replenishment.|||Ugavi wa jumla na wa mara kwa mara kwa biashara zinazohitaji ujazaji wa kuaminika.
+Bulk supply and recurring procurement for businesses that buy across several categories.|||Ugavi wa jumla na ununuzi wa mara kwa mara kwa biashara zinazonunua katika makundi kadhaa.
+Bulk supply and recurring replenishment across several categories, under one account.|||Ugavi wa jumla na ujazaji wa mara kwa mara katika makundi kadhaa, chini ya akaunti moja.
+Bulk supply and recurring replenishment across several product categories under one business account. Request a wholesale quotation.|||Ugavi wa jumla na ujazaji wa mara kwa mara katika makundi kadhaa ya bidhaa chini ya akaunti moja ya biashara. Omba nukuu ya jumla.
+Business address|||Anwani ya biashara
+Business partners|||Washirika wa biashara
+Button link (optional, leave empty for the quotation page)|||Kiungo cha kitufe (si lazima, acha tupu kwa ukurasa wa nukuu)
+Button text (optional)|||Maandishi ya kitufe (si lazima)
+Call|||Piga simu
+Call to action heading|||Kichwa cha mwito wa kuchukua hatua
+Call to action text|||Maandishi ya mwito wa kuchukua hatua
+Call, email or WhatsApp us using the contact details on this website, or send a request through the quotation form.|||Tupigie simu, tutumie barua pepe au WhatsApp kwa kutumia taarifa za mawasiliano kwenye tovuti hii, au tuma ombi kupitia fomu ya nukuu.
+Can I request products that are not listed on the website?|||Je, naweza kuomba bidhaa ambazo hazipo kwenye tovuti?
+Can I upload product images with my request?|||Je, naweza kuambatisha picha za bidhaa na ombi langu?
+Canonical address (optional)|||Anwani kuu ya ukurasa (canonical) (si lazima)
+Card 1 text|||Maandishi ya kadi 1
+Card 1 title|||Kichwa cha kadi 1
+Card 2 text|||Maandishi ya kadi 2
+Card 2 title|||Kichwa cha kadi 2
+Card 3 text|||Maandishi ya kadi 3
+Card 3 title|||Kichwa cha kadi 3
+Category|||Kundi
+Category card: Electronics & Technology|||Kadi ya kundi: Elektroniki na Teknolojia
+Category card: Industrial & Automotive|||Kadi ya kundi: Viwanda na Magari
+Category card: Wholesale & Procurement|||Kadi ya kundi: Jumla na Ununuzi
+Changes saved.|||Mabadiliko yamehifadhiwa.
+Chat on WhatsApp|||Zungumza kwenye WhatsApp
+Chat with SALU DXBTZ on WhatsApp (opens in a new tab)|||Zungumza na SALU DXBTZ kwenye WhatsApp (inafunguka kwenye kichupo kipya)
+Check the link|||Kagua kiungo
+Choose a category|||Chagua kundi
+Choose sharing image|||Chagua picha ya kushiriki
+Choose the main photo. Tick Remove to take a photo off this product (it stays in the Media Library).|||Chagua picha kuu. Weka alama Ondoa ili kuondoa picha kwenye bidhaa hii (itabaki kwenye Maktaba ya Midia).
+Clear quotations, documented steps and careful handling of every requirement.|||Nukuu wazi, hatua zilizoandikwa na usimamizi makini wa kila mahitaji.
+Clear search|||Futa utafutaji
+Company|||Kampuni
+Company / name|||Kampuni / jina
+Company figures|||Takwimu za kampuni
+Company introduction photo|||Picha ya utangulizi wa kampuni
+Company profile|||Wasifu wa kampuni
+Completed|||Imekamilika
+Components|||Vipengele
+Components, connectors, power modules and test equipment for engineering and production teams.|||Vipengele, viunganishi, moduli za umeme na vifaa vya kupimia kwa timu za uhandisi na uzalishaji.
+Components, modules and technology products for engineering, production and IT teams.|||Vipengele, moduli na bidhaa za teknolojia kwa timu za uhandisi, uzalishaji na TEHAMA.
+Components, modules and test equipment for technical buyers and maintenance teams.|||Vipengele, moduli na vifaa vya kupimia kwa wanunuzi wa kiufundi na timu za matengenezo.
+Contact|||Mawasiliano
+Contact Information|||Taarifa za Mawasiliano
+Contact SALU DXBTZ to request a quotation for spare parts, electronics or wholesale supplies. Send part numbers or photos for a faster reply.|||Wasiliana na SALU DXBTZ ili kuomba nukuu ya vipuri, vifaa vya elektroniki au bidhaa za jumla. Tuma namba za vipuri au picha kwa jibu la haraka.
+Contact SALU DXBTZ | Request a Quotation|||Wasiliana na SALU DXBTZ | Omba Nukuu
+Contact Us|||Wasiliana Nasi
+Contact page|||Ukurasa wa Mawasiliano
+Contact page photo (optional, keep it small)|||Picha ya ukurasa wa mawasiliano (si lazima, iwe ndogo)
+Content|||Maudhui
+Content and quotation management|||Usimamizi wa maudhui na nukuu
+Core values|||Maadili ya msingi
+Core values heading|||Kichwa cha maadili ya msingi
+Country code and digits only, no + or spaces. Leave empty to hide the WhatsApp buttons.|||Msimbo wa nchi na tarakimu pekee, bila + wala nafasi. Acha tupu ili kuficha vitufe vya WhatsApp.
+Currency shown with prices is set in Website Settings.|||Sarafu inayoonyeshwa pamoja na bei imewekwa kwenye Mipangilio ya Tovuti.
+Currency shown with product prices|||Sarafu inayoonyeshwa pamoja na bei za bidhaa
+Current status|||Hali ya sasa
+Currently unavailable|||Kwa sasa haipatikani
+Customer Reviews|||Maoni ya Wateja
+Customer Reviews page and home page section|||Ukurasa wa Maoni ya Wateja na sehemu ya ukurasa wa nyumbani
+Customer Reviews | SALU DXBTZ|||Maoni ya Wateja | SALU DXBTZ
+Customer details|||Taarifa za mteja
+Customer ratings|||Ukadiriaji wa wateja
+Customer-focused service|||Huduma inayomlenga mteja
+Dashboard|||Dashibodi
+Date|||Tarehe
+Default description (shown in Google results)|||Maelezo ya kawaida (yanaonekana kwenye matokeo ya Google)
+Default description is set.|||Maelezo ya kawaida yamewekwa.
+Delete|||Futa
+Delete product|||Futa bidhaa
+Delete request|||Futa ombi
+Delete this product? This cannot be undone.|||Ufute bidhaa hii? Hatua hii haiwezi kutenduliwa.
+Delete this quotation request? This cannot be undone.|||Ufute ombi hili la nukuu? Hatua hii haiwezi kutenduliwa.
+Delete this review permanently?|||Ufute maoni haya kabisa?
+Describe the products, quantities and attach a photo or part number.|||Eleza bidhaa, idadi na ambatisha picha au namba ya kipuri.
+Describes the photos for screen readers and image search. Used for every photo of this product.|||Inaeleza picha kwa visomaji skrini na utafutaji wa picha. Inatumika kwa kila picha ya bidhaa hii.
+Description|||Maelezo
+Discounted price (optional)|||Bei iliyopunguzwa (si lazima)
+Display order|||Mpangilio wa kuonyesha
+Does SALU DXBTZ handle bulk procurement?|||Je, SALU DXBTZ inashughulikia ununuzi wa jumla?
+EAN-8, UPC-A (12), EAN-13 or GTIN-14: digits only.|||EAN-8, UPC-A (12), EAN-13 au GTIN-14: tarakimu pekee.
+Each new request is emailed here. This address is not shown on the website.|||Kila ombi jipya hutumwa hapa kwa barua pepe. Anwani hii haionyeshwi kwenye tovuti.
+Each photo must be a JPG, PNG or WebP file no larger than 5 MB. The product was saved without the rejected photos.|||Kila picha lazima iwe faili ya JPG, PNG au WebP isiyozidi MB 5. Bidhaa imehifadhiwa bila picha zilizokataliwa.
+Edit|||Hariri
+Edit the text, photos and layout of each page. Changes appear on the website after you click Update in the editor.|||Hariri maandishi, picha na mpangilio wa kila ukurasa. Mabadiliko yanaonekana kwenye tovuti baada ya kubofya Sasisha kwenye mhariri.
+Edit the wording on the home page, About, service and contact pages. Page titles and body text are edited under Pages.|||Hariri maneno kwenye ukurasa wa nyumbani, Kuhusu, huduma na mawasiliano. Vichwa na maandishi ya kurasa vinahaririwa chini ya Kurasa.
+Edit website pages|||Hariri kurasa za tovuti
+Edit website text|||Hariri maandishi ya tovuti
+Editor|||Mhariri
+Electronic components, connectors, power modules and test equipment for engineering and production teams. Browse prices and request a quote.|||Vipengele vya elektroniki, viunganishi, moduli za umeme na vifaa vya kupimia kwa timu za uhandisi na uzalishaji. Angalia bei na uombe nukuu.
+Electronics & Technology|||Elektroniki na Teknolojia
+Electronics & Technology page|||Ukurasa wa Elektroniki na Teknolojia
+Electronics & technology|||Elektroniki na teknolojia
+Electronics & technology procurement|||Ununuzi wa elektroniki na teknolojia
+Electronics and Technology Products | SALU DXBTZ|||Bidhaa za Elektroniki na Teknolojia | SALU DXBTZ
+Email|||Barua pepe
+Email status|||Hali ya barua pepe
+Email that receives quotation requests|||Barua pepe inayopokea maombi ya nukuu
+Email that receives quotation requests, reviews and ratings|||Barua pepe inayopokea maombi ya nukuu, maoni na ukadiriaji
+Enquiries|||Maswali
+Enter the selling price as a number, for example 12500 or 12500.50. The price is required and is shown to customers. Nothing was saved.|||Weka bei ya kuuza kama namba, kwa mfano 12500 au 12500.50. Bei inahitajika na inaonyeshwa kwa wateja. Hakuna kilichohifadhiwa.
+Equipment & technology|||Vifaa na teknolojia
+Every request sent from the website. Open a request to see its details and photo, change its status, or delete it.|||Kila ombi linalotumwa kutoka kwenye tovuti. Fungua ombi ili kuona maelezo na picha yake, kubadilisha hali yake, au kulifuta.
+Everything: settings, contact details, users and all content.|||Kila kitu: mipangilio, taarifa za mawasiliano, watumiaji na maudhui yote.
+Excellence|||Ubora
+Explore Our Services|||Gundua Huduma Zetu
+Eyebrow label|||Lebo ndogo juu ya kichwa
+Facebook link (full address)|||Kiungo cha Facebook (anwani kamili)
+Failed|||Imeshindwa
+Figure 1 (leave empty to hide)|||Takwimu 1 (acha tupu ili kuficha)
+Figure 2 (leave empty to hide)|||Takwimu 2 (acha tupu ili kuficha)
+Figure 3 (leave empty to hide)|||Takwimu 3 (acha tupu ili kuficha)
+Figure 4 (leave empty to hide)|||Takwimu 4 (acha tupu ili kuficha)
+Fill in the details customers will see. Use a blank line between paragraphs of the full description.|||Jaza taarifa ambazo wateja wataziona. Tumia mstari mmoja mtupu kati ya aya za maelezo kamili.
+Filter|||Chuja
+Filter by status|||Chuja kwa hali
+Flexible sourcing requirements|||Mahitaji ya ununuzi yanayobadilika
+Focus keyword|||Neno kuu la lengo
+Footer: social media links (a link left empty is hidden)|||Kijachini: viungo vya mitandao ya kijamii (kiungo kisichojazwa kimefichwa)
+For business buyers|||Kwa wanunuzi wa biashara
+Frequently asked questions|||Maswali yanayoulizwa mara kwa mara
+Full description|||Maelezo kamili
+Full name|||Jina kamili
+Good afternoon|||Habari ya mchana
+Good evening|||Habari ya jioni
+Good morning|||Habari ya asubuhi
+Google Search Console verification code (the content value of the meta tag only)|||Msimbo wa uthibitisho wa Google Search Console (thamani ya content ya meta tag pekee)
+Heading|||Kichwa
+Headings, introductions, service descriptions and button wording on the home page and service pages. Changes preview live before you publish.|||Vichwa, utangulizi, maelezo ya huduma na maneno ya vitufe kwenye ukurasa wa nyumbani na kurasa za huduma. Mabadiliko yanaonekana papo hapo kabla hujachapisha.
+Hello SALU DXBTZ, I would like to inquire about %1$s (%2$s).|||Habari SALU DXBTZ, ningependa kuuliza kuhusu %1$s (%2$s).
+Hello SALU DXBTZ, I would like to know more about %1$s (%2$s).|||Habari SALU DXBTZ, ningependa kujua zaidi kuhusu %1$s (%2$s).
+Hello SALU DXBTZ, I would like to request a quotation.|||Habari SALU DXBTZ, ningependa kuomba nukuu.
+Helps search engines describe the website. Each page keeps its own title and description where one is set.|||Inasaidia injini za utafutaji kuelezea tovuti. Kila ukurasa unabakiza kichwa na maelezo yake pale yalipowekwa.
+Here is how your website and quotation requests are doing today.|||Hivi ndivyo tovuti yako na maombi ya nukuu yanavyoendelea leo.
+Hero banner photo|||Picha kuu ya bango
+Hidden|||Imefichwa
+Hide this page from search engines|||Ficha ukurasa huu kwenye injini za utafutaji
+Hide this product from search engines|||Ficha bidhaa hii kwenye injini za utafutaji
+Home|||Nyumbani
+Home page|||Ukurasa wa nyumbani
+Home page: heading above approved reviews|||Ukurasa wa nyumbani: kichwa juu ya maoni yaliyoidhinishwa
+Home: call to action|||Nyumbani: mwito wa kuchukua hatua
+Home: customer testimonials (shown only when entered)|||Nyumbani: ushuhuda wa wateja (unaonyeshwa tu unapoingizwa)
+Home: frequently asked questions (an answer left empty is hidden)|||Nyumbani: maswali yanayoulizwa mara kwa mara (jibu lisilojazwa limefichwa)
+Home: hero|||Nyumbani: bango kuu
+Home: how we work|||Nyumbani: jinsi tunavyofanya kazi
+Home: service cards|||Nyumbani: kadi za huduma
+Home: statistics (shown only when figures are entered)|||Nyumbani: takwimu (zinaonyeshwa tu zinapoingizwa)
+Home: why choose SALU DXBTZ|||Nyumbani: kwa nini uchague SALU DXBTZ
+How can I contact the company?|||Ninawezaje kuwasiliana na kampuni?
+How can I request a quotation?|||Ninawezaje kuomba nukuu?
+How did the product perform?|||Bidhaa ilifanyaje kazi?
+How long does it take to receive a quotation?|||Nukuu hupokelewa baada ya muda gani?
+How we work with you|||Jinsi tunavyofanya kazi nawe
+I agree that SALU DXBTZ may contact me about this request.|||Nakubali kwamba SALU DXBTZ inaweza kuwasiliana nami kuhusu ombi hili.
+I would like a quotation for: %1$s (%2$s)|||Ningependa nukuu ya: %1$s (%2$s)
+If you bought this product from us, add the number. Our team checks it and marks your review as a verified purchase.|||Ikiwa ulinunua bidhaa hii kutoka kwetu, weka namba ya oda. Timu yetu huikagua na kuweka alama ya manunuzi yaliyothibitishwa kwenye maoni yako.
+If you write a comment, please use at least 10 characters (and no more than 1000).|||Ukiandika maoni, tafadhali tumia herufi angalau 10 (na zisizozidi 1000).
+Image|||Picha
+Include country code|||Jumuisha msimbo wa nchi
+Industrial & Automotive|||Viwanda na Magari
+Industrial & Automotive Spare Parts|||Vipuri vya Viwandani na Magari
+Industrial & Automotive page|||Ukurasa wa Viwanda na Magari
+Industrial & automotive sourcing|||Ununuzi wa viwanda na magari
+Industrial Spare Parts|||Vipuri vya Viwandani
+Industrial and Automotive Spare Parts | SALU DXBTZ|||Vipuri vya Viwandani na Magari | SALU DXBTZ
+Industrial and automotive spare parts sourced to your specification or sample: machinery, drivetrain, brake, filter and electrical parts.|||Vipuri vya viwandani na magari vinavyonunuliwa kulingana na vipimo au sampuli yako: mashine, mfumo wa kuendesha, breki, vichujio na vipuri vya umeme.
+Industrial spare parts|||Vipuri vya viwandani
+Innovation|||Ubunifu
+Inquire on WhatsApp|||Uliza kwenye WhatsApp
+Instagram link (full address)|||Kiungo cha Instagram (anwani kamili)
+Integrity|||Uadilifu
+Introduction|||Utangulizi
+It stays on the website but is left out of Google and the sitemap.|||Inabaki kwenye tovuti lakini haijumuishwi kwenye Google wala ramani ya tovuti.
+Item 1 text|||Maandishi ya kipengele 1
+Item 1 title|||Kichwa cha kipengele 1
+Item 2 text|||Maandishi ya kipengele 2
+Item 2 title|||Kichwa cha kipengele 2
+Item 3 text|||Maandishi ya kipengele 3
+Item 3 title|||Kichwa cha kipengele 3
+Item 4 text|||Maandishi ya kipengele 4
+Item 4 title|||Kichwa cha kipengele 4
+Item 5 text|||Maandishi ya kipengele 5
+Item 5 title|||Kichwa cha kipengele 5
+Item 6 text|||Maandishi ya kipengele 6
+Item 6 title|||Kichwa cha kipengele 6
+JPG, PNG or WebP, up to %d MB. Please re-attach the image if you resubmit.|||JPG, PNG au WebP, hadi MB %d. Tafadhali ambatisha tena picha ukituma tena.
+JPG, PNG or WebP, up to 5 MB each. Up to %d photos per product.|||JPG, PNG au WebP, hadi MB 5 kila moja. Hadi picha %d kwa kila bidhaa.
+Kept private. One rating per product for each email address.|||Imehifadhiwa kwa siri. Ukadiriaji mmoja kwa kila bidhaa kwa kila barua pepe.
+Kept private. We use it only to reply to you.|||Imehifadhiwa kwa siri. Tunaitumia tu kukujibu.
+Key features|||Sifa kuu
+Label 1|||Lebo 1
+Label 2|||Lebo 2
+Label 3|||Lebo 3
+Label 4|||Lebo 4
+Language|||Lugha
+Learn More|||Jifunze Zaidi
+Learn who SALU DXBTZ is, how we source spare parts, electronics and wholesale supplies, and how we work with business customers.|||Jifunze SALU DXBTZ ni nani, jinavyonunua vipuri, vifaa vya elektroniki na bidhaa za jumla, na jinavyofanya kazi na wateja wa biashara.
+Leave a field empty and it stays hidden on the website.|||Acha sehemu tupu nayo itabaki imefichwa kwenye tovuti.
+Leave a field empty to use the default shown in grey. These fields control how the page appears in Google and when it is shared.|||Acha sehemu tupu ili kutumia chaguo-msingi linaloonyeshwa kwa kijivu. Sehemu hizi zinaamua ukurasa unavyoonekana Google na unaposhirikiwa.
+Leave a field empty to use the product name, short description and photos.|||Acha sehemu tupu ili kutumia jina la bidhaa, maelezo mafupi na picha.
+Leave this field empty|||Acha sehemu hii tupu
+Limited stock|||Hisa chache
+Linkedin link (full address)|||Kiungo cha LinkedIn (anwani kamili)
+List 1 heading|||Kichwa cha orodha 1
+List 1 items (one per line)|||Vipengee vya orodha 1 (kimoja kila mstari)
+List 2 heading|||Kichwa cha orodha 2
+List 2 items (one per line)|||Vipengee vya orodha 2 (kimoja kila mstari)
+Logout|||Toka
+Lower-case words with hyphens, for example dell-latitude-5420. The old address redirects to the new one.|||Maneno kwa herufi ndogo yaliyotenganishwa kwa kistari, kwa mfano dell-latitude-5420. Anwani ya zamani itaelekezwa kwenye mpya.
+Machinery, drivetrain, brake, filter and electrical parts, sourced to your specification or sample.|||Mashine, mfumo wa kuendesha, breki, vichujio na vipuri vya umeme, vinavyonunuliwa kulingana na vipimo au sampuli yako.
+Main photo|||Picha kuu
+Main photo beside the company text|||Picha kuu pembeni mwa maandishi ya kampuni
+Manage Pages|||Simamia Kurasa
+Management|||Usimamizi
+Management sections|||Sehemu za usimamizi
+Mark verified purchase|||Weka alama ya manunuzi yaliyothibitishwa
+Material: Ceramic\nWeight: 1.2 kg\nCompatibility: Toyota Hilux 2015-2020|||Nyenzo: Kauri\nUzito: kg 1.2\nInaoana na: Toyota Hilux 2015-2020
+Media Library|||Maktaba ya Midia
+Menu|||Menyu
+Meta description|||Maelezo ya ukurasa (meta description)
+Missing price: hidden from the website|||Bei haipo: imefichwa kwenye tovuti
+Model number (MPN, optional)|||Namba ya modeli (MPN, si lazima)
+More photos|||Picha zaidi
+Move down|||Sogeza chini
+Move up|||Sogeza juu
+Must be lower than the price.|||Lazima iwe chini ya bei.
+Name|||Jina
+Name, company, email or part number|||Jina, kampuni, barua pepe au namba ya kipuri
+Name, email, comment or order number|||Jina, barua pepe, maoni au namba ya oda
+Name, email, subject or text|||Jina, barua pepe, mada au maandishi
+Need a part quoted today?|||Unahitaji kipuri kinukuliwe leo?
+New product|||Bidhaa mpya
+Next|||Ifuatayo
+No category|||Hakuna kundi
+No comment was written.|||Hakuna maoni yaliyoandikwa.
+No default description yet.|||Bado hakuna maelezo ya kawaida.
+No name|||Hakuna jina
+No number saved. The WhatsApp buttons are hidden on the website.|||Hakuna namba iliyohifadhiwa. Vitufe vya WhatsApp vimefichwa kwenye tovuti.
+No photo was attached to this request.|||Hakuna picha iliyoambatishwa na ombi hili.
+No photo yet. This part of the website shows only text until you add one.|||Bado hakuna picha. Sehemu hii ya tovuti inaonyesha maandishi tu mpaka uongeze picha.
+No photos yet. Add at least one so the product shows in listings.|||Bado hakuna picha. Ongeza angalau moja ili bidhaa ionekane kwenye orodha.
+No products match these filters. Add a product to show it on the website.|||Hakuna bidhaa zinazolingana na vichujio hivi. Ongeza bidhaa ili ionyeshwe kwenye tovuti.
+No products match your search. Try another word, or send us the product you need and we will source it.|||Hakuna bidhaa zinazolingana na utafutaji wako. Jaribu neno lingine, au tutumie bidhaa unayohitaji nasi tutaitafuta.
+No products yet.|||Bado hakuna bidhaa.
+No quotation requests match these filters.|||Hakuna maombi ya nukuu yanayolingana na vichujio hivi.
+No quotation requests yet. New requests from the website appear here.|||Bado hakuna maombi ya nukuu. Maombi mapya kutoka kwenye tovuti yanaonekana hapa.
+No ratings yet|||Bado hakuna ukadiriaji
+No ratings yet.|||Bado hakuna ukadiriaji.
+No reviews have been published yet. Be the first to share your experience.|||Bado hakuna maoni yaliyochapishwa. Kuwa wa kwanza kushiriki uzoefu wako.
+No reviews have been published yet. Be the first to share yours.|||Bado hakuna maoni yaliyochapishwa. Kuwa wa kwanza kushiriki yako.
+No reviews match these filters.|||Hakuna maoni yanayolingana na vichujio hivi.
+No social sharing image. Choose one so shared links show a picture.|||Hakuna picha ya kushiriki mitandaoni. Chagua moja ili viungo vilivyoshirikiwa vionyeshe picha.
+Not allowed|||Hairuhusiwi
+Not recorded|||Haijarekodiwa
+Nothing found.|||Hakuna kilichopatikana.
+On website|||Kwenye tovuti
+Once you approve, we confirm the order and coordinate delivery.|||Ukishaidhinisha, tunathibitisha oda na kupanga usafirishaji.
+One feature per line.|||Sifa moja kwa kila mstari.
+One of the email addresses is not valid. Nothing was saved.|||Mojawapo ya anwani za barua pepe si sahihi. Hakuna kilichohifadhiwa.
+One or two sentences: what it is and who it is for.|||Sentensi moja au mbili: ni nini na ni kwa ajili ya nani.
+One or two sentences: what it is, who it is for, and why it matters to the buyer.|||Sentensi moja au mbili: ni nini, ni kwa ajili ya nani, na kwa nini ni muhimu kwa mnunuzi.
+One per line, as "Name: value".|||Kimoja kwa kila mstari, kama "Jina: thamani".
+One point of contact from your first request to the final quotation.|||Mtu mmoja wa mawasiliano kuanzia ombi lako la kwanza hadi nukuu ya mwisho.
+One request, one point of contact|||Ombi moja, mtu mmoja wa mawasiliano
+Only for duplicate pages. Must be an address on this website. Leave empty to use this page’s address.|||Kwa kurasa zinazofanana pekee. Lazima iwe anwani kwenye tovuti hii. Acha tupu ili kutumia anwani ya ukurasa huu.
+Open|||Fungua
+Open WhatsApp|||Fungua WhatsApp
+Open in WhatsApp|||Fungua kwenye WhatsApp
+Order and delivery|||Oda na usafirishaji
+Order number given: %s|||Namba ya oda uliyotoa: %s
+Order or invoice number (optional)|||Namba ya oda au ankara (si lazima)
+Other / not sure|||Nyingine / sina uhakika
+Our contact information|||Taarifa zetu za mawasiliano
+Our services|||Huduma zetu
+Overview|||Muhtasari
+Page|||Ukurasa
+Page Images|||Picha za Kurasa
+Page SEO|||SEO ya Ukurasa
+Page introduction|||Utangulizi wa ukurasa
+Page label (small text above the heading)|||Lebo ya ukurasa (maandishi madogo juu ya kichwa)
+Page not found|||Ukurasa haupatikani
+Pages of products|||Kurasa za bidhaa
+Pages of requests|||Kurasa za maombi
+Pages of reviews|||Kurasa za maoni
+Pages, photos and quotation requests. Cannot change settings or users.|||Kurasa, picha na maombi ya nukuu. Haziwezi kubadilisha mipangilio au watumiaji.
+Part numbers, brand, specifications, or a description of what you need|||Namba za vipuri, chapa, vipimo, au maelezo ya unachohitaji
+Partner and brand logos (the section is hidden while empty)|||Nembo za washirika na chapa (sehemu hii imefichwa ikiwa tupu)
+Partners and brands|||Washirika na chapa
+Partnership|||Ushirikiano
+Pending|||Inasubiri
+Pending requests|||Maombi yanayosubiri
+Phone|||Simu
+Photo|||Picha
+Photo ALT text|||Maandishi mbadala ya picha (ALT)
+Photo cards|||Kadi za picha
+Photos|||Picha
+Please choose a category. Nothing was saved.|||Tafadhali chagua kundi. Hakuna kilichohifadhiwa.
+Please choose a rating from 1 to 5 stars.|||Tafadhali chagua ukadiriaji wa nyota 1 hadi 5.
+Please choose a valid availability. Nothing was saved.|||Tafadhali chagua upatikanaji sahihi. Hakuna kilichohifadhiwa.
+Please complete all required fields.|||Tafadhali jaza sehemu zote zinazohitajika.
+Please confirm that we may contact you about this request.|||Tafadhali thibitisha kwamba tunaweza kuwasiliana nawe kuhusu ombi hili.
+Please enter a product name of at least 2 characters. Nothing was saved.|||Tafadhali weka jina la bidhaa la herufi angalau 2. Hakuna kilichohifadhiwa.
+Please enter a subject (at least 3 characters).|||Tafadhali weka mada (herufi angalau 3).
+Please enter a valid email address.|||Tafadhali weka anwani sahihi ya barua pepe.
+Please enter your name (at least 2 characters).|||Tafadhali weka jina lako (herufi angalau 2).
+Please write your review in at least 10 characters (and no more than 2000).|||Tafadhali andika maoni yako kwa herufi angalau 10 (na zisizozidi 2000).
+Previous|||Iliyotangulia
+Price|||Bei
+Price %s.|||Bei %s.
+Price (%s)|||Bei (%s)
+Price and availability|||Bei na upatikanaji
+Pricing and availability are sent to you by email or WhatsApp.|||Bei na upatikanaji hutumwa kwako kwa barua pepe au WhatsApp.
+Primary|||Kuu
+Primary menu|||Menyu kuu
+Privacy Policy|||Sera ya Faragha
+Process|||Mchakato
+Processing|||Inashughulikiwa
+Procurement projects|||Miradi ya ununuzi
+Procurement services|||Huduma za ununuzi
+Product|||Bidhaa
+Product & photo entries|||Maingizo ya bidhaa na picha
+Product Reviews|||Maoni ya Bidhaa
+Product Sourcing|||Ununuzi wa Bidhaa
+Product categories|||Makundi ya bidhaa
+Product category|||Kundi la bidhaa
+Product details|||Maelezo ya bidhaa
+Product details or part numbers|||Maelezo ya bidhaa au namba za vipuri
+Product image|||Picha ya bidhaa
+Product image (optional)|||Picha ya bidhaa (si lazima)
+Product name|||Jina la bidhaa
+Product name or description|||Jina au maelezo ya bidhaa
+Product photo sent by the customer|||Picha ya bidhaa iliyotumwa na mteja
+Products|||Bidhaa
+Products supplied|||Bidhaa tunazotoa
+Professional business support|||Msaada wa kitaalamu wa biashara
+Public business address|||Anwani ya umma ya biashara
+Public email address|||Anwani ya umma ya barua pepe
+Public phone number|||Namba ya umma ya simu
+Quantity|||Idadi
+Quantity / volume|||Idadi / ujazo
+Question 1|||Swali 1
+Question 2|||Swali 2
+Question 3|||Swali 3
+Question 4|||Swali 4
+Question 5|||Swali 5
+Question 6|||Swali 6
+Quick actions|||Vitendo vya haraka
+Quick links|||Viungo vya haraka
+Quotation Request|||Ombi la Nukuu
+Quotation Requests|||Maombi ya Nukuu
+Quotation request|||Ombi la nukuu
+Quotation requests|||Maombi ya nukuu
+Quotation requests received per day over the last 14 days|||Maombi ya nukuu yaliyopokelewa kila siku katika siku 14 zilizopita
+Quotation sent in writing by email or WhatsApp|||Nukuu iliyotumwa kwa maandishi kwa barua pepe au WhatsApp
+Quote Requests|||Maombi ya Nukuu
+Rate this product|||Kadiria bidhaa hii
+Ratings|||Ukadiriaji
+Ratings by number of stars|||Ukadiriaji kwa idadi ya nyota
+Read more reviews|||Soma maoni zaidi
+Read what business customers say about SALU DXBTZ, and share your own review of our products and service.|||Soma wateja wa biashara wanavyosema kuhusu SALU DXBTZ, na ushiriki maoni yako kuhusu bidhaa na huduma zetu.
+Ready to order or need a quotation?|||Uko tayari kuagiza au unahitaji nukuu?
+Received|||Imepokelewa
+Recent enquiries|||Maswali ya hivi karibuni
+Recently updated pages|||Kurasa zilizosasishwa hivi karibuni
+Reject|||Kataa
+Rejected|||Imekataliwa
+Remove|||Ondoa
+Remove from section|||Ondoa kwenye sehemu
+Remove verified mark|||Ondoa alama ya kuthibitishwa
+Removes the product and its details from the website. Its photos stay in the Media Library.|||Huondoa bidhaa na maelezo yake kwenye tovuti. Picha zake zinabaki kwenye Maktaba ya Midia.
+Removes this request from the list. The photo stays in the Media Library.|||Huondoa ombi hili kwenye orodha. Picha inabaki kwenye Maktaba ya Midia.
+Replace photo|||Badilisha picha
+Reply by email|||Jibu kwa barua pepe
+Request|||Ombi
+Request a Quotation|||Omba Nukuu
+Request a Quote|||Omba Nukuu
+Request a quotation|||Omba nukuu
+Request a quotation or order online from SALU DXBTZ.|||Omba nukuu au oda mtandaoni kutoka SALU DXBTZ.
+Request details|||Maelezo ya ombi
+Request from %1$s (%2$s)|||Ombi kutoka kwa %1$s (%2$s)
+Requester|||Mwombaji
+Requests, last 14 days|||Maombi, siku 14 zilizopita
+Required. Shown to customers on the website and in the listing.|||Inahitajika. Inaonyeshwa kwa wateja kwenye tovuti na kwenye orodha.
+Review pending requests|||Kagua maombi yanayosubiri
+Reviews from customers about our products, service and delivery.|||Maoni kutoka kwa wateja kuhusu bidhaa, huduma na usafirishaji wetu.
+Reviews sent by customers. Only approved reviews appear on the website. Email addresses are never shown publicly.|||Maoni yaliyotumwa na wateja. Maoni yaliyoidhinishwa pekee ndiyo yanaonekana kwenye tovuti. Anwani za barua pepe hazionyeshwi hadharani kamwe.
+Role|||Wajibu
+SALU Console|||Kiolesura cha SALU
+SALU Contact & WhatsApp|||Mawasiliano ya SALU na WhatsApp
+SALU DXBTZ is a sourcing and procurement partner for industrial, automotive, electronics and wholesale buyers.|||SALU DXBTZ ni mshirika wa ununuzi kwa wanunuzi wa viwanda, magari, elektroniki na jumla.
+SALU DXBTZ management|||Usimamizi wa SALU DXBTZ
+SALU DXBTZ sources industrial and automotive spare parts, electronics and technology products, and wholesale supplies for business buyers. Request a quotation online.|||SALU DXBTZ hununua vipuri vya viwandani na magari, bidhaa za elektroniki na teknolojia, na bidhaa za jumla kwa wanunuzi wa biashara. Omba nukuu mtandaoni.
+SALU DXBTZ | Industrial, Automotive and Electronics Parts Sourcing|||SALU DXBTZ | Ununuzi wa Vipuri vya Viwandani, Magari na Elektroniki
+SALU Website Content|||Maudhui ya Tovuti ya SALU
+SALU management menu|||Menyu ya usimamizi ya SALU
+SEO|||SEO
+SEO Settings|||Mipangilio ya SEO
+SEO title|||Kichwa cha SEO
+SEO: %s|||SEO: %s
+SKU (optional)|||SKU (si lazima)
+Save|||Hifadhi
+Save SEO|||Hifadhi SEO
+Save changes|||Hifadhi mabadiliko
+Save product|||Hifadhi bidhaa
+Save status|||Hifadhi hali
+Saved. The website has been updated.|||Imehifadhiwa. Tovuti imesasishwa.
+Search and sharing|||Utafutaji na ushiriki
+Search by name or description|||Tafuta kwa jina au maelezo
+Search engine status|||Hali ya injini ya utafutaji
+Search engines are allowed to list the site.|||Injini za utafutaji zinaruhusiwa kuorodhesha tovuti.
+Search engines are blocked from listing the site.|||Injini za utafutaji zimezuiwa kuorodhesha tovuti.
+Search products|||Tafuta bidhaa
+Search requests|||Tafuta maombi
+Search reviews|||Tafuta maoni
+Send a part number, a photo or a full list. We work with the detail you have.|||Tuma namba ya kipuri, picha au orodha kamili. Tunafanya kazi kwa maelezo uliyonayo.
+Send my review|||Tuma maoni yangu
+Send part numbers, specifications or a photo|||Tuma namba za vipuri, vipimo au picha
+Send request|||Tuma ombi
+Send us the quantity and your delivery location. We will reply with a written quotation.|||Tutumie idadi na mahali pa kupelekwa. Tutakujibu kwa nukuu ya maandishi.
+Send us your part list or a product photo. We source, quote and coordinate supply for business buyers, in one place.|||Tutumie orodha ya vipuri au picha ya bidhaa. Tunanunua, tunanukuu na kuratibu ugavi kwa wanunuzi wa biashara, mahali pamoja.
+Send us your requirement|||Tutumie mahitaji yako
+Send your request|||Tuma ombi lako
+Sent|||Imetumwa
+Settings|||Mipangilio
+Share description (optional)|||Maelezo ya kushiriki (si lazima)
+Share title (optional)|||Kichwa cha kushiriki (si lazima)
+Share your experience after using the product. No account is needed. Your name and comment appear once our team has approved them. Your email address is never shown.|||Shiriki uzoefu wako baada ya kutumia bidhaa. Hauhitaji akaunti. Jina lako na maoni yako yanaonekana timu yetu ikishayaidhinisha. Anwani yako ya barua pepe haionyeshwi kamwe.
+Share your experience, suggestion or feedback.|||Shiriki uzoefu, pendekezo au maoni yako.
+Share your part list, quantities and a product photo. We will come back with a quotation.|||Shiriki orodha yako ya vipuri, idadi na picha ya bidhaa. Tutarudi kwako na nukuu.
+Share your review|||Shiriki maoni yako
+Shared: service page call to action|||Pamoja: mwito wa kuchukua hatua wa ukurasa wa huduma
+Short description (shown in listings)|||Maelezo mafupi (yanaonyeshwa kwenye orodha)
+Short tagline|||Kauli fupi
+Show this product on the website|||Onyesha bidhaa hii kwenye tovuti
+Shown|||Imeonyeshwa
+Shown in the footer and on the Contact page. Leave a field empty to hide it on the website.|||Inaonyeshwa kwenye kijachini na ukurasa wa Mawasiliano. Acha sehemu tupu ili kuificha kwenye tovuti.
+Shown on the product details page. Leave a blank line between paragraphs.|||Inaonyeshwa kwenye ukurasa wa maelezo ya bidhaa. Acha mstari mmoja mtupu kati ya aya.
+Site name and tagline|||Jina la tovuti na kauli fupi
+Sitemap is generated automatically by WordPress.|||Ramani ya tovuti hutengenezwa kiotomatiki na WordPress.
+Skip to content|||Ruka hadi maudhui
+Smaller numbers appear first. Products with the same number are listed by name.|||Namba ndogo huonekana kwanza. Bidhaa zenye namba sawa hupangwa kwa jina.
+Social media|||Mitandao ya kijamii
+Social sharing|||Ushiriki mitandaoni
+Some photos could not be uploaded. Please try again. The product was saved.|||Baadhi ya picha hazikuweza kupakiwa. Tafadhali jaribu tena. Bidhaa imehifadhiwa.
+Something went wrong. Please try again, or contact us on WhatsApp.|||Kuna hitilafu. Tafadhali jaribu tena, au tuwasiliane kwenye WhatsApp.
+Sourcing for industrial, automotive and electronics parts|||Ununuzi wa vipuri vya viwandani, magari na elektroniki
+Sourcing you can rely on|||Ununuzi unaoweza kuutegemea
+Sourcing · Procurement · Supply|||Ununuzi · Manunuzi · Ugavi
+Spare parts for machinery, production lines and vehicles, sourced against your part numbers.|||Vipuri vya mashine, mistari ya uzalishaji na magari, vinavyonunuliwa kwa kulinganisha na namba zako za vipuri.
+Spare parts for machinery, production lines and vehicles, sourced to your specification.|||Vipuri vya mashine, mistari ya uzalishaji na magari, vinavyonunuliwa kulingana na vipimo vyako.
+Specifications|||Vipimo
+Specifications are provided on request.|||Vipimo vinapatikana unapoomba.
+Star ratings and comments from customers. Only approved reviews appear on product pages. Mark a review as a verified purchase only after you have checked the order number.|||Ukadiriaji wa nyota na maoni kutoka kwa wateja. Maoni yaliyoidhinishwa pekee ndiyo yanaonekana kwenye kurasa za bidhaa. Weka alama ya manunuzi yaliyothibitishwa baada ya kukagua namba ya oda.
+Status|||Hali
+Status updated.|||Hali imesasishwa.
+Step 1 text|||Maandishi ya hatua 1
+Step 1 title|||Kichwa cha hatua 1
+Step 2 text|||Maandishi ya hatua 2
+Step 2 title|||Kichwa cha hatua 2
+Step 3 text|||Maandishi ya hatua 3
+Step 3 title|||Kichwa cha hatua 3
+Step 4 text|||Maandishi ya hatua 4
+Step 4 title|||Kichwa cha hatua 4
+Subject|||Mada
+Submit my rating|||Tuma ukadiriaji wangu
+Team|||Timu
+Tell us about your experience, suggestions or feedback. No account is needed. Your name and subject appear with your review once it is approved. Your email address is never shown.|||Tuambie kuhusu uzoefu, pendekezo au maoni yako. Hauhitaji akaunti. Jina lako na mada vinaonekana pamoja na maoni yako yakishaidhinishwa. Anwani yako ya barua pepe haionyeshwi kamwe.
+Tell us what you need and we will get back to you.|||Tuambie unachohitaji nasi tutakujibu.
+Tell us what you need. Include part numbers or a photo where you can, and we will reply with a quotation.|||Tuambie unachohitaji. Weka namba za vipuri au picha pale unapoweza, nasi tutakujibu kwa nukuu.
+Tell us what you need. It takes a few minutes.|||Tuambie unachohitaji. Inachukua dakika chache.
+Tell us what you think of our products, service and delivery. Your review helps other buyers, and it helps us improve.|||Tuambie unavyofikiri kuhusu bidhaa, huduma na usafirishaji wetu. Maoni yako yanawasaidia wanunuzi wengine, na yanatusaidia kuboresha.
+Terms and Conditions|||Sheria na Masharti
+Testimonial 1 company (optional)|||Kampuni ya ushuhuda 1 (si lazima)
+Testimonial 1 name (only with permission)|||Jina la ushuhuda 1 (kwa ruhusa pekee)
+Testimonial 1 quote (leave empty to hide)|||Nukuu ya ushuhuda 1 (acha tupu ili kuficha)
+Testimonial 2 company (optional)|||Kampuni ya ushuhuda 2 (si lazima)
+Testimonial 2 name (only with permission)|||Jina la ushuhuda 2 (kwa ruhusa pekee)
+Testimonial 2 quote (leave empty to hide)|||Nukuu ya ushuhuda 2 (acha tupu ili kuficha)
+Testimonial 3 company (optional)|||Kampuni ya ushuhuda 3 (si lazima)
+Testimonial 3 name (only with permission)|||Jina la ushuhuda 3 (kwa ruhusa pekee)
+Testimonial 3 quote (leave empty to hide)|||Nukuu ya ushuhuda 3 (acha tupu ili kuficha)
+Text|||Maandishi
+Thank you for your rating. It will appear on this page once our team has approved it.|||Asante kwa ukadiriaji wako. Utaonekana kwenye ukurasa huu timu yetu ikishauidhinisha.
+Thank you. Your request has been received. Our team will contact you by email.|||Asante. Ombi lako limepokelewa. Timu yetu itawasiliana nawe kwa barua pepe.
+Thank you. Your review has been received. It will appear on this page once our team has approved it.|||Asante. Maoni yako yamepokelewa. Yataonekana kwenye ukurasa huu timu yetu ikishayaidhinisha.
+That product no longer exists.|||Bidhaa hiyo haipo tena.
+That quotation request no longer exists.|||Ombi hilo la nukuu halipo tena.
+That review no longer exists.|||Maoni hayo hayapo tena.
+That status is not allowed. Nothing was changed.|||Hali hiyo hairuhusiwi. Hakuna kilichobadilishwa.
+That status is not allowed. Nothing was saved.|||Hali hiyo hairuhusiwi. Hakuna kilichohifadhiwa.
+The SEO title is longer than %d characters and may be cut off in search results.|||Kichwa cha SEO ni kirefu kuliko herufi %d na huenda kikakatwa kwenye matokeo ya utafutaji.
+The WhatsApp button on every page and on the Contact page opens a chat with this number.|||Kitufe cha WhatsApp kwenye kila ukurasa na ukurasa wa Mawasiliano hufungua mazungumzo na namba hii.
+The barcode (GTIN) must contain only digits: 8, 12, 13 or 14 of them. Leave it empty if you do not have one. Nothing was saved.|||Msimbopau (GTIN) lazima uwe na tarakimu pekee: 8, 12, 13 au 14. Acha tupu ikiwa huna. Hakuna kilichohifadhiwa.
+The currency code must be 3 letters, for example USD or TZS. Nothing was saved.|||Msimbo wa sarafu lazima uwe herufi 3, kwa mfano USD au TZS. Hakuna kilichohifadhiwa.
+The focus keyword does not appear in the SEO title or meta description. Use it naturally in one of them.|||Neno kuu halipatikani kwenye kichwa cha SEO wala maelezo ya ukurasa. Litumie kwa kawaida katika mojawapo.
+The image could not be uploaded. Please try again.|||Picha haikuweza kupakiwa. Tafadhali jaribu tena.
+The main phrase this page should rank for. Used only for the recommendations below.|||Maneno makuu ambayo ukurasa huu unapaswa kuorodheshwa kwayo. Yanatumika kwa mapendekezo hapa chini pekee.
+The meta description is longer than %d characters and may be cut off.|||Maelezo ya ukurasa ni marefu kuliko herufi %d na huenda yakakatwa.
+The meta description is short. Aim for about 120 to 160 characters.|||Maelezo ya ukurasa ni mafupi. Lenga herufi 120 hadi 160 hivi.
+The name and short description of the website, and the wording of its pages.|||Jina na maelezo mafupi ya tovuti, pamoja na maneno ya kurasa zake.
+The order number is too long. Please use up to 60 characters.|||Namba ya oda ni ndefu mno. Tafadhali tumia herufi hadi 60.
+The page you are looking for does not exist or has moved.|||Ukurasa unaotafuta haupo au umehamishwa.
+The product could not be saved. Please try again.|||Bidhaa haikuweza kuhifadhiwa. Tafadhali jaribu tena.
+The product has been saved.|||Bidhaa imehifadhiwa.
+The product image must be a JPG, PNG or WebP file no larger than 5 MB.|||Picha ya bidhaa lazima iwe faili ya JPG, PNG au WebP isiyozidi MB 5.
+The product was deleted. Its photos remain in the Media Library.|||Bidhaa imefutwa. Picha zake zinabaki kwenye Maktaba ya Midia.
+The products shown in each service category, with their photos, prices, availability and details. Hidden products stay saved but are not shown on the website.|||Bidhaa zinazoonyeshwa kwenye kila kundi la huduma, pamoja na picha, bei, upatikanaji na maelezo yake. Bidhaa zilizofichwa zinabaki zimehifadhiwa lakini hazionyeshwi kwenye tovuti.
+The quotation request was deleted.|||Ombi la nukuu limefutwa.
+The review is marked as a verified purchase.|||Maoni yamewekwa alama ya manunuzi yaliyothibitishwa.
+The review was deleted.|||Maoni yamefutwa.
+The review was updated. Approved reviews appear on the product page.|||Maoni yamesasishwa. Maoni yaliyoidhinishwa yanaonekana kwenye ukurasa wa bidhaa.
+The review was updated. Approved reviews appear on the website.|||Maoni yamesasishwa. Maoni yaliyoidhinishwa yanaonekana kwenye tovuti.
+The sale price must be a number, lower than the regular price, and needs a regular price. Nothing was saved.|||Bei ya punguzo lazima iwe namba, iwe chini ya bei ya kawaida, na inahitaji bei ya kawaida. Hakuna kilichohifadhiwa.
+The verified purchase mark was removed.|||Alama ya manunuzi yaliyothibitishwa imeondolewa.
+This is what visitors open when they tap WhatsApp:|||Hivi ndivyo wageni wanavyofungua wanapogusa WhatsApp:
+This product cannot be rated right now.|||Bidhaa hii haiwezi kukadiriwa kwa sasa.
+Three areas, one point of contact|||Maeneo matatu, mtu mmoja wa mawasiliano
+Three letters, for example TZS or USD.|||Herufi tatu, kwa mfano TZS au USD.
+Title|||Kichwa
+To requester|||Kwa mwombaji
+To team|||Kwa timu
+To the customer|||Kwa mteja
+To the team|||Kwa timu
+Toggle menu|||Fungua au funga menyu
+Too many messages were sent from your connection. Please wait a few minutes and try again.|||Ujumbe mwingi umetumwa kutoka kwenye muunganisho wako. Tafadhali subiri dakika chache kisha ujaribu tena.
+Too many requests. Please wait a few minutes and try again.|||Maombi mengi mno. Tafadhali subiri dakika chache kisha ujaribu tena.
+Turn off only while the site is being built. Keep it on for the live website.|||Zima tu wakati tovuti inajengwa. Iwashe kwa tovuti iliyo hai.
+Unknown section.|||Sehemu isiyojulikana.
+Untick to hide it while you prepare it.|||Ondoa alama ili kuificha wakati unaiandaa.
+Update contact details|||Sasisha taarifa za mawasiliano
+Use the Request a Quotation form on this website, or message us on WhatsApp. Include the product name or part number, the quantity and a photo if you have one.|||Tumia fomu ya Omba Nukuu kwenye tovuti hii, au tutumie ujumbe kwenye WhatsApp. Jumuisha jina la bidhaa au namba ya kipuri, idadi na picha ikiwa unayo.
+Users & Permissions|||Watumiaji na Ruhusa
+Value 1 text|||Maandishi ya thamani 1
+Value 1 title|||Kichwa cha thamani 1
+Value 2 text|||Maandishi ya thamani 2
+Value 2 title|||Kichwa cha thamani 2
+Value 3 text|||Maandishi ya thamani 3
+Value 3 title|||Kichwa cha thamani 3
+Value 4 text|||Maandishi ya thamani 4
+Value 4 title|||Kichwa cha thamani 4
+Verified|||Imethibitishwa
+Verified purchase|||Manunuzi yaliyothibitishwa
+View|||Tazama
+View Details|||Tazama Maelezo
+View Quotation Request|||Tazama Ombi la Nukuu
+View Website|||Tazama Tovuti
+View all|||Tazama zote
+View sitemap|||Tazama ramani ya tovuti
+We check every quotation and deliver to the agreed standard.|||Tunakagua kila nukuu na kukabidhi kwa kiwango kilichokubaliwa.
+We do what is right, every time.|||Tunafanya yaliyo sahihi, kila mara.
+We grow together with our customers and suppliers.|||Tunakua pamoja na wateja wetu na wasambazaji wetu.
+We identify suitable products and suppliers for your requirement.|||Tunatambua bidhaa na wasambazaji wanaofaa kwa mahitaji yako.
+We look for better sources and faster ways to deliver.|||Tunatafuta vyanzo bora na njia za haraka zaidi za kukabidhi.
+We source|||Tunanunua
+Web address (URL slug)|||Anwani ya wavuti (URL slug)
+Website|||Tovuti
+Website Settings|||Mipangilio ya Tovuti
+Website name|||Jina la tovuti
+Website pages|||Kurasa za tovuti
+Website text|||Maandishi ya tovuti
+What buyers think of this product|||Wanunuzi wanasemaje kuhusu bidhaa hii
+What customers say|||Wateja wanasema nini
+What our customers say|||Wateja wetu wanasema nini
+What we source|||Tunachonunua
+WhatsApp|||WhatsApp
+WhatsApp Inquiry|||Swali kupitia WhatsApp
+WhatsApp Settings|||Mipangilio ya WhatsApp
+WhatsApp number|||Namba ya WhatsApp
+WhatsApp number (country code, digits only, e.g. 2348012345678)|||Namba ya WhatsApp (msimbo wa nchi, tarakimu pekee, k.m. 255712345678)
+Whether you buy a single bearing or a full year of supplies, you deal with one team.|||Iwe unanunua fani moja au ugavi wa mwaka mzima, unashughulika na timu moja.
+Who can sign in to manage the website, and what each person is allowed to do.|||Ni nani anayeweza kuingia kusimamia tovuti, na kila mtu anaruhusiwa kufanya nini.
+Wholesale & Business|||Jumla na Biashara
+Wholesale & Business Procurement|||Ununuzi wa Jumla na Biashara
+Wholesale & Business page|||Ukurasa wa Jumla na Biashara
+Wholesale & Procurement|||Jumla na Ununuzi
+Wholesale & business procurement|||Ununuzi wa jumla na biashara
+Wholesale / bulk supply|||Jumla / ugavi wa wingi
+Wholesale Procurement|||Ununuzi wa Jumla
+Wholesale and Business Procurement | SALU DXBTZ|||Ununuzi wa Jumla na Biashara | SALU DXBTZ
+Why SALU DXBTZ|||Kwa nini SALU DXBTZ
+Why request through SALU DXBTZ|||Kwa nini uombe kupitia SALU DXBTZ
+Work with us|||Fanya kazi nasi
+X link (full address)|||Kiungo cha X (anwani kamili)
+Years of experience|||Miaka ya uzoefu
+Yes. Bulk and recurring supply is part of our wholesale and business procurement service. Quantities and terms are agreed for each request.|||Ndiyo. Ugavi wa wingi na wa mara kwa mara ni sehemu ya huduma yetu ya ununuzi wa jumla na biashara. Idadi na masharti hukubaliwa kwa kila ombi.
+Yes. The website shows our main categories, and we source products beyond that list. Describe what you need in the request form.|||Ndiyo. Tovuti inaonyesha makundi yetu makuu, na tunanunua bidhaa zaidi ya orodha hiyo. Eleza unachohitaji kwenye fomu ya ombi.
+Yes. You can attach a JPG, PNG or WebP image of up to 5 MB with your request.|||Ndiyo. Unaweza kuambatisha picha ya JPG, PNG au WebP hadi MB 5 pamoja na ombi lako.
+You do not have permission to manage these photos.|||Huna ruhusa ya kusimamia picha hizi.
+You do not have permission to open this page.|||Huna ruhusa ya kufungua ukurasa huu.
+You have already rated this product with this email address. Thank you for your feedback.|||Tayari umekadiria bidhaa hii kwa anwani hii ya barua pepe. Asante kwa maoni yako.
+You receive a quotation|||Unapokea nukuu
+Your comment (optional)|||Maoni yako (si lazima)
+Your details are used only to answer your request|||Taarifa zako zinatumika tu kujibu ombi lako
+Your name|||Jina lako
+Your rating|||Ukadiriaji wako
+Your review|||Maoni yako
+Your session expired. Please send your rating again.|||Kipindi chako kimeisha. Tafadhali tuma ukadiriaji wako tena.
+Your session expired. Please send your review again.|||Kipindi chako kimeisha. Tafadhali tuma maoni yako tena.
+Your session expired. Please submit the form again.|||Kipindi chako kimeisha. Tafadhali wasilisha fomu tena.
+characters (about 155 is best)|||herufi (takriban 155 ndiyo bora)
+characters recommended|||herufi zinazopendekezwa
+e.g. 12500.00|||k.m. 12500.00
+e.g. 200 pcs, 2 pallets per month|||k.m. vipande 200, pallet 2 kwa mwezi
+e.g. Brake pads for light commercial vehicles|||k.m. Pedi za breki kwa magari madogo ya biashara
+e.g. Fast delivery of brake pads|||k.m. Usafirishaji wa haraka wa pedi za breki
+e.g. Request a quote|||k.m. Omba nukuu
+e.g. Set of brake pads on a workbench|||k.m. Seti ya pedi za breki kwenye meza ya kazi
+none|||hakuna
+Electronics|||Elektroniki
+Wholesale|||Jumla
+This field is required.|||Sehemu hii inahitajika.
+Please write your review in at least 10 characters.|||Tafadhali andika maoni yako kwa herufi angalau 10.
+Please use no more than %d characters.|||Tafadhali tumia herufi zisizozidi %d.
+File is larger than the allowed size.|||Faili ni kubwa kuliko ukubwa unaoruhusiwa.
+This section holds up to %d photo.|||Sehemu hii inashikilia picha hadi %d.
+This section holds up to %d photos.|||Sehemu hii inashikilia picha hadi %d.
+That photo is already in this section.|||Picha hiyo tayari ipo kwenye sehemu hii.
+Replace this photo|||Badilisha picha hii
+Choose photos|||Chagua picha
+Use this photo|||Tumia picha hii
+Use these photos|||Tumia picha hizi
+Use this image|||Tumia picha hii
+Industrial and Automotive product|||Bidhaa ya Viwanda na Magari
+Electronics and Technology banner|||Bango la Elektroniki na Teknolojia
+Electronics and Technology product|||Bidhaa ya Elektroniki na Teknolojia
+Wholesale and Procurement banner|||Bango la Jumla na Ununuzi
+Wholesale & Procurement product 1|||Bidhaa ya Jumla na Ununuzi 1
+Wholesale & Procurement product 2|||Bidhaa ya Jumla na Ununuzi 2
+Wholesale & Procurement product 3|||Bidhaa ya Jumla na Ununuzi 3
+Contact page photo|||Picha ya ukurasa wa mawasiliano
+
+Choose language|||Chagua lugha

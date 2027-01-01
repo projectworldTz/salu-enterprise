@@ -385,6 +385,11 @@ function salu_console_product_form( $product_id ) {
 							<small><?php esc_html_e( 'One feature per line.', 'salu-dxbtz' ); ?></small>
 						</label>
 					</section>
+
+					<section class="sc-card">
+						<header class="sc-card__head"><h2><?php esc_html_e( 'Translations', 'salu-dxbtz' ); ?></h2></header>
+						<?php salu_product_translation_fields( (int) $product_id ); ?>
+					</section>
 				</div>
 
 				<div class="sc-stack">
@@ -818,6 +823,8 @@ function salu_console_handle_product_save() {
 	} else {
 		delete_post_thumbnail( $product_id );
 	}
+
+	salu_product_save_translations( $product_id, $raw );
 
 	if ( $upload_failed ) {
 		salu_console_back( 'salu-products', 'product_upload', array( 'product' => $product_id ) );

@@ -22,11 +22,11 @@ $salu_wa      = salu_whatsapp_url( __( 'Hello SALU DXBTZ, I would like to reques
 			'contact_side',
 			array(
 				'eyebrow' => __( 'Request a quotation', 'salu-dxbtz' ),
-				'title'   => get_the_title(),
+				'title'   => salu_page_label(),
 				'lead'    => salu_text( 'contact_lead' ),
 				'crumbs'  => array(
 					array( 'label' => __( 'Home', 'salu-dxbtz' ), 'url' => home_url( '/' ) ),
-					array( 'label' => get_the_title() ),
+					array( 'label' => salu_page_label() ),
 				),
 			)
 		);
