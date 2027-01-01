@@ -11,6 +11,10 @@
 $salu_status = isset( $_GET['salu_status'] ) ? sanitize_key( wp_unslash( $_GET['salu_status'] ) ) : '';
 $salu_notice = salu_quote_notice( $salu_status );
 $salu_old    = salu_quote_old_values();
+if ( empty( $salu_old ) ) {
+	// Arrived from a product page (?product=slug): pre-fill the product and its category.
+	$salu_old = salu_product_quote_prefill();
+}
 $salu_max_mb = (int) ( SALU_MAX_UPLOAD_BYTES / 1048576 );
 
 /**

@@ -6,7 +6,7 @@
  *  - eyebrow (string)
  *  - lead    (string)
  *  - groups  (array of array( 'heading' => string, 'items' => string[] ))
- *  - photos  (array from salu_photo_items(); the first is the featured photo)
+ *  - photos  (products from salu_product_list(); the first one is featured)
  *  - banner  (array from salu_photo_items( '<page>_banner' ); the first is the banner photo)
  *
  * @package SALU_DXBTZ
@@ -59,7 +59,7 @@ if ( ! empty( $salu_photos ) ) :
 	?>
 	<section class="section">
 		<div class="container">
-			<?php salu_render_product_split( $salu_featured ); ?>
+			<?php salu_render_product_feature( $salu_featured ); ?>
 		</div>
 	</section>
 

@@ -188,6 +188,34 @@ get_header();
 	<?php endif; ?>
 
 	<?php
+	$salu_views = salu_feedback_public( 1, 3 );
+	// Always shown, so visitors can find the form even before any view is approved.
+	?>
+		<section class="section section-alt" aria-labelledby="views-home-title">
+			<div class="container">
+				<header class="section-head">
+					<p class="eyebrow"><?php esc_html_e( 'Customer Views', 'salu-dxbtz' ); ?></p>
+					<h2 id="views-home-title"><?php echo esc_html( salu_text( 'views_home_title' ) ); ?></h2>
+				</header>
+				<?php if ( ! empty( $salu_views['rows'] ) ) : ?>
+					<div class="views-grid views-grid--wide">
+						<?php foreach ( $salu_views['rows'] as $salu_view ) : ?>
+							<?php salu_render_view_card( $salu_view ); ?>
+						<?php endforeach; ?>
+					</div>
+				<?php else : ?>
+					<p class="views-empty"><?php esc_html_e( 'No views have been published yet. Be the first to share your experience.', 'salu-dxbtz' ); ?></p>
+				<?php endif; ?>
+				<p class="views-more">
+					<a class="btn btn-primary" href="<?php echo esc_url( salu_feedback_page_url() ); ?>"><?php esc_html_e( 'Share your view', 'salu-dxbtz' ); ?></a>
+					<?php if ( ! empty( $salu_views['rows'] ) ) : ?>
+						<a class="btn btn-ghost" href="<?php echo esc_url( salu_feedback_page_url() ); ?>"><?php esc_html_e( 'Read more views', 'salu-dxbtz' ); ?></a>
+					<?php endif; ?>
+				</p>
+			</div>
+		</section>
+
+	<?php
 	$salu_faq = salu_home_faq_items();
 	if ( ! empty( $salu_faq ) ) :
 		?>

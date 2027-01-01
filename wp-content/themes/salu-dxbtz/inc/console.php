@@ -3,7 +3,7 @@
  * SALU DXBTZ management console.
  *
  * Replaces the default WordPress admin look with a custom sidebar and screens:
- * Dashboard, Manage Pages, Page Images & Products, Quotation Requests, Media Library,
+ * Dashboard, Manage Pages, Page Images, Products, Quotation Requests, Customer Views, Media Library,
  * Website, Contact, WhatsApp and SEO settings, Users & Permissions.
  *
  * Every screen checks a WordPress capability, every form uses a nonce, and all data
@@ -118,6 +118,8 @@ function salu_console_icon( $name ) {
 		'plus'      => '<path d="M12 5v14M5 12h14"/>',
 		'trash'     => '<path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/>',
 		'bell'      => '<path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/>',
+		'box'       => '<path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="m3 8 9 5 9-5M12 13v8"/>',
+		'star'      => '<path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/>',
 	);
 	if ( ! isset( $paths[ $name ] ) ) {
 		return '';
@@ -134,9 +136,12 @@ function salu_console_nav() {
 	return array(
 		array( 'label' => __( 'Dashboard', 'salu-dxbtz' ), 'page' => 'salu-console', 'cap' => 'edit_pages', 'group' => __( 'Overview', 'salu-dxbtz' ), 'icon' => 'dashboard' ),
 		array( 'label' => __( 'Manage Pages', 'salu-dxbtz' ), 'page' => 'salu-pages', 'cap' => 'edit_pages', 'group' => __( 'Content', 'salu-dxbtz' ), 'icon' => 'pages' ),
-		array( 'label' => __( 'Page Images & Products', 'salu-dxbtz' ), 'page' => 'salu-page-images', 'cap' => 'edit_theme_options', 'group' => __( 'Content', 'salu-dxbtz' ), 'icon' => 'images' ),
+		array( 'label' => __( 'Page Images', 'salu-dxbtz' ), 'page' => 'salu-page-images', 'cap' => 'edit_theme_options', 'group' => __( 'Content', 'salu-dxbtz' ), 'icon' => 'images' ),
+		array( 'label' => __( 'Products', 'salu-dxbtz' ), 'page' => 'salu-products', 'cap' => 'edit_theme_options', 'group' => __( 'Content', 'salu-dxbtz' ), 'icon' => 'box' ),
 		array( 'label' => __( 'Media Library', 'salu-dxbtz' ), 'url' => admin_url( 'upload.php' ), 'cap' => 'upload_files', 'group' => __( 'Content', 'salu-dxbtz' ), 'icon' => 'media' ),
 		array( 'label' => __( 'Quotation Requests', 'salu-dxbtz' ), 'page' => 'salu-requests', 'cap' => 'edit_pages', 'group' => __( 'Enquiries', 'salu-dxbtz' ), 'icon' => 'inbox' ),
+		array( 'label' => __( 'Customer Views', 'salu-dxbtz' ), 'page' => 'salu-feedback', 'cap' => 'edit_pages', 'group' => __( 'Enquiries', 'salu-dxbtz' ), 'icon' => 'star' ),
+		array( 'label' => __( 'Product Reviews', 'salu-dxbtz' ), 'page' => 'salu-reviews', 'cap' => 'edit_pages', 'group' => __( 'Enquiries', 'salu-dxbtz' ), 'icon' => 'star' ),
 		array( 'label' => __( 'Website Settings', 'salu-dxbtz' ), 'page' => 'salu-website', 'cap' => 'manage_options', 'group' => __( 'Settings', 'salu-dxbtz' ), 'icon' => 'sliders' ),
 		array( 'label' => __( 'Contact Information', 'salu-dxbtz' ), 'page' => 'salu-contact', 'cap' => 'manage_options', 'group' => __( 'Settings', 'salu-dxbtz' ), 'icon' => 'phone' ),
 		array( 'label' => __( 'WhatsApp Settings', 'salu-dxbtz' ), 'page' => 'salu-whatsapp', 'cap' => 'manage_options', 'group' => __( 'Settings', 'salu-dxbtz' ), 'icon' => 'chat' ),
@@ -188,13 +193,22 @@ function salu_console_head( $title, $desc = '' ) {
 function salu_console_notice() {
 	// Read-only: only selects a fixed message, nothing is changed from this value.
 	$key = isset( $_GET['salu_notice'] ) ? sanitize_key( wp_unslash( $_GET['salu_notice'] ) ) : ''; // phpcs:ignore WordPress.Security.NonceVerification.Recommended
-	$map = array(
-		'saved'           => array( 'ok', __( 'Changes saved.', 'salu-dxbtz' ) ),
-		'status_saved'    => array( 'ok', __( 'Status updated.', 'salu-dxbtz' ) ),
-		'request_deleted' => array( 'ok', __( 'The quotation request was deleted.', 'salu-dxbtz' ) ),
-		'invalid_email'   => array( 'error', __( 'One of the email addresses is not valid. Nothing was saved.', 'salu-dxbtz' ) ),
-		'invalid_status'  => array( 'error', __( 'That status is not allowed. Nothing was saved.', 'salu-dxbtz' ) ),
-		'not_found'       => array( 'error', __( 'That quotation request no longer exists.', 'salu-dxbtz' ) ),
+	/**
+	 * Filters the notice messages of the console (product and customer view screens add theirs).
+	 *
+	 * @param array<string,array{0:string,1:string}> $map Notice key => array( type, text ).
+	 */
+	$map = apply_filters(
+		'salu_console_notices',
+		array(
+			'saved'           => array( 'ok', __( 'Changes saved.', 'salu-dxbtz' ) ),
+			'status_saved'    => array( 'ok', __( 'Status updated.', 'salu-dxbtz' ) ),
+			'request_deleted' => array( 'ok', __( 'The quotation request was deleted.', 'salu-dxbtz' ) ),
+			'invalid_email'   => array( 'error', __( 'One of the email addresses is not valid. Nothing was saved.', 'salu-dxbtz' ) ),
+			'invalid_status'  => array( 'error', __( 'That status is not allowed. Nothing was saved.', 'salu-dxbtz' ) ),
+			'invalid_currency' => array( 'error', __( 'The currency code must be 3 letters, for example USD or TZS. Nothing was saved.', 'salu-dxbtz' ) ),
+			'not_found'       => array( 'error', __( 'That quotation request no longer exists.', 'salu-dxbtz' ) ),
+		)
 	);
 	if ( ! isset( $map[ $key ] ) ) {
 		return;
@@ -258,8 +272,8 @@ add_action( 'admin_menu', 'salu_console_menu', 5 );
 function salu_console_images_menu() {
 	add_submenu_page(
 		SALU_CONSOLE_SLUG,
-		__( 'Page Images & Products', 'salu-dxbtz' ),
-		__( 'Page Images & Products', 'salu-dxbtz' ),
+		__( 'Page Images', 'salu-dxbtz' ),
+		__( 'Page Images', 'salu-dxbtz' ),
 		'edit_theme_options',
 		'salu-page-images',
 		'salu_console_screen_images'
@@ -289,11 +303,17 @@ function salu_console_sidebar() {
 			</span>
 		</a>
 
-		<nav class="sc-nav">
+		<button type="button" class="sc-menu-toggle" aria-expanded="false" aria-controls="sc-nav-main">
+			<span class="sc-menu-toggle__icon" aria-hidden="true"><span></span><span></span><span></span></span>
+			<span class="sc-menu-toggle__label"><?php esc_html_e( 'Menu', 'salu-dxbtz' ); ?></span>
+		</button>
+
+		<nav class="sc-nav" id="sc-nav-main" aria-label="<?php esc_attr_e( 'Management sections', 'salu-dxbtz' ); ?>">
 			<ul>
 					<?php
-					$pending    = current_user_can( 'edit_pages' ) ? (int) salu_console_request_stats()['pending'] : 0;
-					$last_group = null;
+					$pending       = current_user_can( 'edit_pages' ) ? (int) salu_console_request_stats()['pending'] : 0;
+					$pending_views = current_user_can( 'edit_pages' ) ? (int) salu_feedback_counts()['pending'] : 0;
+					$last_group    = null;
 					foreach ( salu_console_nav() as $item ) :
 						if ( ! current_user_can( $item['cap'] ) ) {
 							continue;
@@ -318,6 +338,8 @@ function salu_console_sidebar() {
 								<span><?php echo esc_html( $item['label'] ); ?></span>
 								<?php if ( isset( $item['page'] ) && 'salu-requests' === $item['page'] && $pending > 0 ) : ?>
 									<span class="sc-badge sc-badge--alert" aria-label="<?php echo esc_attr( sprintf( _n( '%d new request', '%d new requests', $pending, 'salu-dxbtz' ), $pending ) ); ?>"><?php echo esc_html( (string) $pending ); ?></span>
+								<?php elseif ( isset( $item['page'] ) && 'salu-feedback' === $item['page'] && $pending_views > 0 ) : ?>
+									<span class="sc-badge sc-badge--alert" aria-label="<?php echo esc_attr( sprintf( _n( '%d view waiting for approval', '%d views waiting for approval', $pending_views, 'salu-dxbtz' ), $pending_views ) ); ?>"><?php echo esc_html( (string) $pending_views ); ?></span>
 								<?php endif; ?>
 							</a>
 						</li>
@@ -991,13 +1013,13 @@ function salu_console_request_detail( $post_id ) {
 }
 
 /**
- * Page Images & Products: the existing photo manager, inside the console.
+ * Page Images: the photo manager for the pages, inside the console.
  */
 function salu_console_screen_images() {
 	salu_console_require( 'edit_theme_options' );
 	?>
 	<div class="sc-page sc-embed">
-		<?php salu_console_head( __( 'Page Images & Products', 'salu-dxbtz' ) ); ?>
+		<?php salu_console_head( __( 'Page Images', 'salu-dxbtz' ) ); ?>
 		<?php salu_render_page_images(); ?>
 	</div>
 	<?php
@@ -1025,6 +1047,11 @@ function salu_console_screen_website() {
 					<label class="sc-field">
 						<span><?php esc_html_e( 'Short tagline', 'salu-dxbtz' ); ?></span>
 						<input type="text" name="blogdescription" maxlength="160" value="<?php echo esc_attr( get_option( 'blogdescription' ) ); ?>" />
+					</label>
+					<label class="sc-field">
+						<span><?php esc_html_e( 'Currency shown with product prices', 'salu-dxbtz' ); ?></span>
+						<input type="text" name="salu_currency" maxlength="3" pattern="[A-Za-z]{3}" value="<?php echo esc_attr( (string) get_theme_mod( 'salu_currency', 'TZS' ) ); ?>" />
+						<small><?php esc_html_e( 'Three letters, for example TZS or USD.', 'salu-dxbtz' ); ?></small>
 					</label>
 					<button type="submit" class="sc-btn sc-btn--primary"><?php esc_html_e( 'Save changes', 'salu-dxbtz' ); ?></button>
 				</form>
@@ -1291,8 +1318,14 @@ function salu_console_handle_website() {
 	salu_console_require( 'manage_options' );
 	check_admin_referer( 'salu_console_website' );
 
+	$currency = isset( $_POST['salu_currency'] ) ? strtoupper( sanitize_text_field( wp_unslash( $_POST['salu_currency'] ) ) ) : '';
+	if ( ! preg_match( '/^[A-Z]{3}$/', $currency ) ) {
+		salu_console_back( 'salu-website', 'invalid_currency' );
+	}
+
 	update_option( 'blogname', isset( $_POST['blogname'] ) ? sanitize_text_field( wp_unslash( $_POST['blogname'] ) ) : '' );
 	update_option( 'blogdescription', isset( $_POST['blogdescription'] ) ? sanitize_text_field( wp_unslash( $_POST['blogdescription'] ) ) : '' );
+	set_theme_mod( 'salu_currency', $currency );
 	salu_console_back( 'salu-website', 'saved' );
 }
 add_action( 'admin_post_salu_console_save_website', 'salu_console_handle_website' );

@@ -25,6 +25,16 @@
 		} );
 	} );
 
+	// Phone and tablet: the sidebar menu opens and closes from the Menu button.
+	var menuButton = document.querySelector( '.sc-menu-toggle' );
+	var sidebar = document.querySelector( '.sc-sidebar' );
+	if ( menuButton && sidebar ) {
+		menuButton.addEventListener( 'click', function () {
+			var open = sidebar.classList.toggle( 'is-open' );
+			menuButton.setAttribute( 'aria-expanded', open ? 'true' : 'false' );
+		} );
+	}
+
 	var seo = document.getElementById( 'sc-seo-desc' );
 	var count = document.getElementById( 'sc-seo-count' );
 

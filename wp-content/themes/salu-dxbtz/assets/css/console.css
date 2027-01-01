@@ -261,6 +261,22 @@ body.salu-console-on .sc-sidebar a:focus {
 	text-decoration: none;
 }
 
+/* Buttons that are links (for example "Add product"): keep the button's own text colour.
+ * The higher specificity beats the WordPress "body.wp-admin a" link colour. */
+body.salu-console-on a.sc-btn,
+body.salu-console-on a.sc-btn:visited,
+body.salu-console-on a.sc-btn:focus { text-decoration: none; }
+
+body.salu-console-on a.sc-btn--primary,
+body.salu-console-on a.sc-btn--primary:visited,
+body.salu-console-on a.sc-btn--primary:hover,
+body.salu-console-on a.sc-btn--primary:focus { color: #fff; }
+
+body.salu-console-on a.sc-btn--ghost,
+body.salu-console-on a.sc-btn--ghost:visited { color: var(--sc-ink); }
+
+body.salu-console-on a.sc-btn--ghost:hover { color: var(--sc-navy); }
+
 /* ---------- Page shell ---------- */
 
 .sc-page {
@@ -989,37 +1005,50 @@ a.sc-card:hover,
 }
 
 @media (max-width: 960px) {
-	/* The sidebar becomes a top section of the page. */
+	/* The sidebar becomes a full-width section at the top of the page. Its menu opens from
+	 * the Menu button as a single column, so every section is reachable on a phone. */
 	.sc-sidebar {
-		position: static;
-		width: auto;
-		padding: 16px 16px 14px;
+		position: relative;
+		top: auto;
+		left: auto;
+		bottom: auto;
+		width: 100%;
+		min-width: 0;
+		max-width: 100%;
+		padding: 12px 14px;
 		box-shadow: none;
+		overflow: visible;
 	}
 
-	.sc-brand { padding: 0 0 12px; }
+	.sc-brand { padding: 0 0 10px; margin-bottom: 10px; }
+
+	.sc-nav { display: none; }
+	.sc-sidebar.is-open .sc-nav { display: block; }
 
 	.sc-nav ul {
-		display: flex;
-		flex-wrap: nowrap;
-		gap: 6px;
-		overflow-x: auto;
-		padding-bottom: 6px;
-		scrollbar-width: thin;
+		display: grid;
+		grid-template-columns: minmax(0, 1fr);
+		gap: 2px;
+		max-height: 62vh;
+		overflow-x: hidden;
+		overflow-y: auto;
+		overscroll-behavior: contain;
+		padding: 6px 0 4px;
 	}
 
-	.sc-nav li { flex: none; }
+	.sc-nav li { min-width: 0; }
 
 	.sc-link {
-		flex-direction: column;
-		justify-content: center;
-		gap: 4px;
-		width: 84px;
-		min-height: 66px;
-		padding: 8px 6px;
-		text-align: center;
-		font-size: 0.7rem;
-		line-height: 1.2;
+		box-sizing: border-box;
+		flex-direction: row;
+		justify-content: flex-start;
+		gap: 12px;
+		width: 100%;
+		min-height: 46px;
+		padding: 10px 12px;
+		font-size: 0.95rem;
+		text-align: left;
+		line-height: 1.3;
 	}
 
 	.sc-link.is-current::before { display: none; }
@@ -1027,11 +1056,70 @@ a.sc-card:hover,
 
 	.sc-user { display: none; }
 
-	body.salu-console-on #wpcontent { margin-left: 0; }
+	body.salu-console-on #wpcontent { margin-left: 0; max-width: 100vw; overflow-x: hidden; }
 
-	.sc-page { padding: 22px 20px 44px; }
+	body.salu-console-on #wpfooter { left: 0; padding-left: 16px; padding-right: 16px; }
+	body.salu-console-on #wpfooter p { float: none; text-align: left; margin: 0 0 6px; }
+
+	.sc-table-scroll > table { min-width: 620px; }
+
+	.sc-page { padding: 22px 16px 44px; }
 	.sc-head h1 { font-size: 1.5rem; }
 }
+
+/* Wide tables scroll inside their own card instead of pushing the whole page sideways. */
+.sc-table-scroll {
+	display: block;
+	width: 100%;
+	max-width: 100%;
+	overflow-x: auto;
+	-webkit-overflow-scrolling: touch;
+}
+
+/* Menu button: hidden on wide screens, full-width bar on phones and tablets. */
+@media (min-width: 961px) {
+	.sc-menu-toggle { display: none; }
+}
+
+.sc-menu-toggle {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	width: 100%;
+	min-height: 46px;
+	padding: 10px 14px;
+	margin: 0;
+	border: 1px solid #26374D;
+	border-radius: 12px;
+	background: #172B43;
+	color: #FFFFFF;
+	font: inherit;
+	font-weight: 700;
+	letter-spacing: 0.02em;
+	cursor: pointer;
+}
+
+.sc-menu-toggle:focus-visible {
+	outline: 3px solid #55A6FF;
+	outline-offset: 2px;
+}
+
+.sc-menu-toggle__icon {
+	display: grid;
+	gap: 4px;
+	width: 18px;
+}
+
+.sc-menu-toggle__icon span {
+	display: block;
+	height: 2px;
+	border-radius: 2px;
+	background: #FFFFFF;
+}
+
+.sc-menu-toggle__label { flex: 1; text-align: left; }
+
+.sc-menu-toggle[aria-expanded="true"] { background: #183B63; border-color: #55A6FF; }
 
 @media (max-width: 782px) {
 	.sc-sidebar { top: 46px; }
@@ -1058,10 +1146,6 @@ a.sc-card:hover,
 }
 
 /* Horizontal menu on small screens: section labels and dividers are not needed. */
-@media (max-width: 960px) {
-	.sc-nav .sc-group,
-	.sc-nav .sc-sep { display: none; }
-}
 
 /* Unread quotation requests: red count in the sidebar and a bell in the top bar. */
 .sc-badge--alert {
@@ -1175,4 +1259,147 @@ body.upload-php.salu-console-on .page-title-action {
 body.upload-php.salu-console-on .page-title-action:hover {
 	background: var(--sc-navy-2);
 	color: #ffffff;
+}
+
+/* ---------- Products screen ---------- */
+
+.sc-form-row {
+	display: grid;
+	gap: 16px;
+	grid-template-columns: minmax(0, 1fr);
+}
+
+@media (min-width: 640px) {
+	.sc-form-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+.sc-field--inline { min-width: 220px; margin: 0; }
+
+.sc-thumb-sm {
+	display: block;
+	width: 72px;
+	height: 52px;
+	overflow: hidden;
+	border-radius: 10px;
+	border: 1px solid var(--sc-line);
+	background: var(--sc-bg);
+}
+
+.sc-thumb-sm img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.sc-table--products td { vertical-align: middle; }
+
+.sc-actions-row { white-space: nowrap; }
+
+.sc-actions-row .sc-btn + .sc-btn { margin-left: 6px; }
+
+.sc-pill--hidden { background: #f1f5f9; color: #475569; }
+.sc-pill--approved { background: var(--sc-green-soft); color: var(--sc-green); }
+.sc-pill--rejected { background: var(--sc-red-soft); color: var(--sc-red); }
+
+.sc-img-grid {
+	display: grid;
+	gap: 12px;
+	margin: 0 0 18px;
+	padding: 0;
+	list-style: none;
+	grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+}
+
+.sc-img-item {
+	display: grid;
+	gap: 6px;
+	min-width: 0;
+	padding: 8px;
+	border: 1px solid var(--sc-line);
+	border-radius: 12px;
+	background: #fff;
+}
+
+.sc-img-item img {
+	display: block;
+	width: 100%;
+	height: auto;
+	aspect-ratio: 4 / 3;
+	object-fit: cover;
+	border-radius: 8px;
+}
+
+.sc-img-opt {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	font-size: 0.85rem;
+	color: var(--sc-text);
+}
+
+.sc-product-form input[type="file"] { padding: 10px; }
+
+.sc-product-delete { margin-top: 24px; }
+
+/* ---------- Customer Views screen ---------- */
+
+.sc-tab__count {
+	margin-left: 6px;
+	padding: 1px 7px;
+	border-radius: 999px;
+	background: rgba(15, 23, 42, 0.08);
+	font-size: 0.78rem;
+	font-weight: 700;
+}
+
+.sc-feedback-list {
+	display: grid;
+	gap: 16px;
+}
+
+.sc-view {
+	display: grid;
+	gap: 14px;
+}
+
+.sc-view__head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: 12px;
+}
+
+.sc-view__subject {
+	margin: 0;
+	font-size: 1.1rem;
+}
+
+.sc-view__from {
+	margin: 4px 0 0;
+	font-size: 0.9rem;
+}
+
+.sc-view__from a { margin: 0 4px; }
+
+.sc-view__message {
+	margin: 0;
+	color: var(--sc-text);
+	overflow-wrap: anywhere;
+}
+
+.sc-view__actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	padding-top: 14px;
+	border-top: 1px solid var(--sc-line);
+}
+
+.sc-inline-form { margin: 0; }
+
+/* The WordPress admin bar shows the account name only on larger screens. */
+@media (max-width: 782px) {
+	#wpadminbar .display-name { display: none; }
 }

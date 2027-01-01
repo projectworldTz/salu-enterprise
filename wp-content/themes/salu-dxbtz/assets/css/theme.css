@@ -673,71 +673,6 @@ p { margin: 0 0 1em; }
 
 .card-photo img { aspect-ratio: 16 / 10; }
 
-/* ---------- Product details ---------- */
-
-.product-actions {
-	display: flex;
-	flex-wrap: wrap;
-	gap: 10px;
-	margin-top: auto;
-}
-
-.product-actions .btn { min-height: 44px; }
-
-.product-details {
-	display: grid;
-	grid-template-rows: 0fr;
-	visibility: hidden;
-	background: var(--bg-soft);
-	transition: grid-template-rows 0.4s ease, visibility 0.4s ease;
-}
-
-.product-details.is-open {
-	grid-template-rows: 1fr;
-	visibility: visible;
-	border-top: 1px solid var(--line);
-}
-
-.product-details-inner {
-	min-height: 0;
-	overflow: hidden;
-}
-
-.product-details-body {
-	display: grid;
-	gap: 16px;
-	justify-items: start;
-	padding: 24px;
-}
-
-.product-details-title {
-	margin: 0;
-	font-size: 1.15rem;
-}
-
-.product-details-text p {
-	margin: 0 0 0.8em;
-	color: var(--muted);
-}
-
-.product-details-text p:last-child { margin-bottom: 0; }
-
-.product-details-ok { min-height: 44px; }
-
-.product-feature {
-	overflow: hidden;
-	border: 1px solid var(--line);
-	border-radius: var(--radius-lg);
-	background: #fff;
-	box-shadow: var(--shadow-sm);
-}
-
-.product-feature .split { padding: 24px; }
-
-@media (prefers-reduced-motion: reduce) {
-	.product-details { transition: none; }
-}
-
 .card-title {
 	margin-bottom: 16px;
 	font-size: 1.2rem;
@@ -1398,4 +1333,10 @@ a.card-link:hover .card-more svg { transform: translateX(4px); }
 	.page-banner__content { padding-top: 40px; padding-bottom: 40px; }
 	.page-banner__shade { background: linear-gradient(180deg, rgba(8, 22, 44, 0.9) 0%, rgba(8, 22, 44, 0.86) 100%); }
 	.page-banner__actions .btn { flex: 1 1 100%; }
+}
+
+/* Logged-in administrators see the WordPress admin bar on the public site. On phones its
+ * account name runs past the screen edge, so only the avatar is shown. */
+@media (max-width: 782px) {
+	#wpadminbar .display-name { display: none; }
 }

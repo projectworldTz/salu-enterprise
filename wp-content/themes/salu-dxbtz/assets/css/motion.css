@@ -166,3 +166,92 @@ html.js-reveal [data-reveal="right"].is-visible {
 		transition: none !important;
 	}
 }
+
+/* ---------- Premium motion: hero, CTA band and buttons ----------
+ * Only transform and opacity are animated, so the page does not reflow while it moves.
+ * Every effect here is switched off for visitors who prefer reduced motion (see the block below). */
+
+/* Parallax layer for banner photos (moved by motion.js). Taller than the banner, so no edge shows. */
+.page-banner__media[data-parallax] {
+	top: -15%;
+	bottom: -15%;
+	will-change: transform;
+}
+
+.page-banner__content {
+	position: relative;
+	z-index: 1;
+}
+
+/* A soft glow that drifts slowly behind the home hero text. */
+.page-banner--home::after {
+	content: "";
+	position: absolute;
+	right: -14%;
+	top: -22%;
+	width: 58%;
+	aspect-ratio: 1;
+	border-radius: 50%;
+	background: radial-gradient(circle, rgba(85, 166, 255, 0.32) 0%, rgba(85, 166, 255, 0) 64%);
+	pointer-events: none;
+	z-index: 0;
+	animation: salu-float 18s ease-in-out infinite;
+}
+
+@keyframes salu-float {
+	0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+	50% { transform: translate3d(-4%, 7%, 0) scale(1.06); }
+}
+
+/* Primary hero button: a light sweep across the button on hover. */
+.page-banner--home .page-banner__actions .btn-primary {
+	position: relative;
+	overflow: hidden;
+}
+
+.page-banner--home .page-banner__actions .btn-primary::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	background: linear-gradient(100deg, transparent 22%, rgba(255, 255, 255, 0.32) 50%, transparent 78%);
+	transform: translateX(-120%);
+	transition: transform 0.75s var(--ease-out);
+	pointer-events: none;
+}
+
+@media (hover: hover) {
+	.page-banner--home .page-banner__actions .btn-primary:hover::after {
+		transform: translateX(120%);
+	}
+}
+
+/* CTA band: a warm glow drifting behind the text. */
+.cta-band {
+	position: relative;
+	overflow: hidden;
+}
+
+.cta-band > .container {
+	position: relative;
+	z-index: 1;
+}
+
+.cta-band::before {
+	content: "";
+	position: absolute;
+	left: -12%;
+	bottom: -34%;
+	width: 60%;
+	aspect-ratio: 1;
+	border-radius: 50%;
+	background: radial-gradient(circle, rgba(233, 164, 32, 0.2) 0%, rgba(233, 164, 32, 0) 62%);
+	pointer-events: none;
+	animation: salu-float 22s ease-in-out infinite reverse;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.page-banner__media[data-parallax] { transform: none !important; }
+	.page-banner--home::after,
+	.cta-band::before { animation: none; }
+	.page-banner--home .page-banner__actions .btn-primary::after { transition: none; }
+}

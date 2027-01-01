@@ -9,7 +9,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'SALU_VERSION', '1.3.2' );
+define( 'SALU_VERSION', '1.4.0' );
 
 require_once get_template_directory() . '/inc/customizer.php';
 require_once get_template_directory() . '/inc/content.php';
@@ -23,6 +23,13 @@ require_once get_template_directory() . '/inc/console.php';
 require_once get_template_directory() . '/inc/layout.php';
 require_once get_template_directory() . '/inc/setup.php';
 require_once get_template_directory() . '/inc/sections.php';
+require_once get_template_directory() . '/inc/migrations.php';
+require_once get_template_directory() . '/inc/products.php';
+require_once get_template_directory() . '/inc/products-admin.php';
+require_once get_template_directory() . '/inc/feedback.php';
+require_once get_template_directory() . '/inc/feedback-admin.php';
+require_once get_template_directory() . '/inc/reviews.php';
+require_once get_template_directory() . '/inc/reviews-admin.php';
 
 /**
  * Sends baseline security headers on front-end responses.
@@ -117,6 +124,20 @@ function salu_enqueue_assets() {
 	);
 }
 add_action( 'wp_enqueue_scripts', 'salu_enqueue_assets' );
+
+/**
+ * Styles for products and customer views, and the validation script for the
+ * Customer Views form (only on the page that has it).
+ */
+function salu_enqueue_feature_assets() {
+	wp_enqueue_style( 'salu-products', get_theme_file_uri( 'assets/css/products.css' ), array( 'salu-main' ), SALU_VERSION );
+	wp_enqueue_style( 'salu-feedback', get_theme_file_uri( 'assets/css/feedback.css' ), array( 'salu-main' ), SALU_VERSION );
+	wp_enqueue_style( 'salu-reviews', get_theme_file_uri( 'assets/css/reviews.css' ), array( 'salu-products' ), SALU_VERSION );
+	if ( is_page_template( 'page-customer-views.php' ) ) {
+		wp_enqueue_script( 'salu-feedback', get_theme_file_uri( 'assets/js/feedback.js' ), array(), SALU_VERSION, array( 'in_footer' => true, 'strategy' => 'defer' ) );
+	}
+}
+add_action( 'wp_enqueue_scripts', 'salu_enqueue_feature_assets' );
 
 /**
  * Returns a theme setting, or the default when it is not set.

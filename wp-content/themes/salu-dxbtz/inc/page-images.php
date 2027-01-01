@@ -82,21 +82,6 @@ function salu_photo_placements() {
 			'label' => __( 'Banner photo (wide, top of page)', 'salu-dxbtz' ),
 			'max'   => 1,
 		),
-		'industrial'           => array(
-			'page'  => __( 'Industrial & Automotive Spare Parts', 'salu-dxbtz' ),
-			'label' => __( 'Product photos (the first one is featured)', 'salu-dxbtz' ),
-			'max'   => 30,
-		),
-		'electronics'          => array(
-			'page'  => __( 'Electronics & Technology', 'salu-dxbtz' ),
-			'label' => __( 'Product photos (the first one is featured)', 'salu-dxbtz' ),
-			'max'   => 30,
-		),
-		'wholesale'            => array(
-			'page'  => __( 'Wholesale & Business Procurement', 'salu-dxbtz' ),
-			'label' => __( 'Product photos (the first one is featured)', 'salu-dxbtz' ),
-			'max'   => 30,
-		),
 		'contact_side'         => array(
 			'page'  => __( 'Contact', 'salu-dxbtz' ),
 			'label' => __( 'Contact page photo (optional, keep it small)', 'salu-dxbtz' ),
@@ -328,9 +313,8 @@ add_action( 'admin_enqueue_scripts', 'salu_page_images_assets' );
  * Outputs one photo row in the admin: thumbnail, fields and tools.
  *
  * @param array $item Photo from salu_photo_items().
- * @param bool  $featurable Whether this section has a featured photo (the first one).
  */
-function salu_admin_photo_row( array $item, $featurable ) {
+function salu_admin_photo_row( array $item ) {
 	$thumb = wp_get_attachment_image_url( $item['id'], 'medium_large' );
 	?>
 	<li class="salu-pi-item" data-id="<?php echo esc_attr( (string) $item['id'] ); ?>">
@@ -343,11 +327,6 @@ function salu_admin_photo_row( array $item, $featurable ) {
 			<label><?php esc_html_e( 'Description', 'salu-dxbtz' ); ?>
 				<textarea data-field="text" rows="3" maxlength="400" placeholder="<?php esc_attr_e( 'One or two sentences: what it is, who it is for, and why it matters to the buyer.', 'salu-dxbtz' ); ?>"><?php echo esc_textarea( $item['text'] ); ?></textarea>
 			</label>
-			<?php if ( $featurable ) : ?>
-				<label><?php esc_html_e( 'Detailed description (shown when a visitor clicks Details)', 'salu-dxbtz' ); ?>
-					<textarea data-field="details" rows="6" maxlength="3000" placeholder="<?php esc_attr_e( 'Materials, specifications, compatibility, minimum order, lead time. Separate paragraphs with a blank line.', 'salu-dxbtz' ); ?>"><?php echo esc_textarea( $item['details'] ); ?></textarea>
-				</label>
-			<?php endif; ?>
 			<label><?php esc_html_e( 'Alt text (describes the photo for screen readers and search engines)', 'salu-dxbtz' ); ?>
 				<input type="text" data-field="alt" maxlength="150" value="<?php echo esc_attr( $item['alt_custom'] ); ?>" placeholder="<?php esc_attr_e( 'e.g. Set of brake pads on a workbench', 'salu-dxbtz' ); ?>" />
 			</label>
@@ -359,9 +338,6 @@ function salu_admin_photo_row( array $item, $featurable ) {
 			</label>
 		</div>
 		<div class="salu-pi-tools">
-			<?php if ( $featurable ) : ?>
-				<button type="button" class="button-link salu-pi-feature"><?php esc_html_e( 'Make featured', 'salu-dxbtz' ); ?></button>
-			<?php endif; ?>
 			<button type="button" class="button-link salu-pi-replace"><?php esc_html_e( 'Replace photo', 'salu-dxbtz' ); ?></button>
 			<button type="button" class="button-link salu-pi-move" data-dir="-1"><?php esc_html_e( 'Move up', 'salu-dxbtz' ); ?></button>
 			<button type="button" class="button-link salu-pi-move" data-dir="1"><?php esc_html_e( 'Move down', 'salu-dxbtz' ); ?></button>
@@ -401,7 +377,7 @@ function salu_render_page_images() {
 		<div class="salu-pi-grid">
 			<?php foreach ( salu_photo_placements() as $key => $placement ) : ?>
 				<?php $items = salu_photo_items( $key ); ?>
-				<form class="salu-pi-card" method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>" data-max="<?php echo esc_attr( (string) $placement['max'] ); ?>" data-featurable="<?php echo in_array( $key, array( 'industrial', 'electronics', 'wholesale' ), true ) ? '1' : '0'; ?>">
+				<form class="salu-pi-card" method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>" data-max="<?php echo esc_attr( (string) $placement['max'] ); ?>">
 					<input type="hidden" name="action" value="salu_save_photos" />
 					<input type="hidden" name="placement" value="<?php echo esc_attr( $key ); ?>" />
 					<?php wp_nonce_field( 'salu_save_photos' ); ?>
@@ -420,7 +396,7 @@ function salu_render_page_images() {
 
 					<ol class="salu-pi-list">
 						<?php foreach ( $items as $item ) : ?>
-							<?php salu_admin_photo_row( $item, in_array( $key, array( 'industrial', 'electronics', 'wholesale' ), true ) ); ?>
+							<?php salu_admin_photo_row( $item ); ?>
 						<?php endforeach; ?>
 					</ol>
 
@@ -510,7 +486,6 @@ function salu_save_photos() {
 			'title'  => isset( $row['title'] ) ? sanitize_text_field( $row['title'] ) : '',
 			'text'   => isset( $row['text'] ) ? sanitize_textarea_field( $row['text'] ) : '',
 			'alt'    => isset( $row['alt'] ) ? sanitize_text_field( $row['alt'] ) : '',
-			'details' => isset( $row['details'] ) ? sanitize_textarea_field( $row['details'] ) : '',
 			'button' => isset( $row['button'] ) ? sanitize_text_field( $row['button'] ) : '',
 			'link'   => isset( $row['link'] ) ? esc_url_raw( $row['link'] ) : '',
 		);
@@ -554,100 +529,3 @@ function salu_photo_paragraphs( $text ) {
 	return $html;
 }
 
-/**
- * Details and Request a Quote buttons for a product.
- *
- * @param array $item Photo from salu_photo_items().
- */
-function salu_render_product_actions( array $item ) {
-	$href = '' !== $item['link'] ? $item['link'] : salu_page_url( 'contact' );
-	?>
-	<div class="product-actions">
-		<button type="button" class="btn btn-ghost product-details-toggle" aria-expanded="false" aria-controls="product-details-<?php echo esc_attr( (string) $item['id'] ); ?>"><?php esc_html_e( 'Details', 'salu-dxbtz' ); ?></button>
-		<a class="btn btn-primary" href="<?php echo esc_url( $href ); ?>"><?php esc_html_e( 'Request a Quote', 'salu-dxbtz' ); ?></a>
-	</div>
-	<?php
-}
-
-/**
- * Expanded details panel for one product. Each product has its own panel, keyed by its ID.
- * Falls back to the short description when no detailed description is entered.
- *
- * @param array $item Photo from salu_photo_items().
- */
-function salu_render_product_panel( array $item ) {
-	$details = '' !== trim( $item['details'] ) ? $item['details'] : $item['text'];
-	?>
-	<div class="product-details" id="product-details-<?php echo esc_attr( (string) $item['id'] ); ?>" aria-hidden="true">
-		<div class="product-details-inner">
-			<div class="product-details-body">
-				<?php if ( '' !== $item['title'] ) : ?>
-					<h3 class="product-details-title"><?php echo esc_html( $item['title'] ); ?></h3>
-				<?php endif; ?>
-				<div class="product-details-text"><?php echo salu_photo_paragraphs( $details ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped inside salu_photo_paragraphs(). ?></div>
-				<button type="button" class="btn btn-primary product-details-ok"><?php esc_html_e( 'OK', 'salu-dxbtz' ); ?></button>
-			</div>
-		</div>
-	</div>
-	<?php
-}
-
-/**
- * Product card for the service pages: photo, title, description, buttons and panel.
- *
- * @param array $item Photo from salu_photo_items().
- */
-function salu_render_product_card( array $item ) {
-	?>
-	<article class="photo-card product-card">
-		<figure class="photo">
-			<?php salu_photo_img( $item ); ?>
-		</figure>
-		<div class="photo-card-body">
-			<?php if ( '' !== $item['title'] ) : ?>
-				<h3><?php echo esc_html( $item['title'] ); ?></h3>
-			<?php endif; ?>
-			<?php if ( '' !== $item['text'] ) : ?>
-				<p><?php echo esc_html( $item['text'] ); ?></p>
-			<?php endif; ?>
-			<?php salu_render_product_actions( $item ); ?>
-		</div>
-		<?php salu_render_product_panel( $item ); ?>
-	</article>
-	<?php
-}
-
-/**
- * Featured product: photo with text and buttons, and its details panel below.
- *
- * @param array $item Photo from salu_photo_items().
- */
-function salu_render_product_split( array $item ) {
-	?>
-	<div class="product-feature">
-		<div class="split">
-			<figure class="photo split-media">
-				<?php salu_photo_img( $item ); ?>
-			</figure>
-			<div class="split-text">
-				<?php if ( '' !== $item['title'] ) : ?>
-					<h2><?php echo esc_html( $item['title'] ); ?></h2>
-				<?php endif; ?>
-				<?php if ( '' !== $item['text'] ) : ?>
-					<p class="lead"><?php echo esc_html( $item['text'] ); ?></p>
-				<?php endif; ?>
-				<?php salu_render_product_actions( $item ); ?>
-			</div>
-		</div>
-		<?php salu_render_product_panel( $item ); ?>
-	</div>
-	<?php
-}
-
-/**
- * Keeps product details (and the open/close behaviour) working on the public site.
- */
-function salu_product_details_assets() {
-	wp_enqueue_script( 'salu-product-details', get_theme_file_uri( 'assets/js/product-details.js' ), array(), SALU_VERSION, true );
-}
-add_action( 'wp_enqueue_scripts', 'salu_product_details_assets' );

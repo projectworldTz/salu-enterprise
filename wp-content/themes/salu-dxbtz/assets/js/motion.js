@@ -59,6 +59,9 @@
 		{ selector: '.card', mode: 'up' },
 		{ selector: '.photo-card', mode: 'up' },
 		{ selector: '.product-card', mode: 'up' },
+		{ selector: '.review-card', mode: 'up' },
+		{ selector: '.views-grid > *', mode: 'up' },
+		{ selector: '.product-feature', mode: 'up' },
 		{ selector: '.value-card', mode: 'up' },
 		{ selector: '.steps > *', mode: 'up' },
 		{ selector: '.cta-inner', mode: 'up' }
@@ -69,7 +72,7 @@
 
 	targets.forEach( function ( target ) {
 		document.querySelectorAll( target.selector ).forEach( function ( el ) {
-			if ( el.closest( '.product-details' ) || el.hasAttribute( 'data-reveal' ) ) {
+			if ( el.hasAttribute( 'data-reveal' ) ) {
 				return;
 			}
 			el.setAttribute( 'data-reveal', target.mode );
@@ -102,20 +105,21 @@
 	}
 	// ---------- Company figures: count up once, when they come into view ----------
 	function countUp( el ) {
-		var end = parseInt( el.getAttribute( 'data-count-to' ), 10 );
+		var end = parseFloat( el.getAttribute( 'data-count-to' ) );
+		var decimals = parseInt( el.getAttribute( 'data-count-decimals' ) || '0', 10 );
 		if ( ! end ) {
 			return;
 		}
 		var start = null;
 		var duration = 1400;
-		el.textContent = '0';
+		el.textContent = ( 0 ).toFixed( decimals );
 		var step = function ( timestamp ) {
 			if ( start === null ) {
 				start = timestamp;
 			}
 			var progress = Math.min( ( timestamp - start ) / duration, 1 );
 			var eased = 1 - Math.pow( 1 - progress, 3 );
-			el.textContent = String( Math.round( end * eased ) );
+			el.textContent = ( end * eased ).toFixed( decimals );
 			if ( progress < 1 ) {
 				window.requestAnimationFrame( step );
 			}
@@ -135,6 +139,72 @@
 		}, { threshold: 0.4 } );
 		counters.forEach( function ( el ) {
 			countObserver.observe( el );
+		} );
+	}
+
+	// ---------- Rating bars: grow from zero when the summary comes into view ----------
+	var bars = document.querySelectorAll( '[data-bars]' );
+	if ( bars.length && ! reduceMotion && 'IntersectionObserver' in window ) {
+		var barObserver = new IntersectionObserver( function ( entries, obs ) {
+			entries.forEach( function ( entry ) {
+				if ( entry.isIntersecting ) {
+					entry.target.classList.add( 'is-in' );
+					obs.unobserve( entry.target );
+				}
+			} );
+		}, { threshold: 0.3 } );
+		bars.forEach( function ( el ) {
+			barObserver.observe( el.closest( '.reviews-summary' ) || el );
+		} );
+	}
+
+	// ---------- Parallax: hero photos drift slower than the page (transform only) ----------
+	var parallaxLayers = Array.prototype.slice.call( document.querySelectorAll( '[data-parallax]' ) );
+	if ( parallaxLayers.length && ! reduceMotion && window.innerWidth >= 700 ) {
+		var ticking = false;
+		var updateParallax = function () {
+			ticking = false;
+			parallaxLayers.forEach( function ( layer ) {
+				var banner = layer.parentElement;
+				var rect = banner.getBoundingClientRect();
+				if ( rect.bottom < 0 || rect.top > window.innerHeight ) {
+					return; // Off screen: skip the work.
+				}
+				var speed = parseFloat( layer.getAttribute( 'data-parallax' ) ) || 0.2;
+				var limit = rect.height * 0.15; // The layer is taller than the banner, so it never shows an edge.
+				var shift = Math.max( -limit, Math.min( limit, -rect.top * speed ) );
+				layer.style.transform = 'translate3d(0,' + shift.toFixed( 1 ) + 'px,0)';
+			} );
+		};
+		window.addEventListener( 'scroll', function () {
+			if ( ! ticking ) {
+				ticking = true;
+				window.requestAnimationFrame( updateParallax );
+			}
+		}, { passive: true } );
+		updateParallax();
+	}
+
+	// ---------- 3D tilt on product cards (mouse only, never on touch screens) ----------
+	var canTilt = window.matchMedia && window.matchMedia( '(hover: hover) and (pointer: fine)' ).matches && ! reduceMotion;
+	if ( canTilt ) {
+		document.querySelectorAll( '[data-tilt]' ).forEach( function ( card ) {
+			var frame = null;
+			card.addEventListener( 'pointermove', function ( event ) {
+				if ( frame ) {
+					return;
+				}
+				frame = window.requestAnimationFrame( function () {
+					frame = null;
+					var rect = card.getBoundingClientRect();
+					var px = ( event.clientX - rect.left ) / rect.width - 0.5;
+					var py = ( event.clientY - rect.top ) / rect.height - 0.5;
+					card.style.transform = 'perspective(900px) rotateX(' + ( -py * 5 ).toFixed( 2 ) + 'deg) rotateY(' + ( px * 6 ).toFixed( 2 ) + 'deg) translateY(-4px)';
+				} );
+			} );
+			card.addEventListener( 'pointerleave', function () {
+				card.style.transform = '';
+			} );
 		} );
 	}
 

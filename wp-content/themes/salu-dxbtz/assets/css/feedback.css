@@ -1,0 +1,220 @@
+/*
+ * SALU DXBTZ – Customer Views: the public page, the home page section and the form.
+ * Loaded after theme.css. Mobile-first; nothing may exceed the viewport width.
+ */
+
+:root {
+	--view-ink: #0f172a;
+	--view-muted: #5b6678;
+	--view-line: #e3e8f1;
+	--view-red: #b42318;
+}
+
+/* ---------- Page layout: views on the left, the form on the right ---------- */
+
+.views-layout {
+	display: grid;
+	gap: 40px;
+	grid-template-columns: minmax(0, 1fr);
+	align-items: start;
+}
+
+.views-list,
+.views-form-col {
+	min-width: 0;
+}
+
+@media (min-width: 960px) {
+	.views-layout { grid-template-columns: minmax(0, 1fr) minmax(320px, 400px); gap: 48px; }
+	.views-form-col {
+		position: sticky;
+		top: calc(var(--header-h) + 24px);
+	}
+}
+
+.section-head--left {
+	margin-bottom: 26px;
+	text-align: left;
+}
+
+.section-head--left p { margin: 0; }
+
+/* ---------- Cards ---------- */
+
+.views-grid {
+	display: grid;
+	gap: 22px;
+	grid-template-columns: minmax(0, 1fr);
+}
+
+@media (min-width: 640px) {
+	.views-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* Home page section: up to three views across on wide screens. */
+@media (min-width: 1000px) {
+	.views-grid--wide { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+.view-card {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+	min-width: 0;
+	padding: 28px 26px 24px;
+	background: #fff;
+	border: 1px solid var(--view-line);
+	border-radius: var(--radius-lg);
+	box-shadow: var(--shadow-sm);
+	transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.view-card:hover {
+	transform: translateY(-3px);
+	box-shadow: var(--shadow);
+}
+
+.view-card__mark {
+	position: absolute;
+	top: 6px;
+	right: 22px;
+	color: var(--gold);
+	font-family: Georgia, "Times New Roman", serif;
+	font-size: 4.5rem;
+	line-height: 1;
+	opacity: 0.35;
+	pointer-events: none;
+}
+
+.view-card__subject {
+	margin: 0;
+	font-size: 1.12rem;
+	line-height: 1.3;
+	color: var(--view-ink);
+	overflow-wrap: anywhere;
+}
+
+.view-card__text {
+	flex: 1;
+}
+
+.view-card__text p {
+	margin: 0 0 0.7em;
+	color: var(--view-muted);
+	overflow-wrap: anywhere;
+}
+
+.view-card__text p:last-child { margin-bottom: 0; }
+
+.view-card__meta {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: 4px 12px;
+	padding-top: 14px;
+	border-top: 1px solid var(--view-line);
+	font-size: 0.9rem;
+}
+
+.view-card__name {
+	color: var(--view-ink);
+	overflow-wrap: anywhere;
+}
+
+.view-card__date {
+	color: var(--view-muted);
+	white-space: nowrap;
+}
+
+.views-empty {
+	padding: 28px;
+	border: 1px dashed #c9d3e2;
+	border-radius: var(--radius-lg);
+	background: #fff;
+	text-align: center;
+}
+
+.views-empty p { margin: 0; color: var(--view-muted); }
+
+.views-more {
+	margin: 28px 0 0;
+	text-align: center;
+}
+
+.views-pager {
+	margin-top: 28px;
+}
+
+.views-pager ul {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 8px;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.views-pager .page-numbers {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-width: 44px;
+	min-height: 44px;
+	padding: 0 14px;
+	border: 1px solid #d3dbe7;
+	border-radius: 999px;
+	background: #fff;
+	color: var(--navy-2);
+	font-weight: 600;
+	text-decoration: none;
+}
+
+.views-pager .page-numbers.current,
+.views-pager .page-numbers:hover {
+	background: var(--navy);
+	border-color: var(--navy);
+	color: #fff;
+}
+
+/* ---------- Form ---------- */
+
+.views-form-wrap {
+	min-width: 0;
+}
+
+.views-form-title {
+	margin: 0 0 8px;
+	font-size: 1.5rem;
+}
+
+.views-form-intro {
+	margin: 0 0 22px;
+	color: var(--view-muted);
+	font-size: 0.95rem;
+}
+
+.views-form .btn { margin-top: 4px; }
+
+.field-error {
+	display: block;
+	margin-top: 7px;
+	color: var(--view-red);
+	font-size: 0.85rem;
+	font-weight: 600;
+}
+
+.field input[aria-invalid="true"],
+.field textarea[aria-invalid="true"] {
+	border-color: var(--view-red);
+	background: #fffbfa;
+}
+
+.field textarea { min-height: 150px; }
+
+@media (prefers-reduced-motion: reduce) {
+	.view-card { transition: none; }
+	.view-card:hover { transform: none; }
+}

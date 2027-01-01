@@ -68,7 +68,7 @@ function salu_render_page_banner( $photo_key, array $args ) {
 	?>
 	<section class="page-banner<?php echo '' !== $args['class'] ? ' ' . esc_attr( $args['class'] ) : ''; ?><?php echo $item ? ' has-photo' : ''; ?>">
 		<?php if ( $item ) : ?>
-			<div class="page-banner__media">
+			<div class="page-banner__media" data-parallax="0.2">
 				<?php salu_photo_img( $item, '100vw', false ); ?>
 			</div>
 		<?php endif; ?>
