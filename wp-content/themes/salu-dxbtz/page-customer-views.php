@@ -49,7 +49,7 @@ $salu_views      = salu_feedback_public( $salu_views_page, 9 );
 				<div class="views-list">
 					<header class="section-head section-head--left">
 						<h2><?php esc_html_e( 'What customers say', 'salu-dxbtz' ); ?></h2>
-						<p><?php esc_html_e( 'Views from customers about our products, service and delivery.', 'salu-dxbtz' ); ?></p>
+						<p><?php esc_html_e( 'Reviews from customers about our products, service and delivery.', 'salu-dxbtz' ); ?></p>
 					</header>
 
 					<?php if ( empty( $salu_views['rows'] ) ) : ?>

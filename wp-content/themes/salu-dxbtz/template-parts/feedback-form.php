@@ -31,7 +31,7 @@ $salu_views_val = static function ( $key ) use ( $salu_views_old ) {
 
 	<form class="quote-form views-form" method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>" novalidate>
 		<h2 class="views-form-title"><?php esc_html_e( 'Share your review', 'salu-dxbtz' ); ?></h2>
-		<p class="views-form-intro"><?php esc_html_e( 'Tell us about your experience, suggestions or feedback. No account is needed. Your name and subject appear with your view once it is approved. Your email address is never shown.', 'salu-dxbtz' ); ?></p>
+		<p class="views-form-intro"><?php esc_html_e( 'Tell us about your experience, suggestions or feedback. No account is needed. Your name and subject appear with your review once it is approved. Your email address is never shown.', 'salu-dxbtz' ); ?></p>
 
 		<input type="hidden" name="action" value="salu_feedback" />
 		<?php wp_nonce_field( 'salu_feedback_submit', 'salu_views_nonce' ); ?>
@@ -60,11 +60,11 @@ $salu_views_val = static function ( $key ) use ( $salu_views_old ) {
 		</div>
 
 		<div class="field">
-			<label for="views-message"><?php esc_html_e( 'Your view', 'salu-dxbtz' ); ?> <span class="req">*</span></label>
+			<label for="views-message"><?php esc_html_e( 'Your review', 'salu-dxbtz' ); ?> <span class="req">*</span></label>
 			<textarea id="views-message" name="views_message" rows="6" required minlength="10" maxlength="2000" placeholder="<?php esc_attr_e( 'Share your experience, suggestion or feedback.', 'salu-dxbtz' ); ?>"><?php echo isset( $salu_views_old['message'] ) ? esc_textarea( (string) $salu_views_old['message'] ) : ''; ?></textarea>
 			<small class="hint"><span data-views-count>0</span> / 2000</small>
 		</div>
 
-		<button class="btn btn-primary btn-block" type="submit"><?php esc_html_e( 'Send my view', 'salu-dxbtz' ); ?></button>
+		<button class="btn btn-primary btn-block" type="submit"><?php esc_html_e( 'Send my review', 'salu-dxbtz' ); ?></button>
 	</form>
 </div>

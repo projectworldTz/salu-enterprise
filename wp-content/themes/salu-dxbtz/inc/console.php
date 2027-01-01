@@ -339,7 +339,7 @@ function salu_console_sidebar() {
 								<?php if ( isset( $item['page'] ) && 'salu-requests' === $item['page'] && $pending > 0 ) : ?>
 									<span class="sc-badge sc-badge--alert" aria-label="<?php echo esc_attr( sprintf( _n( '%d new request', '%d new requests', $pending, 'salu-dxbtz' ), $pending ) ); ?>"><?php echo esc_html( (string) $pending ); ?></span>
 								<?php elseif ( isset( $item['page'] ) && 'salu-feedback' === $item['page'] && $pending_views > 0 ) : ?>
-									<span class="sc-badge sc-badge--alert" aria-label="<?php echo esc_attr( sprintf( _n( '%d view waiting for approval', '%d views waiting for approval', $pending_views, 'salu-dxbtz' ), $pending_views ) ); ?>"><?php echo esc_html( (string) $pending_views ); ?></span>
+									<span class="sc-badge sc-badge--alert" aria-label="<?php echo esc_attr( sprintf( _n( '%d review waiting for approval', '%d reviews waiting for approval', $pending_views, 'salu-dxbtz' ), $pending_views ) ); ?>"><?php echo esc_html( (string) $pending_views ); ?></span>
 								<?php endif; ?>
 							</a>
 						</li>
@@ -776,6 +776,7 @@ function salu_console_screen_pages() {
 								<td><span class="sc-status sc-status--<?php echo esc_attr( $page->post_status ); ?>"><?php echo esc_html( get_post_status_object( $page->post_status )->label ); ?></span></td>
 								<td class="sc-col-actions">
 									<a class="sc-btn sc-btn--ghost sc-btn--sm" href="<?php echo esc_url( get_edit_post_link( $page->ID ) ); ?>"><?php esc_html_e( 'Edit', 'salu-dxbtz' ); ?></a>
+									<a class="sc-btn sc-btn--ghost sc-btn--sm" href="<?php echo esc_url( salu_console_url( 'salu-page-seo', array( 'page_id' => $page->ID ) ) ); ?>"><?php esc_html_e( 'SEO', 'salu-dxbtz' ); ?></a>
 									<a class="sc-btn sc-btn--ghost sc-btn--sm" href="<?php echo esc_url( get_permalink( $page ) ); ?>" target="_blank" rel="noopener"><?php esc_html_e( 'View', 'salu-dxbtz' ); ?></a>
 								</td>
 							</tr>

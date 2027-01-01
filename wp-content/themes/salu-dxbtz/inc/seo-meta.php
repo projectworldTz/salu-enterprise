@@ -207,156 +207,6 @@ function salu_seo_recommendations( array $seo, $title, $desc, $image ) {
 
 	return $tips;
 }
-
-/* ------------------------------------------------------------------------------------
- * Page editor meta box (Pages in WordPress admin)
- * ---------------------------------------------------------------------------------- */
-
-/**
- * Registers the SEO meta box on pages.
- */
-function salu_seo_register_page_metabox() {
-	add_meta_box(
-		'salu-seo',
-		__( 'SEO and social sharing', 'salu-dxbtz' ),
-		'salu_seo_render_page_metabox',
-		'page',
-		'normal',
-		'default'
-	);
-}
-add_action( 'add_meta_boxes', 'salu_seo_register_page_metabox' );
-
-/**
- * Prints the SEO meta box.
- *
- * @param WP_Post $post Page being edited.
- */
-function salu_seo_render_page_metabox( $post ) {
-	$seo      = salu_seo_get( $post->ID );
-	$defaults = salu_seo_page_default( $post );
-	$title    = '' !== $seo['title'] ? $seo['title'] : $defaults['title'];
-	$desc     = '' !== $seo['description'] ? $seo['description'] : $defaults['description'];
-	$image    = $seo['og_image'] ? (int) $seo['og_image'] : 0;
-	$tips     = salu_seo_recommendations( $seo, $title, $desc, (bool) $image || (bool) salu_seo_default_share_image( $post ) );
-
-	wp_nonce_field( 'salu_seo_page_' . $post->ID, 'salu_seo_nonce' );
-	salu_seo_render_fields(
-		'salu_seo',
-		$seo,
-		$defaults,
-		$image,
-		$tips
-	);
-}
-
-/**
- * Prints the SEO inputs. Used by the page meta box and the product form.
- *
- * @param string $name     Name of the array the inputs belong to (e.g. salu_seo).
- * @param array  $seo      Values from salu_seo_get().
- * @param array  $defaults Default title and description ('title', 'description').
- * @param int    $image    Social image attachment ID, or 0.
- * @param array  $tips     Recommendation messages.
- */
-function salu_seo_render_fields( $name, array $seo, array $defaults, $image, array $tips ) {
-	$placeholder_title = $defaults['title'] ?? '';
-	$placeholder_desc  = $defaults['description'] ?? '';
-	$img_url           = $image ? wp_get_attachment_image_url( $image, 'medium' ) : '';
-	?>
-	<div class="salu-seo-fields" data-seo-fields>
-		<p class="description"><?php esc_html_e( 'Leave a field empty to use the default shown in grey. These fields control how the page appears in Google and when it is shared on Facebook, WhatsApp or X.', 'salu-dxbtz' ); ?></p>
-
-		<p>
-			<label for="<?php echo esc_attr( $name ); ?>-title"><strong><?php esc_html_e( 'SEO title', 'salu-dxbtz' ); ?></strong></label><br />
-			<input type="text" class="large-text" id="<?php echo esc_attr( $name ); ?>-title" name="<?php echo esc_attr( $name ); ?>[title]" value="<?php echo esc_attr( $seo['title'] ); ?>" placeholder="<?php echo esc_attr( $placeholder_title ); ?>" maxlength="200" data-seo-count="<?php echo esc_attr( (string) SALU_SEO_TITLE_WARN ); ?>" />
-			<span class="description" data-seo-counter><?php echo esc_html( (string) mb_strlen( $seo['title'] ) ); ?></span> / <?php echo esc_html( (string) SALU_SEO_TITLE_WARN ); ?>
-		</p>
-
-		<p>
-			<label for="<?php echo esc_attr( $name ); ?>-description"><strong><?php esc_html_e( 'Meta description', 'salu-dxbtz' ); ?></strong></label><br />
-			<textarea class="large-text" rows="3" id="<?php echo esc_attr( $name ); ?>-description" name="<?php echo esc_attr( $name ); ?>[description]" maxlength="300" placeholder="<?php echo esc_attr( $placeholder_desc ); ?>" data-seo-count="<?php echo esc_attr( (string) SALU_SEO_DESCRIPTION_WARN ); ?>"><?php echo esc_textarea( $seo['description'] ); ?></textarea>
-			<span class="description" data-seo-counter><?php echo esc_html( (string) mb_strlen( $seo['description'] ) ); ?></span> / <?php echo esc_html( (string) SALU_SEO_DESCRIPTION_WARN ); ?>
-		</p>
-
-		<p>
-			<label for="<?php echo esc_attr( $name ); ?>-keyword"><strong><?php esc_html_e( 'Focus keyword', 'salu-dxbtz' ); ?></strong></label><br />
-			<input type="text" class="regular-text" id="<?php echo esc_attr( $name ); ?>-keyword" name="<?php echo esc_attr( $name ); ?>[keyword]" value="<?php echo esc_attr( $seo['keyword'] ); ?>" maxlength="80" />
-			<span class="description"><?php esc_html_e( 'The main phrase this page should rank for. Used only for the recommendations below.', 'salu-dxbtz' ); ?></span>
-		</p>
-
-		<p>
-			<label for="<?php echo esc_attr( $name ); ?>-canonical"><strong><?php esc_html_e( 'Canonical URL (optional)', 'salu-dxbtz' ); ?></strong></label><br />
-			<input type="url" class="large-text" id="<?php echo esc_attr( $name ); ?>-canonical" name="<?php echo esc_attr( $name ); ?>[canonical]" value="<?php echo esc_attr( $seo['canonical'] ); ?>" />
-			<span class="description"><?php esc_html_e( 'Only for duplicate pages. Must be an address on this website. Leave empty to use the page address.', 'salu-dxbtz' ); ?></span>
-		</p>
-
-		<fieldset>
-			<legend><strong><?php esc_html_e( 'Social sharing', 'salu-dxbtz' ); ?></strong></legend>
-			<p>
-				<label for="<?php echo esc_attr( $name ); ?>-og-title"><?php esc_html_e( 'Share title (optional)', 'salu-dxbtz' ); ?></label><br />
-				<input type="text" class="large-text" id="<?php echo esc_attr( $name ); ?>-og-title" name="<?php echo esc_attr( $name ); ?>[og_title]" value="<?php echo esc_attr( $seo['og_title'] ); ?>" maxlength="200" />
-			</p>
-			<p>
-				<label for="<?php echo esc_attr( $name ); ?>-og-description"><?php esc_html_e( 'Share description (optional)', 'salu-dxbtz' ); ?></label><br />
-				<textarea class="large-text" rows="2" id="<?php echo esc_attr( $name ); ?>-og-description" name="<?php echo esc_attr( $name ); ?>[og_description]" maxlength="300"><?php echo esc_textarea( $seo['og_description'] ); ?></textarea>
-			</p>
-			<div class="salu-seo-image">
-				<input type="hidden" id="<?php echo esc_attr( $name ); ?>-og-image" name="<?php echo esc_attr( $name ); ?>[og_image]" value="<?php echo esc_attr( (string) $image ); ?>" data-seo-image-input />
-				<p>
-					<button type="button" class="button" data-seo-pick="<?php echo esc_attr( $name ); ?>-og-image"><?php esc_html_e( 'Choose sharing image', 'salu-dxbtz' ); ?></button>
-					<button type="button" class="button-link" data-seo-clear="<?php echo esc_attr( $name ); ?>-og-image"><?php esc_html_e( 'Remove', 'salu-dxbtz' ); ?></button>
-				</p>
-				<p class="description"><?php esc_html_e( 'Best at 1200 x 630 pixels. Leave empty to use the first product photo or the site logo.', 'salu-dxbtz' ); ?></p>
-				<div data-seo-image-preview>
-					<?php if ( $img_url ) : ?>
-						<img src="<?php echo esc_url( $img_url ); ?>" alt="" style="max-width:240px;height:auto" />
-					<?php endif; ?>
-				</div>
-			</div>
-		</fieldset>
-
-		<p>
-			<label><input type="checkbox" name="<?php echo esc_attr( $name ); ?>[noindex]" value="1" <?php checked( $seo['noindex'] ); ?> />
-				<strong><?php esc_html_e( 'Hide this page from search engines', 'salu-dxbtz' ); ?></strong></label>
-			<span class="description"><?php esc_html_e( 'Adds a noindex instruction and leaves the page out of the sitemap.', 'salu-dxbtz' ); ?></span>
-		</p>
-
-		<?php if ( $tips ) : ?>
-			<div class="notice notice-info inline salu-seo-tips" data-seo-tips>
-				<p><strong><?php esc_html_e( 'Recommendations', 'salu-dxbtz' ); ?></strong></p>
-				<ul>
-					<?php foreach ( $tips as $tip ) : ?>
-						<li><?php echo esc_html( $tip ); ?></li>
-					<?php endforeach; ?>
-				</ul>
-			</div>
-		<?php endif; ?>
-	</div>
-	<?php
-}
-
-/**
- * Saves the SEO meta box when a page is saved.
- *
- * @param int     $post_id Post ID.
- * @param WP_Post $post    Post.
- */
-function salu_seo_save_page( $post_id, $post ) {
-	if ( wp_is_post_autosave( $post_id ) || wp_is_post_revision( $post_id ) ) {
-		return;
-	}
-	if ( ! isset( $_POST['salu_seo_nonce'] ) || ! wp_verify_nonce( sanitize_text_field( wp_unslash( $_POST['salu_seo_nonce'] ) ), 'salu_seo_page_' . $post_id ) ) {
-		return;
-	}
-	if ( ! current_user_can( 'edit_post', $post_id ) || ! $post instanceof WP_Post || 'page' !== $post->post_type ) {
-		return;
-	}
-	$raw = isset( $_POST['salu_seo'] ) && is_array( $_POST['salu_seo'] ) ? wp_unslash( $_POST['salu_seo'] ) : array(); // phpcs:ignore WordPress.Security.ValidatedSanitizedInput -- sanitised in salu_seo_sanitize().
-	salu_seo_save( $post_id, $raw );
-}
-add_action( 'save_post_page', 'salu_seo_save_page', 10, 2 );
-
 /**
  * Default social image for a post: the first product photo, when the post is a product.
  *
@@ -377,20 +227,161 @@ function salu_seo_default_share_image( $post ) {
  * @param string $hook Admin page hook.
  */
 function salu_seo_admin_assets( $hook ) {
-	// Read-only checks: only decide which scripts to load.
-	$is_page_editor = false;
-	if ( 'post-new.php' === $hook && isset( $_GET['post_type'] ) && 'page' === $_GET['post_type'] ) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended
-		$is_page_editor = true;
-	} elseif ( 'post.php' === $hook && isset( $_GET['post'] ) ) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended
-		$is_page_editor = 'page' === get_post_type( absint( $_GET['post'] ) ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended
-	}
-	$is_product = isset( $_GET['page'] ) && 'salu-products' === $_GET['page']; // phpcs:ignore WordPress.Security.NonceVerification.Recommended
-	if ( ! $is_page_editor && ! $is_product ) {
+	// Read-only check: only decides which console screens need the counters and picker.
+	$page = isset( $_GET['page'] ) ? sanitize_key( wp_unslash( $_GET['page'] ) ) : ''; // phpcs:ignore WordPress.Security.NonceVerification.Recommended
+	if ( ! in_array( $page, array( 'salu-products', 'salu-page-seo' ), true ) ) {
 		return;
 	}
-	if ( $is_page_editor ) {
+	if ( 'salu-page-seo' === $page ) {
 		wp_enqueue_media();
 	}
 	wp_enqueue_script( 'salu-seo-admin', get_theme_file_uri( 'assets/js/seo-admin.js' ), array(), SALU_VERSION, true );
 }
 add_action( 'admin_enqueue_scripts', 'salu_seo_admin_assets' );
+
+/* ------------------------------------------------------------------------------------
+ * Console: SEO for one page (opened from Manage Pages)
+ * ---------------------------------------------------------------------------------- */
+
+/**
+ * Registers the hidden Page SEO screen under the console (reached from Manage Pages).
+ */
+function salu_console_page_seo_menu() {
+	add_submenu_page(
+		SALU_CONSOLE_SLUG,
+		__( 'Page SEO', 'salu-dxbtz' ),
+		__( 'Page SEO', 'salu-dxbtz' ),
+		'edit_pages',
+		'salu-page-seo',
+		'salu_console_screen_page_seo'
+	);
+}
+add_action( 'admin_menu', 'salu_console_page_seo_menu', 7 );
+
+/**
+ * Page SEO screen: title, description, keyword, canonical, social sharing and hiding,
+ * with live counters and recommendations.
+ */
+function salu_console_screen_page_seo() {
+	salu_console_require( 'edit_pages' );
+	$page_id = isset( $_GET['page_id'] ) ? absint( wp_unslash( $_GET['page_id'] ) ) : 0; // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read only.
+	$page    = $page_id ? get_post( $page_id ) : null;
+	if ( ! $page || 'page' !== $page->post_type ) {
+		wp_safe_redirect( salu_console_url( 'salu-pages' ) );
+		exit;
+	}
+
+	$seo      = salu_seo_get( $page_id );
+	$defaults = salu_seo_page_default( $page );
+	$title    = '' !== $seo['title'] ? $seo['title'] : $defaults['title'];
+	$desc     = '' !== $seo['description'] ? $seo['description'] : $defaults['description'];
+	$image    = (int) $seo['og_image'];
+	$img_url  = $image ? wp_get_attachment_image_url( $image, 'medium' ) : '';
+	$tips     = salu_seo_recommendations( $seo, $title, $desc, (bool) $image || (bool) salu_seo_default_share_image( $page ) );
+	$heading  = sprintf(
+		/* translators: %s: page title. */
+		__( 'SEO: %s', 'salu-dxbtz' ),
+		get_the_title( $page )
+	);
+	?>
+	<div class="sc-page">
+		<nav class="sc-crumbs" aria-label="<?php esc_attr_e( 'Breadcrumb', 'salu-dxbtz' ); ?>">
+			<a href="<?php echo esc_url( salu_console_url( 'salu-pages' ) ); ?>"><?php esc_html_e( 'Manage Pages', 'salu-dxbtz' ); ?></a>
+			<span aria-hidden="true">/</span>
+			<span><?php echo esc_html( get_the_title( $page ) ); ?></span>
+		</nav>
+
+		<?php salu_console_head( $heading, __( 'Leave a field empty to use the default shown in grey. These fields control how the page appears in Google and when it is shared.', 'salu-dxbtz' ) ); ?>
+
+		<section class="sc-card sc-card--narrow">
+			<form class="sc-form" method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>">
+				<input type="hidden" name="action" value="salu_console_page_seo_save" />
+				<input type="hidden" name="page_id" value="<?php echo esc_attr( (string) $page_id ); ?>" />
+				<?php wp_nonce_field( 'salu_console_page_seo_' . $page_id ); ?>
+
+				<label class="sc-field">
+					<span><?php esc_html_e( 'SEO title', 'salu-dxbtz' ); ?></span>
+					<input type="text" name="salu_seo[title]" maxlength="200" value="<?php echo esc_attr( $seo['title'] ); ?>" placeholder="<?php echo esc_attr( $defaults['title'] ); ?>" data-seo-count="<?php echo esc_attr( (string) SALU_SEO_TITLE_WARN ); ?>" />
+					<small><span data-seo-counter><?php echo esc_html( (string) mb_strlen( $seo['title'] ) ); ?></span> / <?php echo esc_html( (string) SALU_SEO_TITLE_WARN ); ?> <?php esc_html_e( 'characters recommended', 'salu-dxbtz' ); ?></small>
+				</label>
+				<label class="sc-field">
+					<span><?php esc_html_e( 'Meta description', 'salu-dxbtz' ); ?></span>
+					<textarea name="salu_seo[description]" rows="3" maxlength="300" placeholder="<?php echo esc_attr( $defaults['description'] ); ?>" data-seo-count="<?php echo esc_attr( (string) SALU_SEO_DESCRIPTION_WARN ); ?>"><?php echo esc_textarea( $seo['description'] ); ?></textarea>
+					<small><span data-seo-counter><?php echo esc_html( (string) mb_strlen( $seo['description'] ) ); ?></span> / <?php echo esc_html( (string) SALU_SEO_DESCRIPTION_WARN ); ?> <?php esc_html_e( 'characters recommended', 'salu-dxbtz' ); ?></small>
+				</label>
+				<label class="sc-field">
+					<span><?php esc_html_e( 'Focus keyword', 'salu-dxbtz' ); ?></span>
+					<input type="text" name="salu_seo[keyword]" maxlength="80" value="<?php echo esc_attr( $seo['keyword'] ); ?>" />
+					<small><?php esc_html_e( 'The main phrase this page should rank for. Used only for the recommendations below.', 'salu-dxbtz' ); ?></small>
+				</label>
+				<label class="sc-field">
+					<span><?php esc_html_e( 'Canonical address (optional)', 'salu-dxbtz' ); ?></span>
+					<input type="url" name="salu_seo[canonical]" maxlength="300" value="<?php echo esc_attr( $seo['canonical'] ); ?>" />
+					<small><?php esc_html_e( 'Only for duplicate pages. Must be an address on this website. Leave empty to use this page’s address.', 'salu-dxbtz' ); ?></small>
+				</label>
+
+				<h3><?php esc_html_e( 'Social sharing', 'salu-dxbtz' ); ?></h3>
+				<label class="sc-field">
+					<span><?php esc_html_e( 'Share title (optional)', 'salu-dxbtz' ); ?></span>
+					<input type="text" name="salu_seo[og_title]" maxlength="200" value="<?php echo esc_attr( $seo['og_title'] ); ?>" />
+				</label>
+				<label class="sc-field">
+					<span><?php esc_html_e( 'Share description (optional)', 'salu-dxbtz' ); ?></span>
+					<textarea name="salu_seo[og_description]" rows="2" maxlength="300"><?php echo esc_textarea( $seo['og_description'] ); ?></textarea>
+				</label>
+				<div class="salu-seo-image">
+					<input type="hidden" name="salu_seo[og_image]" value="<?php echo esc_attr( (string) $image ); ?>" data-seo-image-input />
+					<p>
+						<button type="button" class="sc-btn sc-btn--ghost sc-btn--sm" data-seo-pick="og-image"><?php esc_html_e( 'Choose sharing image', 'salu-dxbtz' ); ?></button>
+						<button type="button" class="sc-btn sc-btn--ghost sc-btn--sm" data-seo-clear="og-image"><?php esc_html_e( 'Remove', 'salu-dxbtz' ); ?></button>
+					</p>
+					<small><?php esc_html_e( 'Best at 1200 x 630 pixels. Leave empty to use the first product photo or the site logo.', 'salu-dxbtz' ); ?></small>
+					<div data-seo-image-preview>
+						<?php if ( $img_url ) : ?>
+							<img src="<?php echo esc_url( $img_url ); ?>" alt="" style="max-width:240px;height:auto" />
+						<?php endif; ?>
+					</div>
+				</div>
+
+				<label class="sc-toggle">
+					<input type="checkbox" name="salu_seo[noindex]" value="1" <?php checked( $seo['noindex'] ); ?> />
+					<span>
+						<strong><?php esc_html_e( 'Hide this page from search engines', 'salu-dxbtz' ); ?></strong>
+						<small><?php esc_html_e( 'Adds a noindex instruction and leaves the page out of the sitemap.', 'salu-dxbtz' ); ?></small>
+					</span>
+				</label>
+
+				<?php if ( $tips ) : ?>
+					<ul class="sc-muted sc-list" data-seo-tips>
+						<?php foreach ( $tips as $tip ) : ?>
+							<li><?php echo esc_html( $tip ); ?></li>
+						<?php endforeach; ?>
+					</ul>
+				<?php endif; ?>
+
+				<button type="submit" class="sc-btn sc-btn--primary"><?php esc_html_e( 'Save SEO', 'salu-dxbtz' ); ?></button>
+			</form>
+		</section>
+	</div>
+	<?php
+}
+
+/**
+ * Saves the Page SEO screen (admin-post.php).
+ */
+function salu_console_handle_page_seo_save() {
+	salu_console_require( 'edit_pages' );
+	$page_id = isset( $_POST['page_id'] ) ? absint( wp_unslash( $_POST['page_id'] ) ) : 0;
+	check_admin_referer( 'salu_console_page_seo_' . $page_id );
+
+	$page = $page_id ? get_post( $page_id ) : null;
+	if ( ! $page || 'page' !== $page->post_type || ! current_user_can( 'edit_page', $page_id ) ) {
+		wp_safe_redirect( salu_console_url( 'salu-pages' ) );
+		exit;
+	}
+
+	$raw = isset( $_POST['salu_seo'] ) && is_array( $_POST['salu_seo'] ) ? wp_unslash( $_POST['salu_seo'] ) : array(); // phpcs:ignore WordPress.Security.ValidatedSanitizedInput -- sanitised in salu_seo_sanitize().
+	salu_seo_save( $page_id, $raw );
+	salu_console_back( 'salu-page-seo', 'saved', array( 'page_id' => $page_id ) );
+}
+add_action( 'admin_post_salu_console_page_seo_save', 'salu_console_handle_page_seo_save' );
