@@ -194,7 +194,7 @@ get_header();
 		<section class="section section-alt" aria-labelledby="views-home-title">
 			<div class="container">
 				<header class="section-head">
-					<p class="eyebrow"><?php esc_html_e( 'Customer Views', 'salu-dxbtz' ); ?></p>
+					<p class="eyebrow"><?php esc_html_e( 'Customer Reviews', 'salu-dxbtz' ); ?></p>
 					<h2 id="views-home-title"><?php echo esc_html( salu_text( 'views_home_title' ) ); ?></h2>
 				</header>
 				<?php if ( ! empty( $salu_views['rows'] ) ) : ?>
@@ -204,12 +204,12 @@ get_header();
 						<?php endforeach; ?>
 					</div>
 				<?php else : ?>
-					<p class="views-empty"><?php esc_html_e( 'No views have been published yet. Be the first to share your experience.', 'salu-dxbtz' ); ?></p>
+					<p class="views-empty"><?php esc_html_e( 'No reviews have been published yet. Be the first to share your experience.', 'salu-dxbtz' ); ?></p>
 				<?php endif; ?>
 				<p class="views-more">
-					<a class="btn btn-primary" href="<?php echo esc_url( salu_feedback_page_url() ); ?>"><?php esc_html_e( 'Share your view', 'salu-dxbtz' ); ?></a>
+					<a class="btn btn-primary" href="<?php echo esc_url( salu_feedback_page_url() ); ?>"><?php esc_html_e( 'Share your review', 'salu-dxbtz' ); ?></a>
 					<?php if ( ! empty( $salu_views['rows'] ) ) : ?>
-						<a class="btn btn-ghost" href="<?php echo esc_url( salu_feedback_page_url() ); ?>"><?php esc_html_e( 'Read more views', 'salu-dxbtz' ); ?></a>
+						<a class="btn btn-ghost" href="<?php echo esc_url( salu_feedback_page_url() ); ?>"><?php esc_html_e( 'Read more reviews', 'salu-dxbtz' ); ?></a>
 					<?php endif; ?>
 				</p>
 			</div>

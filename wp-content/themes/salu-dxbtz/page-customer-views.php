@@ -1,8 +1,8 @@
 <?php
 /**
- * Template Name: Customer Views
+ * Template Name: Customer Reviews
  *
- * Customer Views page (slug: customer-views): approved views from customers, and the form
+ * Customer Reviews page (slug: customer-views): approved views from customers, and the form
  * to send a view. Only approved views are listed.
  *
  * @package SALU_DXBTZ
@@ -35,7 +35,7 @@ $salu_views      = salu_feedback_public( $salu_views_page, 9 );
 				),
 				'actions' => array(
 					array(
-						'label' => __( 'Share your view', 'salu-dxbtz' ),
+						'label' => __( 'Share your review', 'salu-dxbtz' ),
 						'url'   => '#customer-views-form',
 						'style' => 'btn-primary',
 					),
@@ -54,7 +54,7 @@ $salu_views      = salu_feedback_public( $salu_views_page, 9 );
 
 					<?php if ( empty( $salu_views['rows'] ) ) : ?>
 						<div class="views-empty">
-							<p><?php esc_html_e( 'No views have been published yet. Be the first to share yours.', 'salu-dxbtz' ); ?></p>
+							<p><?php esc_html_e( 'No reviews have been published yet. Be the first to share yours.', 'salu-dxbtz' ); ?></p>
 						</div>
 					<?php else : ?>
 						<div class="views-grid">
@@ -64,7 +64,7 @@ $salu_views      = salu_feedback_public( $salu_views_page, 9 );
 						</div>
 
 						<?php if ( $salu_views['pages'] > 1 ) : ?>
-							<nav class="views-pager" aria-label="<?php esc_attr_e( 'Pages of views', 'salu-dxbtz' ); ?>">
+							<nav class="views-pager" aria-label="<?php esc_attr_e( 'Pages of reviews', 'salu-dxbtz' ); ?>">
 								<?php
 								echo wp_kses_post(
 									paginate_links(

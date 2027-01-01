@@ -61,6 +61,12 @@ function salu_customize_register( $wp_customize ) {
 			'type'     => 'textarea',
 			'default'  => '',
 		),
+		'salu_google_verification' => array(
+			'label'    => __( 'Google Search Console verification code (the content value of the meta tag only)', 'salu-dxbtz' ),
+			'sanitize' => 'sanitize_text_field',
+			'type'     => 'text',
+			'default'  => '',
+		),
 		'salu_notification_email' => array(
 			'label'    => __( 'Email that receives quotation requests', 'salu-dxbtz' ),
 			'sanitize' => 'sanitize_email',

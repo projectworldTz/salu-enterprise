@@ -34,7 +34,7 @@ function salu_content_sections() {
 		'electronics'   => __( 'Electronics & Technology page', 'salu-dxbtz' ),
 		'wholesale'     => __( 'Wholesale & Business page', 'salu-dxbtz' ),
 		'contact'       => __( 'Contact page', 'salu-dxbtz' ),
-		'customer_views' => __( 'Customer Views page and home page section', 'salu-dxbtz' ),
+		'customer_views' => __( 'Customer Reviews page and home page section', 'salu-dxbtz' ),
 		'shared'        => __( 'Shared: service page call to action', 'salu-dxbtz' ),
 	);
 }
@@ -79,9 +79,9 @@ function salu_content_fields() {
 		// Home: call to action.
 		'home_cta_title' => array( 'home_cta', __( 'Heading', 'salu-dxbtz' ), 'text', __( 'Need a part quoted today?', 'salu-dxbtz' ) ),
 		'home_cta_text'  => array( 'home_cta', __( 'Text', 'salu-dxbtz' ), 'textarea', __( 'Tell us what you need. It takes a few minutes.', 'salu-dxbtz' ) ),
-		'views_eyebrow'  => array( 'customer_views', __( 'Page label (small text above the heading)', 'salu-dxbtz' ), 'text', __( 'Customer Views', 'salu-dxbtz' ) ),
-		'views_lead'     => array( 'customer_views', __( 'Page introduction', 'salu-dxbtz' ), 'textarea', __( 'Tell us what you think of our products, service and delivery. Your view helps other buyers, and it helps us improve.', 'salu-dxbtz' ) ),
-		'views_home_title' => array( 'customer_views', __( 'Home page: heading above approved views', 'salu-dxbtz' ), 'text', __( 'What our customers say', 'salu-dxbtz' ) ),
+		'views_eyebrow'  => array( 'customer_views', __( 'Page label (small text above the heading)', 'salu-dxbtz' ), 'text', __( 'Customer Reviews', 'salu-dxbtz' ) ),
+		'views_lead'     => array( 'customer_views', __( 'Page introduction', 'salu-dxbtz' ), 'textarea', __( 'Tell us what you think of our products, service and delivery. Your review helps other buyers, and it helps us improve.', 'salu-dxbtz' ) ),
+		'views_home_title' => array( 'customer_views', __( 'Home page: heading above approved reviews', 'salu-dxbtz' ), 'text', __( 'What our customers say', 'salu-dxbtz' ) ),
 
 		// About page.
 		'about_eyebrow'      => array( 'about', __( 'Eyebrow label', 'salu-dxbtz' ), 'text', __( 'Company profile', 'salu-dxbtz' ) ),

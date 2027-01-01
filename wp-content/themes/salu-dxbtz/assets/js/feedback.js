@@ -1,5 +1,5 @@
 /**
- * SALU DXBTZ – Customer Views form: inline validation and a character counter. No dependencies.
+ * SALU DXBTZ – Customer Reviews form: inline validation and a character counter. No dependencies.
  *
  * The server checks every value again, so this script only makes mistakes easier to fix.
  * Without JavaScript the form still works and shows the server's messages.
@@ -17,7 +17,7 @@
 		{ id: 'views-name', min: 2, max: 120, label: 'Please enter your name (at least 2 characters).' },
 		{ id: 'views-email', email: true, max: 150, label: 'Please enter a valid email address.' },
 		{ id: 'views-subject', min: 3, max: 150, label: 'Please enter a subject (at least 3 characters).' },
-		{ id: 'views-message', min: 10, max: 2000, label: 'Please write your view in at least 10 characters.' }
+		{ id: 'views-message', min: 10, max: 2000, label: 'Please write your review in at least 10 characters.' }
 	];
 
 	function errorNode( field ) {

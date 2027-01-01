@@ -1,6 +1,6 @@
 <?php
 /**
- * Customer Views screen in the SALU console: read, approve, reject and delete views.
+ * Customer Reviews screen in the SALU console: read, approve, reject and delete views.
  * Editors and administrators can moderate views (edit_pages), like quotation requests.
  *
  * @package SALU_DXBTZ
@@ -11,7 +11,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 /**
- * Notice messages used by the Customer Views screen.
+ * Notice messages used by the Customer Reviews screen.
  */
 add_filter(
 	'salu_console_notices',
@@ -19,9 +19,9 @@ add_filter(
 		return array_merge(
 			$map,
 			array(
-				'view_saved'   => array( 'ok', __( 'The view was updated. Approved views appear on the website.', 'salu-dxbtz' ) ),
-				'view_deleted' => array( 'ok', __( 'The view was deleted.', 'salu-dxbtz' ) ),
-				'view_missing' => array( 'error', __( 'That view no longer exists.', 'salu-dxbtz' ) ),
+				'view_saved'   => array( 'ok', __( 'The review was updated. Approved reviews appear on the website.', 'salu-dxbtz' ) ),
+				'view_deleted' => array( 'ok', __( 'The review was deleted.', 'salu-dxbtz' ) ),
+				'view_missing' => array( 'error', __( 'That review no longer exists.', 'salu-dxbtz' ) ),
 				'view_invalid' => array( 'error', __( 'That status is not allowed. Nothing was changed.', 'salu-dxbtz' ) ),
 			)
 		);
@@ -29,13 +29,13 @@ add_filter(
 );
 
 /**
- * Registers the Customer Views screen in the console menu.
+ * Registers the Customer Reviews screen in the console menu.
  */
 function salu_console_feedback_menu() {
 	add_submenu_page(
 		SALU_CONSOLE_SLUG,
-		__( 'Customer Views', 'salu-dxbtz' ),
-		__( 'Customer Views', 'salu-dxbtz' ),
+		__( 'Customer Reviews', 'salu-dxbtz' ),
+		__( 'Customer Reviews', 'salu-dxbtz' ),
 		'edit_pages',
 		'salu-feedback',
 		'salu_console_screen_feedback'
@@ -44,7 +44,7 @@ function salu_console_feedback_menu() {
 add_action( 'admin_menu', 'salu_console_feedback_menu', 6 );
 
 /**
- * Customer Views: filter tabs, search, and a card for each view with its actions.
+ * Customer Reviews: filter tabs, search, and a card for each view with its actions.
  */
 function salu_console_screen_feedback() {
 	salu_console_require( 'edit_pages' );
@@ -68,7 +68,7 @@ function salu_console_screen_feedback() {
 	$statuses = salu_feedback_statuses();
 	?>
 	<div class="sc-page sc-feedback">
-		<?php salu_console_head( __( 'Customer Views', 'salu-dxbtz' ), __( 'Views sent by customers. Only approved views appear on the website. Email addresses are never shown publicly.', 'salu-dxbtz' ) ); ?>
+		<?php salu_console_head( __( 'Customer Reviews', 'salu-dxbtz' ), __( 'Reviews sent by customers. Only approved reviews appear on the website. Email addresses are never shown publicly.', 'salu-dxbtz' ) ); ?>
 
 		<section class="sc-card sc-card--flush">
 			<form class="sc-toolbar" method="get" action="<?php echo esc_url( admin_url( 'admin.php' ) ); ?>">
@@ -83,7 +83,7 @@ function salu_console_screen_feedback() {
 				</div>
 				<label class="sc-search">
 					<?php echo salu_console_icon( 'search' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- trusted SVG. ?>
-					<span class="screen-reader-text"><?php esc_html_e( 'Search views', 'salu-dxbtz' ); ?></span>
+					<span class="screen-reader-text"><?php esc_html_e( 'Search reviews', 'salu-dxbtz' ); ?></span>
 					<input type="search" name="s" value="<?php echo esc_attr( $search ); ?>" placeholder="<?php esc_attr_e( 'Name, email, subject or text', 'salu-dxbtz' ); ?>" />
 				</label>
 			</form>
@@ -91,7 +91,7 @@ function salu_console_screen_feedback() {
 
 		<?php if ( empty( $result['rows'] ) ) : ?>
 			<section class="sc-card">
-				<p class="sc-empty sc-empty--pad"><?php esc_html_e( 'No views match these filters.', 'salu-dxbtz' ); ?></p>
+				<p class="sc-empty sc-empty--pad"><?php esc_html_e( 'No reviews match these filters.', 'salu-dxbtz' ); ?></p>
 			</section>
 		<?php else : ?>
 			<div class="sc-feedback-list">
@@ -139,7 +139,7 @@ function salu_console_screen_feedback() {
 									<button type="submit" class="sc-btn sc-btn--ghost sc-btn--sm"><?php esc_html_e( 'Reject', 'salu-dxbtz' ); ?></button>
 								</form>
 							<?php endif; ?>
-							<form class="sc-inline-form" method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>" data-confirm="<?php esc_attr_e( 'Delete this view permanently?', 'salu-dxbtz' ); ?>">
+							<form class="sc-inline-form" method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>" data-confirm="<?php esc_attr_e( 'Delete this review permanently?', 'salu-dxbtz' ); ?>">
 								<input type="hidden" name="action" value="salu_console_feedback_delete" />
 								<input type="hidden" name="view_id" value="<?php echo esc_attr( (string) $id ); ?>" />
 								<input type="hidden" name="return" value="<?php echo esc_attr( $return ); ?>" />
@@ -152,7 +152,7 @@ function salu_console_screen_feedback() {
 			</div>
 
 			<?php if ( $result['pages'] > 1 ) : ?>
-				<nav class="sc-pager" aria-label="<?php esc_attr_e( 'Pages of views', 'salu-dxbtz' ); ?>">
+				<nav class="sc-pager" aria-label="<?php esc_attr_e( 'Pages of reviews', 'salu-dxbtz' ); ?>">
 					<?php
 					echo wp_kses_post(
 						paginate_links(
@@ -175,7 +175,7 @@ function salu_console_screen_feedback() {
 }
 
 /**
- * Returns to the Customer Views list, keeping the filter the admin was using.
+ * Returns to the Customer Reviews list, keeping the filter the admin was using.
  *
  * @param string $notice Notice code.
  */

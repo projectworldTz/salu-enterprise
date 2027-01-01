@@ -223,8 +223,11 @@ function salu_product_images( $post_id ) {
 			continue;
 		}
 		$card = wp_get_attachment_image_src( $id, 'salu-card' );
-		$alt  = (string) get_post_meta( $id, '_wp_attachment_image_alt', true );
-		if ( '' === trim( $alt ) ) {
+		$alt  = trim( (string) get_post_meta( $post_id, '_salu_image_alt', true ) );
+		if ( '' === $alt ) {
+			$alt = trim( (string) get_post_meta( $id, '_wp_attachment_image_alt', true ) );
+		}
+		if ( '' === $alt ) {
 			$alt = (string) get_the_title( $id );
 		}
 		$images[] = array(
@@ -525,7 +528,7 @@ function salu_render_product_image( array $product, $size = 'card' ) {
 		return;
 	}
 	printf(
-		'<img src="%1$s" alt="%2$s" width="%3$d" height="%4$d" sizes="(max-width: 960px) 100vw, 55vw" decoding="async" />',
+		'<img src="%1$s" alt="%2$s" width="%3$d" height="%4$d" sizes="(max-width: 960px) 100vw, 55vw" decoding="async" fetchpriority="high" />',
 		esc_url( $image['url'] ),
 		esc_attr( $image['alt'] ),
 		(int) $image['width'],

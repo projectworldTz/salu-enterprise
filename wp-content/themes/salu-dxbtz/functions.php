@@ -14,6 +14,9 @@ define( 'SALU_VERSION', '1.4.0' );
 require_once get_template_directory() . '/inc/customizer.php';
 require_once get_template_directory() . '/inc/content.php';
 require_once get_template_directory() . '/inc/seo.php';
+require_once get_template_directory() . '/inc/seo-meta.php';
+require_once get_template_directory() . '/inc/seo-schema.php';
+require_once get_template_directory() . '/inc/seo-sitemap.php';
 require_once get_template_directory() . '/inc/mail.php';
 require_once get_template_directory() . '/inc/quote-request.php';
 require_once get_template_directory() . '/inc/admin.php';
@@ -127,7 +130,7 @@ add_action( 'wp_enqueue_scripts', 'salu_enqueue_assets' );
 
 /**
  * Styles for products and customer views, and the validation script for the
- * Customer Views form (only on the page that has it).
+ * Customer Reviews form (only on the page that has it).
  */
 function salu_enqueue_feature_assets() {
 	wp_enqueue_style( 'salu-products', get_theme_file_uri( 'assets/css/products.css' ), array( 'salu-main' ), SALU_VERSION );

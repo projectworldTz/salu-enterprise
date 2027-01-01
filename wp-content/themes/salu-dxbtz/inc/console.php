@@ -3,7 +3,7 @@
  * SALU DXBTZ management console.
  *
  * Replaces the default WordPress admin look with a custom sidebar and screens:
- * Dashboard, Manage Pages, Page Images, Products, Quotation Requests, Customer Views, Media Library,
+ * Dashboard, Manage Pages, Page Images, Products, Quotation Requests, Customer Reviews, Media Library,
  * Website, Contact, WhatsApp and SEO settings, Users & Permissions.
  *
  * Every screen checks a WordPress capability, every form uses a nonce, and all data
@@ -140,7 +140,7 @@ function salu_console_nav() {
 		array( 'label' => __( 'Products', 'salu-dxbtz' ), 'page' => 'salu-products', 'cap' => 'edit_theme_options', 'group' => __( 'Content', 'salu-dxbtz' ), 'icon' => 'box' ),
 		array( 'label' => __( 'Media Library', 'salu-dxbtz' ), 'url' => admin_url( 'upload.php' ), 'cap' => 'upload_files', 'group' => __( 'Content', 'salu-dxbtz' ), 'icon' => 'media' ),
 		array( 'label' => __( 'Quotation Requests', 'salu-dxbtz' ), 'page' => 'salu-requests', 'cap' => 'edit_pages', 'group' => __( 'Enquiries', 'salu-dxbtz' ), 'icon' => 'inbox' ),
-		array( 'label' => __( 'Customer Views', 'salu-dxbtz' ), 'page' => 'salu-feedback', 'cap' => 'edit_pages', 'group' => __( 'Enquiries', 'salu-dxbtz' ), 'icon' => 'star' ),
+		array( 'label' => __( 'Customer Reviews', 'salu-dxbtz' ), 'page' => 'salu-feedback', 'cap' => 'edit_pages', 'group' => __( 'Enquiries', 'salu-dxbtz' ), 'icon' => 'star' ),
 		array( 'label' => __( 'Product Reviews', 'salu-dxbtz' ), 'page' => 'salu-reviews', 'cap' => 'edit_pages', 'group' => __( 'Enquiries', 'salu-dxbtz' ), 'icon' => 'star' ),
 		array( 'label' => __( 'Website Settings', 'salu-dxbtz' ), 'page' => 'salu-website', 'cap' => 'manage_options', 'group' => __( 'Settings', 'salu-dxbtz' ), 'icon' => 'sliders' ),
 		array( 'label' => __( 'Contact Information', 'salu-dxbtz' ), 'page' => 'salu-contact', 'cap' => 'manage_options', 'group' => __( 'Settings', 'salu-dxbtz' ), 'icon' => 'phone' ),

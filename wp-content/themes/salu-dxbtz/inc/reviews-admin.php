@@ -2,7 +2,7 @@
 /**
  * Product Reviews screen in the SALU console: ratings per product, and approve, reject,
  * delete and verify each review. Editors and administrators can moderate (edit_pages),
- * like Customer Views.
+ * like Customer Reviews.
  *
  * @package SALU_DXBTZ
  */

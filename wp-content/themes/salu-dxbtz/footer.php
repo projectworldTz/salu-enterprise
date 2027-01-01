@@ -52,7 +52,7 @@ foreach ( array(
 				<li><a href="<?php echo esc_url( salu_page_url( 'electronics-technology' ) ); ?>"><?php esc_html_e( 'Electronics & Technology', 'salu-dxbtz' ); ?></a></li>
 				<li><a href="<?php echo esc_url( salu_page_url( 'wholesale-business-procurement' ) ); ?>"><?php esc_html_e( 'Wholesale & Procurement', 'salu-dxbtz' ); ?></a></li>
 				<li><a href="<?php echo esc_url( salu_page_url( 'contact' ) ); ?>"><?php esc_html_e( 'Contact Us', 'salu-dxbtz' ); ?></a></li>
-				<li><a href="<?php echo esc_url( salu_feedback_page_url() ); ?>"><?php esc_html_e( 'Customer Views', 'salu-dxbtz' ); ?></a></li>
+				<li><a href="<?php echo esc_url( salu_feedback_page_url() ); ?>"><?php esc_html_e( 'Customer Reviews', 'salu-dxbtz' ); ?></a></li>
 			</ul>
 		</nav>
 

@@ -1,6 +1,6 @@
 <?php
 /**
- * Customer Views form. Posts to admin-post.php?action=salu_feedback (inc/feedback.php).
+ * Customer Reviews form. Posts to admin-post.php?action=salu_feedback (inc/feedback.php).
  * After a validation error the entered values are restored, and a notice explains what to fix.
  *
  * @package SALU_DXBTZ
@@ -30,7 +30,7 @@ $salu_views_val = static function ( $key ) use ( $salu_views_old ) {
 	<?php endif; ?>
 
 	<form class="quote-form views-form" method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>" novalidate>
-		<h2 class="views-form-title"><?php esc_html_e( 'Share your view', 'salu-dxbtz' ); ?></h2>
+		<h2 class="views-form-title"><?php esc_html_e( 'Share your review', 'salu-dxbtz' ); ?></h2>
 		<p class="views-form-intro"><?php esc_html_e( 'Tell us about your experience, suggestions or feedback. No account is needed. Your name and subject appear with your view once it is approved. Your email address is never shown.', 'salu-dxbtz' ); ?></p>
 
 		<input type="hidden" name="action" value="salu_feedback" />

@@ -1,7 +1,7 @@
 <?php
 /**
  * Database setup and upgrades for the data this theme stores itself: the customer
- * views table, the product post type and categories, and the Customer Views page.
+ * views table, the product post type and categories, and the Customer Reviews page.
  *
  * Steps run once, in order, on the first page load after an update. The step number
  * is kept in the salu_db_version option. To change the database later, raise
@@ -14,7 +14,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-const SALU_DB_VERSION = 2;
+const SALU_DB_VERSION = 4;
 
 /**
  * Runs any migration steps that have not run yet.
@@ -38,6 +38,12 @@ function salu_maybe_migrate() {
 	if ( (int) get_option( 'salu_db_version', 0 ) < 2 ) {
 		salu_db_migrate_to_2();
 	}
+	if ( (int) get_option( 'salu_db_version', 0 ) < 3 ) {
+		salu_db_migrate_to_3();
+	}
+	if ( (int) get_option( 'salu_db_version', 0 ) < 4 ) {
+		salu_db_migrate_to_4();
+	}
 
 	update_option( 'salu_db_version', SALU_DB_VERSION, false );
 	delete_transient( 'salu_db_migrating' );
@@ -46,7 +52,7 @@ add_action( 'init', 'salu_maybe_migrate', 40 );
 
 /**
  * Step 1: customer views table, product categories, product photos moved out of the
- * photo manager, and the Customer Views page.
+ * photo manager, and the Customer Reviews page.
  */
 function salu_db_migrate_to_1() {
 	salu_feedback_create_table();
@@ -61,4 +67,27 @@ function salu_db_migrate_to_1() {
  */
 function salu_db_migrate_to_2() {
 	salu_reviews_create_table();
+}
+
+/**
+ * Step 3: adds the /sitemap.xml address, so the rewrite rules are rebuilt once.
+ */
+function salu_db_migrate_to_3() {
+	flush_rewrite_rules( false );
+}
+
+/**
+ * Step 4: the reviews page was called "Customer Views". Renames it to "Customer Reviews"
+ * when it still has the old title. Its address (customer-views) does not change.
+ */
+function salu_db_migrate_to_4() {
+	$page = get_page_by_path( 'customer-views', OBJECT, 'page' );
+	if ( $page && 'Customer Views' === $page->post_title ) {
+		wp_update_post(
+			array(
+				'ID'         => $page->ID,
+				'post_title' => 'Customer Reviews',
+			)
+		);
+	}
 }

@@ -1,8 +1,8 @@
 <?php
 /**
- * Customer Views: opinions, experiences and suggestions sent by customers.
+ * Customer Reviews: opinions, experiences and suggestions sent by customers.
  *
- * Visitors send a view from the Customer Views page without creating an account. Each view
+ * Visitors send a view from the Customer Reviews page without creating an account. Each view
  * is stored in the salu_feedback table as pending. Only approved views are shown on the
  * website. Staff approve, reject or delete views in the SALU console (inc/feedback-admin.php).
  * Email addresses are never shown publicly.
@@ -172,7 +172,7 @@ function salu_feedback_public( $page = 1, $per_page = 9 ) {
 }
 
 /**
- * Address of the Customer Views page.
+ * Address of the Customer Reviews page.
  *
  * @return string
  */
@@ -181,7 +181,7 @@ function salu_feedback_page_url() {
 }
 
 /**
- * Creates the Customer Views page (using the page template) if it does not exist.
+ * Creates the Customer Reviews page (using the page template) if it does not exist.
  */
 function salu_customer_views_create_page() {
 	if ( get_page_by_path( 'customer-views', OBJECT, 'page' ) ) {
@@ -191,7 +191,7 @@ function salu_customer_views_create_page() {
 		array(
 			'post_type'   => 'page',
 			'post_status' => 'publish',
-			'post_title'  => __( 'Customer Views', 'salu-dxbtz' ),
+			'post_title'  => __( 'Customer Reviews', 'salu-dxbtz' ),
 			'post_name'   => 'customer-views',
 		),
 		true
@@ -206,7 +206,7 @@ function salu_customer_views_create_page() {
  * ---------------------------------------------------------------------------------- */
 
 /**
- * Sends the visitor back to the Customer Views form with a status code. When values are
+ * Sends the visitor back to the Customer Reviews form with a status code. When values are
  * given (after a validation error), they are kept briefly so the form can be refilled.
  *
  * @param string $status Status code.
@@ -244,19 +244,19 @@ function salu_feedback_old_values() {
 }
 
 /**
- * Notice text for a status code from the Customer Views page.
+ * Notice text for a status code from the Customer Reviews page.
  *
  * @param string $status Status code.
  * @return array{type:string,message:string}|null
  */
 function salu_feedback_notice( $status ) {
 	$notices = array(
-		'sent'    => array( 'success', __( 'Thank you. Your view has been received. It will appear on this page once our team has approved it.', 'salu-dxbtz' ) ),
+		'sent'    => array( 'success', __( 'Thank you. Your review has been received. It will appear on this page once our team has approved it.', 'salu-dxbtz' ) ),
 		'name'    => array( 'error', __( 'Please enter your name (at least 2 characters).', 'salu-dxbtz' ) ),
 		'email'   => array( 'error', __( 'Please enter a valid email address.', 'salu-dxbtz' ) ),
 		'subject' => array( 'error', __( 'Please enter a subject (at least 3 characters).', 'salu-dxbtz' ) ),
-		'message' => array( 'error', __( 'Please write your view in at least 10 characters (and no more than 2000).', 'salu-dxbtz' ) ),
-		'nonce'   => array( 'error', __( 'Your session expired. Please send your view again.', 'salu-dxbtz' ) ),
+		'message' => array( 'error', __( 'Please write your review in at least 10 characters (and no more than 2000).', 'salu-dxbtz' ) ),
+		'nonce'   => array( 'error', __( 'Your session expired. Please send your review again.', 'salu-dxbtz' ) ),
 		'limit'   => array( 'error', __( 'Too many messages were sent from your connection. Please wait a few minutes and try again.', 'salu-dxbtz' ) ),
 		'error'   => array( 'error', __( 'Something went wrong. Please try again, or contact us on WhatsApp.', 'salu-dxbtz' ) ),
 	);
@@ -270,7 +270,7 @@ function salu_feedback_notice( $status ) {
 }
 
 /**
- * Handles the Customer Views form (admin-post.php). Validates everything on the server,
+ * Handles the Customer Reviews form (admin-post.php). Validates everything on the server,
  * stores the view as pending and tells the team by email.
  */
 function salu_handle_feedback_submission() {
@@ -346,11 +346,11 @@ function salu_handle_feedback_submission() {
 	}
 	salu_send_mail(
 		$to,
-		'[SALU DXBTZ] New customer view waiting for approval',
+		'[SALU DXBTZ] New customer review waiting for approval',
 		implode(
 			"\n",
 			array(
-				'A customer has sent a view for the Customer Views page.',
+				'A customer has sent a review for the Customer Reviews page.',
 				'',
 				'Name: ' . $data['name'],
 				'Subject: ' . $data['subject'],
@@ -397,8 +397,8 @@ function salu_render_view_card( array $row ) {
 }
 
 /**
- * Adds "Customer Views" to the main header menu, so visitors can reach the form from every
- * page. Skipped when the menu already links to the Customer Views page.
+ * Adds "Customer Reviews" to the main header menu, so visitors can reach the form from every
+ * page. Skipped when the menu already links to the Customer Reviews page.
  *
  * @param string   $items Menu items HTML.
  * @param stdClass $args  Menu arguments.
@@ -411,6 +411,6 @@ function salu_nav_add_views_link( $items, $args ) {
 	if ( false !== strpos( (string) $items, salu_feedback_page_url() ) ) {
 		return $items;
 	}
-	return $items . '<li class="menu-item menu-item-customer-views"><a href="' . esc_url( salu_feedback_page_url() ) . '">' . esc_html__( 'Customer Views', 'salu-dxbtz' ) . '</a></li>';
+	return $items . '<li class="menu-item menu-item-customer-views"><a href="' . esc_url( salu_feedback_page_url() ) . '">' . esc_html__( 'Customer Reviews', 'salu-dxbtz' ) . '</a></li>';
 }
 add_filter( 'wp_nav_menu_items', 'salu_nav_add_views_link', 10, 2 );

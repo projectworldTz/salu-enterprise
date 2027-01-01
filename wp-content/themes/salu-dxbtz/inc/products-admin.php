@@ -34,6 +34,7 @@ add_filter(
 				'product_file'         => array( 'error', __( 'Each photo must be a JPG, PNG or WebP file no larger than 5 MB. The product was saved without the rejected photos.', 'salu-dxbtz' ) ),
 				'product_upload'       => array( 'error', __( 'Some photos could not be uploaded. Please try again. The product was saved.', 'salu-dxbtz' ) ),
 				'product_error'        => array( 'error', __( 'The product could not be saved. Please try again.', 'salu-dxbtz' ) ),
+				'product_gtin'         => array( 'error', __( 'The barcode (GTIN) must contain only digits: 8, 12, 13 or 14 of them. Leave it empty if you do not have one. Nothing was saved.', 'salu-dxbtz' ) ),
 			)
 		);
 	}
@@ -290,6 +291,34 @@ function salu_console_product_form_values( $product_id ) {
  *
  * @param int $product_id Product ID, or 0 for a new product.
  */
+/**
+ * Search and sharing values for the product form (empty strings for a new product).
+ *
+ * @param int $product_id Product ID, or 0.
+ * @return array<string,string|bool>
+ */
+function salu_product_seo_form_values( $product_id ) {
+	$product_id = (int) $product_id;
+	$seo        = salu_seo_get( $product_id );
+	$post       = $product_id ? get_post( $product_id ) : null;
+	$meta       = static function ( $key ) use ( $product_id ) {
+		return $product_id ? (string) get_post_meta( $product_id, $key, true ) : '';
+	};
+
+	return array(
+		'slug'            => $post ? $post->post_name : '',
+		'seo_title'       => $seo['title'],
+		'seo_description' => $seo['description'],
+		'seo_keyword'     => $seo['keyword'],
+		'seo_noindex'     => $seo['noindex'],
+		'image_alt'       => $meta( '_salu_image_alt' ),
+		'brand'           => $meta( '_salu_brand' ),
+		'mpn'             => $meta( '_salu_mpn' ),
+		'sku'             => $meta( '_salu_sku' ),
+		'gtin'            => $meta( '_salu_gtin' ),
+	);
+}
+
 function salu_console_product_form( $product_id ) {
 	$product = $product_id ? salu_product_get( $product_id ) : null;
 	if ( $product_id && ! $product ) {
@@ -297,7 +326,7 @@ function salu_console_product_form( $product_id ) {
 		exit;
 	}
 
-	$values     = salu_console_product_form_values( $product_id );
+	$values     = salu_console_product_form_values( $product_id ) + salu_product_seo_form_values( $product_id );
 	$categories = salu_product_categories();
 	$options    = salu_product_availability_options();
 	$currency   = (string) get_theme_mod( 'salu_currency', 'TZS' );
@@ -436,6 +465,78 @@ function salu_console_product_form( $product_id ) {
 						</label>
 					</section>
 
+					<section class="sc-card">
+						<header class="sc-card__head"><h2><?php esc_html_e( 'Search and sharing', 'salu-dxbtz' ); ?></h2></header>
+						<p class="sc-muted"><?php esc_html_e( 'Leave a field empty to use the product name, short description and photos.', 'salu-dxbtz' ); ?></p>
+						<label class="sc-field">
+							<span><?php esc_html_e( 'Web address (URL slug)', 'salu-dxbtz' ); ?></span>
+							<input type="text" name="slug" maxlength="200" value="<?php echo esc_attr( $values['slug'] ); ?>" />
+							<small><?php esc_html_e( 'Lower-case words with hyphens, for example dell-latitude-5420. The old address redirects to the new one.', 'salu-dxbtz' ); ?></small>
+						</label>
+						<label class="sc-field">
+							<span><?php esc_html_e( 'SEO title', 'salu-dxbtz' ); ?></span>
+							<input type="text" name="seo_title" maxlength="200" value="<?php echo esc_attr( $values['seo_title'] ); ?>" placeholder="<?php echo esc_attr( $values['name'] . ' | SALU DXBTZ' ); ?>" data-seo-count="60" />
+							<small><span data-seo-counter><?php echo esc_html( (string) mb_strlen( $values['seo_title'] ) ); ?></span> / 60 <?php esc_html_e( 'characters recommended', 'salu-dxbtz' ); ?></small>
+						</label>
+						<label class="sc-field">
+							<span><?php esc_html_e( 'Meta description', 'salu-dxbtz' ); ?></span>
+							<textarea name="seo_description" rows="3" maxlength="300" data-seo-count="160"><?php echo esc_textarea( $values['seo_description'] ); ?></textarea>
+							<small><span data-seo-counter><?php echo esc_html( (string) mb_strlen( $values['seo_description'] ) ); ?></span> / 160 <?php esc_html_e( 'characters recommended', 'salu-dxbtz' ); ?></small>
+						</label>
+						<label class="sc-field">
+							<span><?php esc_html_e( 'Focus keyword', 'salu-dxbtz' ); ?></span>
+							<input type="text" name="seo_keyword" maxlength="80" value="<?php echo esc_attr( $values['seo_keyword'] ); ?>" />
+						</label>
+						<label class="sc-field">
+							<span><?php esc_html_e( 'Photo ALT text', 'salu-dxbtz' ); ?></span>
+							<input type="text" name="image_alt" maxlength="200" value="<?php echo esc_attr( $values['image_alt'] ); ?>" />
+							<small><?php esc_html_e( 'Describes the photos for screen readers and image search. Used for every photo of this product.', 'salu-dxbtz' ); ?></small>
+						</label>
+						<div class="sc-form-row">
+							<label class="sc-field">
+								<span><?php esc_html_e( 'Brand (optional)', 'salu-dxbtz' ); ?></span>
+								<input type="text" name="brand" maxlength="100" value="<?php echo esc_attr( $values['brand'] ); ?>" />
+							</label>
+							<label class="sc-field">
+								<span><?php esc_html_e( 'Model number (MPN, optional)', 'salu-dxbtz' ); ?></span>
+								<input type="text" name="mpn" maxlength="80" value="<?php echo esc_attr( $values['mpn'] ); ?>" />
+							</label>
+						</div>
+						<div class="sc-form-row">
+							<label class="sc-field">
+								<span><?php esc_html_e( 'SKU (optional)', 'salu-dxbtz' ); ?></span>
+								<input type="text" name="sku" maxlength="80" value="<?php echo esc_attr( $values['sku'] ); ?>" />
+							</label>
+							<label class="sc-field">
+								<span><?php esc_html_e( 'Barcode, GTIN (optional)', 'salu-dxbtz' ); ?></span>
+								<input type="text" name="gtin" inputmode="numeric" maxlength="14" value="<?php echo esc_attr( $values['gtin'] ); ?>" />
+								<small><?php esc_html_e( 'EAN-8, UPC-A (12), EAN-13 or GTIN-14: digits only.', 'salu-dxbtz' ); ?></small>
+							</label>
+						</div>
+						<label class="sc-toggle">
+							<input type="checkbox" name="seo_noindex" value="1" <?php checked( (bool) $values['seo_noindex'] ); ?> />
+							<span>
+								<strong><?php esc_html_e( 'Hide this product from search engines', 'salu-dxbtz' ); ?></strong>
+								<small><?php esc_html_e( 'It stays on the website but is left out of Google and the sitemap.', 'salu-dxbtz' ); ?></small>
+							</span>
+						</label>
+						<?php
+						$tips = salu_seo_recommendations(
+							array( 'keyword' => $values['seo_keyword'] ),
+							'' !== $values['seo_title'] ? $values['seo_title'] : $values['name'] . ' | ' . SALU_BRAND_NAME,
+							'' !== $values['seo_description'] ? $values['seo_description'] : $values['short'],
+							(bool) $images || (bool) $product_id && salu_seo_default_share_image( get_post( $product_id ) )
+						);
+						if ( $tips ) :
+							?>
+							<ul class="sc-muted sc-list" data-seo-tips>
+								<?php foreach ( $tips as $tip ) : ?>
+									<li><?php echo esc_html( $tip ); ?></li>
+								<?php endforeach; ?>
+							</ul>
+						<?php endif; ?>
+					</section>
+
 					<button type="submit" class="sc-btn sc-btn--primary sc-btn--block"><?php esc_html_e( 'Save product', 'salu-dxbtz' ); ?></button>
 				</div>
 			</div>
@@ -556,6 +657,16 @@ function salu_console_handle_product_save() {
 		'availability' => sanitize_key( $text( 'availability' ) ),
 		'visible'      => ! empty( $raw['visible'] ),
 		'order'        => max( -999, min( 9999, (int) $text( 'order' ) ) ),
+		'slug'         => sanitize_title( $text( 'slug' ) ),
+		'seo_title'       => sanitize_text_field( $text( 'seo_title' ) ),
+		'seo_description' => sanitize_text_field( $text( 'seo_description' ) ),
+		'seo_keyword'     => sanitize_text_field( $text( 'seo_keyword' ) ),
+		'seo_noindex'     => ! empty( $raw['seo_noindex'] ),
+		'image_alt'       => sanitize_text_field( $text( 'image_alt' ) ),
+		'brand'           => sanitize_text_field( $text( 'brand' ) ),
+		'mpn'             => sanitize_text_field( $text( 'mpn' ) ),
+		'sku'             => sanitize_text_field( $text( 'sku' ) ),
+		'gtin'            => preg_replace( '/\D+/', '', $text( 'gtin' ) ),
 	);
 
 	$price = salu_product_parse_amount( $values['price'] );
@@ -579,6 +690,11 @@ function salu_console_handle_product_save() {
 	if ( ! isset( $options[ $values['availability'] ] ) ) {
 		salu_console_product_back( $product_id, 'product_availability', $values );
 	}
+	if ( '' !== $values['gtin'] && ! in_array( strlen( $values['gtin'] ), array( 8, 12, 13, 14 ), true ) ) {
+		salu_console_product_back( $product_id, 'product_gtin', $values );
+	}
+
+	$old_slug = $product_id ? (string) get_post_field( 'post_name', $product_id ) : '';
 
 	$existing = $product_id ? array_map( 'intval', (array) get_post_meta( $product_id, '_salu_gallery', true ) ) : array();
 	$remove   = isset( $raw['remove_images'] ) ? array_map( 'absint', (array) $raw['remove_images'] ) : array();
@@ -608,6 +724,9 @@ function salu_console_handle_product_save() {
 		'post_excerpt' => $values['short'],
 		'post_status'  => $values['visible'] ? 'publish' : 'draft',
 		'menu_order'   => $values['order'],
+		// Keep the current address when no new one was typed: a draft with an empty slug
+		// would otherwise have no address once it is published again.
+		'post_name'    => '' !== $values['slug'] ? $values['slug'] : $old_slug,
 	);
 	if ( $product_id ) {
 		$post['ID'] = $product_id;
@@ -633,6 +752,37 @@ function salu_console_handle_product_save() {
 			update_post_meta( $product_id, $key, $amount );
 		}
 	}
+	// Renamed address: remember the old one so it keeps redirecting.
+	$new_slug = (string) get_post_field( 'post_name', $product_id );
+	if ( '' !== $old_slug && $old_slug !== $new_slug ) {
+		$history = array_values( array_unique( array_merge( (array) get_post_meta( $product_id, '_salu_old_slugs', true ), array( $old_slug ) ) ) );
+		update_post_meta( $product_id, '_salu_old_slugs', $history );
+	}
+
+	salu_seo_save(
+		$product_id,
+		array(
+			'title'       => $values['seo_title'],
+			'description' => $values['seo_description'],
+			'keyword'     => $values['seo_keyword'],
+			'noindex'     => $values['seo_noindex'],
+		)
+	);
+	$product_text = array(
+		'_salu_image_alt' => $values['image_alt'],
+		'_salu_brand'     => $values['brand'],
+		'_salu_mpn'       => $values['mpn'],
+		'_salu_sku'       => $values['sku'],
+		'_salu_gtin'      => $values['gtin'],
+	);
+	foreach ( $product_text as $key => $value ) {
+		if ( '' === $value ) {
+			delete_post_meta( $product_id, $key );
+		} else {
+			update_post_meta( $product_id, $key, $value );
+		}
+	}
+
 	update_post_meta( $product_id, '_salu_availability', $values['availability'] );
 	update_post_meta( $product_id, '_salu_specs', salu_product_parse_specs( $values['specs'] ) );
 	update_post_meta( $product_id, '_salu_features', salu_product_lines( $values['features'] ) );
