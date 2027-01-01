@@ -194,7 +194,7 @@ function salu_console_notice() {
 	// Read-only: only selects a fixed message, nothing is changed from this value.
 	$key = isset( $_GET['salu_notice'] ) ? sanitize_key( wp_unslash( $_GET['salu_notice'] ) ) : ''; // phpcs:ignore WordPress.Security.NonceVerification.Recommended
 	/**
-	 * Filters the notice messages of the console (product and customer view screens add theirs).
+	 * Filters the notice messages of the console (product and customer review screens add theirs).
 	 *
 	 * @param array<string,array{0:string,1:string}> $map Notice key => array( type, text ).
 	 */

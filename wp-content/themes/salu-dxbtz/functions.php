@@ -129,7 +129,7 @@ function salu_enqueue_assets() {
 add_action( 'wp_enqueue_scripts', 'salu_enqueue_assets' );
 
 /**
- * Styles for products and customer views, and the validation script for the
+ * Styles for products and customer reviews, and the validation script for the
  * Customer Reviews form (only on the page that has it).
  */
 function salu_enqueue_feature_assets() {

@@ -1,7 +1,7 @@
 <?php
 /**
  * Database setup and upgrades for the data this theme stores itself: the customer
- * views table, the product post type and categories, and the Customer Reviews page.
+ * reviews table, the product post type and categories, and the Customer Reviews page.
  *
  * Steps run once, in order, on the first page load after an update. The step number
  * is kept in the salu_db_version option. To change the database later, raise
@@ -51,7 +51,7 @@ function salu_maybe_migrate() {
 add_action( 'init', 'salu_maybe_migrate', 40 );
 
 /**
- * Step 1: customer views table, product categories, product photos moved out of the
+ * Step 1: customer reviews table, product categories, product photos moved out of the
  * photo manager, and the Customer Reviews page.
  */
 function salu_db_migrate_to_1() {
